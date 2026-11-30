@@ -16,6 +16,7 @@ form:
         - name: password
           type: password
           id: password
+          label: PLUGIN_LOGIN.PASSWORD
           placeholder: PLUGIN_LOGIN.PASSWORD
           autofocus: true
           validate:

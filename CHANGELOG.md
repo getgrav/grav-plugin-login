@@ -1,3 +1,14 @@
+# v3.13.9
+## 11/30/2026
+
+1. [](#improved)
+    * The logged-in status in a theme's header is a menu: the account name opens Profile and Logout links. It carries no styling of its own, so a theme styles it through the `login-status-*` classes (Quark 2 does), and a theme that overrides `partials/login-status.html.twig` keeps its own version. Thanks @ZapicoFormacion [#353](https://github.com/getgrav/grav-plugin-login/issues/353)
+    * Spanish translations for the 2FA panel and its messages, and for the profile's password labels. Thanks @ZapicoFormacion [#357](https://github.com/getgrav/grav-plugin-login/issues/357)
+1. [](#bugfix)
+    * The 2FA QR code names the account after the site title (or host) and the username, such as `My Site:admin`, instead of showing every site as `Grav` with the title as the account. Authenticator apps already set up keep working. Thanks @ZapicoFormacion [#356](https://github.com/getgrav/grav-plugin-login/issues/356)
+    * The profile, registration, password reset and login-by-link pages take their field labels from the plugin's translations instead of showing English field names such as "Fullname", and the profile no longer repeats "Passkeys" under its heading. Thanks @ZapicoFormacion [#354](https://github.com/getgrav/grav-plugin-login/issues/354)
+    * The 2FA step of the login page no longer shows the field names `2fa_instructions` and `2fa_code` as labels, and the code field is labelled "Verification code". Thanks @ZapicoFormacion [#355](https://github.com/getgrav/grav-plugin-login/issues/355)
+
 # v3.13.8
 ## 11/24/2026
 

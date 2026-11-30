@@ -3,6 +3,8 @@ PLUGIN_LOGIN:
   EMAIL: "Email"
   USERNAME_EMAIL: "Username/Email"
   PASSWORD: "Password"
+  FULL_NAME: "Full name"
+  TITLE: "Title"
   ACCESS_DENIED: "Access denied..."
   LOGIN_FAILED: "Login failed..."
   LOGIN_SUCCESSFUL: "You have been successfully logged in."

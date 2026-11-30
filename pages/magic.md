@@ -9,6 +9,7 @@ form:
     - id: email
       name: email
       type: email
+      label: PLUGIN_LOGIN.EMAIL
       placeholder: PLUGIN_LOGIN.ENTER_EMAIL
       autofocus: true
       validate:
