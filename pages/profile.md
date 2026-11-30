@@ -12,12 +12,14 @@ form:
     username:
       id: username
       type: text
+      label: PLUGIN_LOGIN.USERNAME
       readonly: true
       disabled: true
 
     email:
       id: email
       type: email
+      label: PLUGIN_LOGIN.EMAIL
       placeholder: PLUGIN_LOGIN.ENTER_EMAIL
       validate:
         required: true
@@ -29,10 +31,12 @@ form:
     fullname:
       id: fullname
       type: text
+      label: PLUGIN_LOGIN.FULL_NAME
 
     title:
       id: title
       type: text
+      label: PLUGIN_LOGIN.TITLE
 
     current_password:
       id: current_password
@@ -89,6 +93,7 @@ form:
 
         passkeys:
           type: passkeys
+          label: false
 
   buttons:
       -

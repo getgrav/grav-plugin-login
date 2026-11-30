@@ -9,6 +9,7 @@ form:
     fullname:
       id: fullname
       type: text
+      label: PLUGIN_LOGIN.FULL_NAME
       validate:
         required: true
 
@@ -16,6 +17,7 @@ form:
     username:
       id: username
       type: text
+      label: PLUGIN_LOGIN.USERNAME
       validate:
         required: true
         message: PLUGIN_LOGIN.USERNAME_NOT_VALID
@@ -24,6 +26,7 @@ form:
     email:
       id: email
       type: email
+      label: PLUGIN_LOGIN.EMAIL
       validate:
         required: true
         message: PLUGIN_LOGIN.EMAIL_VALIDATION_MESSAGE
