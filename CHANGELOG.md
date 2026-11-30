@@ -1,3 +1,9 @@
+# v3.13.9
+## 11/29/2026
+
+1. [](#bugfix)
+    * The 2FA QR code names the account after the site title (or host) and the username, such as `My Site:admin`, instead of showing every site as `Grav` with the title as the account. Authenticator apps already set up keep working. Thanks @ZapicoFormacion [#356](https://github.com/getgrav/grav-plugin-login/issues/356)
+
 # v3.13.8
 ## 11/24/2026
 
