@@ -1,5 +1,5 @@
 # v3.13.9
-## 11/29/2026
+## 11/30/2026
 
 1. [](#improved)
     * The logged-in status in a theme's header is a menu: the account name opens Profile and Logout links. It carries no styling of its own, so a theme styles it through the `login-status-*` classes (Quark 2 does), and a theme that overrides `partials/login-status.html.twig` keeps its own version. Thanks @ZapicoFormacion [#353](https://github.com/getgrav/grav-plugin-login/issues/353)
