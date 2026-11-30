@@ -1,5 +1,17 @@
 <span class="login-status">
     {% if grav.user.authenticated %}
-        <strong>{{ grav.user.fullname ?: grav.user.username }}</strong>, <a class="{{ form_button_classes ? form_button_classes ~ ' logout' : 'logout' }}" href="{{ url(uri.addNonce((uri.path)|trim('/') ~ '/task' ~ config.system.param_sep ~ 'login.logout', 'logout-form', 'logout-nonce'))|e }}">{{ 'PLUGIN_LOGIN.BTN_LOGOUT'|t }}</a>
+        {# A menu under the account name. The markup carries no styling: without
+           theme CSS it opens in place as a plain list, and a theme styles it as a
+           dropdown through the login-status-* classes (Quark 2 does). #}
+        {% set profile_route = grav.login.getRoute('profile') %}
+        <details class="login-status-menu">
+            <summary class="login-status-name">{{ grav.user.fullname ?: grav.user.username }}</summary>
+            <ul class="login-status-links">
+                {% if profile_route %}
+                <li><a class="login-status-profile" href="{{ base_url_relative ~ profile_route }}">{{ 'PLUGIN_LOGIN.PROFILE_PAGE_TITLE'|t }}</a></li>
+                {% endif %}
+                <li><a class="{{ form_button_classes ? form_button_classes ~ ' logout' : 'logout' }}" href="{{ url(uri.addNonce((uri.path)|trim('/') ~ '/task' ~ config.system.param_sep ~ 'login.logout', 'logout-form', 'logout-nonce'))|e }}">{{ 'PLUGIN_LOGIN.BTN_LOGOUT'|t }}</a></li>
+            </ul>
+        </details>
     {% endif %}
 </span>
