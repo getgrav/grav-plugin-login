@@ -1,3 +1,9 @@
+# v3.13.10
+## 12/01/2026
+
+1. [](#bugfix)
+    * The logged-in account menu opens as a floating panel in any theme, instead of pushing the header taller in themes (or older Quark 2 versions) that don't style it. Thanks @ZapicoFormacion [#353](https://github.com/getgrav/grav-plugin-login/issues/353)
+
 # v3.13.9
 ## 11/30/2026
 
