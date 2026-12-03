@@ -1,3 +1,9 @@
+# v3.13.11
+## 12/03/2026
+
+1. [](#new)
+    * New **Account Menu Button** setting under Appearance: the logged-in account menu shows the account name (the default) or a user icon, in which case the name moves to the top of the menu. Thanks @ZapicoFormacion [#358](https://github.com/getgrav/grav-plugin-login/issues/358)
+
 # v3.13.10
 ## 12/01/2026
 

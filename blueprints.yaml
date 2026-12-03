@@ -1,7 +1,7 @@
 name: Login
 slug: login
 type: plugin
-version: 3.13.10
+version: 3.13.11
 testing: false
 description: Enables user authentication and login screen.
 icon: sign-in
@@ -265,6 +265,15 @@ form:
                     0: PLUGIN_ADMIN.DISABLED
                   validate:
                     type: bool
+
+                account_menu_button:
+                  type: select
+                  label: PLUGIN_LOGIN.ACCOUNT_MENU_BUTTON
+                  help: PLUGIN_LOGIN.ACCOUNT_MENU_BUTTON_HELP
+                  default: name
+                  options:
+                    name: PLUGIN_LOGIN.ACCOUNT_MENU_BUTTON_NAME
+                    icon: PLUGIN_LOGIN.ACCOUNT_MENU_BUTTON_ICON
 
         routes:
           type: tab
