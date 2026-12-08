@@ -1,0 +1,379 @@
+PLUGIN_LOGIN:
+    2FA_CANCEL: Annulla
+    2FA_CODE_INPUT: '000000'
+    2FA_CODE_REQUIRED: "Inserisci il codice della tua app di autenticazione per disattivare l'autenticazione a 2 fattori o rigenerare il segreto."
+    2FA_CODE_TOO_MANY: 'Troppi codici errati. Riprova tra %s minuti.'
+    2FA_CODE_WRONG: 'Il codice di autenticazione a 2 fattori non è corretto.'
+    2FA_CONFIRM_DISABLE: 'Conferma disattivazione'
+    2FA_CURRENT_CODE: 'Codice 2FA corrente'
+    2FA_CURRENT_CODE_HELP: "Necessario solo per disattivare l'autenticazione a 2 fattori o rigenerare il segreto: inserisci il codice che la tua app di autenticazione mostra ora."
+    2FA_DISABLE: Disattiva
+    2FA_DISABLE_PROMPT: "Inserisci il codice che la tua app di autenticazione mostra ora per disattivare l'autenticazione a 2 fattori."
+    2FA_ENABLE: 'Abilita 2FA'
+    2FA_ENABLED: '2FA Abilitata'
+    2FA_ENABLED_HELP: "Offre l'impostazione dell'autenticazione a 2 fattori nella pagina del profilo. A un account che ha impostato l'autenticazione a 2 fattori viene sempre richiesto il codice, indipendentemente da questa impostazione"
+    2FA_ENTER_CODE: 'Inserisci il codice a 6 cifre dalla tua app di autenticazione.'
+    2FA_FAILED: 'Codice di autenticazione a 2 fattori non valido, riprova...'
+    2FA_FINISH_TEXT: 'Scansiona il codice QR con la tua app di autenticazione, quindi inserisci il codice a 6 cifre che mostra. La 2FA rimane disattivata finché il codice non viene verificato.'
+    2FA_FINISH_TITLE: "Completa l'abilitazione della 2FA"
+    2FA_INSTRUCTIONS: |-
+        ##### Autenticazione a 2 fattori
+        Hai la **2FA** abilitata su questo account. Utilizza la tua app **2FA** per inserire il **codice a 6 cifre** corrente per completare il processo di accesso.
+    2FA_OFF_TEXT: "Aggiungi un secondo passaggio all'accesso: un codice a 6 cifre da un'app di autenticazione sul tuo telefono."
+    2FA_OFF_TITLE: "L'autenticazione a 2 fattori è disattivata"
+    2FA_ON_TEXT: "L'accesso con la tua password richiede il codice della tua app di autenticazione."
+    2FA_ON_TITLE: "L'autenticazione a 2 fattori è attivata"
+    2FA_QR_ALT: 'Codice QR per la tua app di autenticazione'
+    2FA_REGENERATE: Rigenera
+    2FA_REGENERATE_PROMPT: 'Inserisci il codice che la tua app di autenticazione mostra ora per sostituire il segreto. La 2FA è disattivata finché non verifichi un codice dal nuovo codice QR.'
+    2FA_REGEN_HINT: "La rigenerazione del segreto richiederà l'aggiornamento della tua app di autenticazione"
+    2FA_REQUEST_FAILED: 'Qualcosa non ha funzionato. Ricarica la pagina e riprova.'
+    2FA_SECRET: 'Segreto 2FA'
+    2FA_SECRET_HELP: "Scansiona questo codice QR nella tua [App di Autenticazione](https://learn.getgrav.org/admin-panel/2fa#apps). È inoltre una buona idea salvare il segreto in un luogo sicuro, nel caso in cui dovessi reinstallare l'app. Consulta la [documentazione di Grav](https://learn.getgrav.org/admin-panel/2fa) per ulteriori informazioni "
+    2FA_SECRET_MANUAL: 'Segreto (per inserimento manuale)'
+    2FA_SECRET_NOT_SAVED: "Non c'è alcun codice QR con cui verificare il codice. Premi Abilita 2FA per ottenerne uno."
+    2FA_SETUP_CODE_REQUIRED: "Inserisci il codice mostrato dalla tua app di autenticazione per il codice QR per attivare l'autenticazione a due fattori."
+    2FA_SETUP_CODE_WRONG: 'Il codice non corrisponde al codice QR presente in questa pagina. Scansionalo nuovamente nella tua app di autenticazione e inserisci il codice che mostra.'
+    2FA_TITLE: 'Autenticazione a due fattori'
+    2FA_TURNED_OFF: "L'autenticazione a due fattori è ora disattivata. L'accesso non richiederà più un codice."
+    2FA_TURNED_ON: "L'autenticazione a due fattori è ora attiva. Ogni volta che effettuerai l'accesso con la tua password, ti verrà richiesto il codice dalla tua app di autenticazione."
+    2FA_VERIFICATION_CODE: 'Codice di verifica'
+    2FA_VERIFY_ENABLE: 'Verifica e abilita'
+    ACCESS_DENIED: 'Accesso negato...'
+    ACCOUNT_ACTIVATION: 'Attivazione account'
+    ACCOUNT_MENU_BUTTON: 'Pulsante menu account'
+    ACCOUNT_MENU_BUTTON_HELP: "Cosa mostra il menu dell'account connesso nell'intestazione del sito. Con l'icona, il nome dell'account si sposta nella parte superiore del menu"
+    ACCOUNT_MENU_BUTTON_ICON: 'Icona utente'
+    ACCOUNT_MENU_BUTTON_NAME: 'Nome account'
+    ACTIVATION_EMAIL_BODY: '<h1>Attivazione account</h1><p>Ciao %1$s, </p><p>Il tuo account è stato creato con successo su <b>%3$s</b>, ma non puoi effettuare il login finché non viene attivato.</p><p><br/><a href="%2$s" class="btn-primary">Attiva subito il tuo account</a><br/><br/></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>'
+    ACTIVATION_EMAIL_SUBJECT: 'Attiva il tuo account su %s'
+    ACTIVATION_LINK_EXPIRED: 'Link di attivazione scaduto'
+    ACTIVATION_NOTICE_MSG: 'Ciao %s, il tuo account è stato creato, controlla la tua email per attivarlo completamente'
+    ADDITIONAL_PARAM_KEY: Parametro
+    ADDITIONAL_PARAM_VALUE: Valore
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Tentativo di registrazione</h1><p>Salve,</p><p>Qualcuno ha appena tentato di registrare un nuovo account su <b>%1$s</b> utilizzando questo indirizzo email. Possiedi già un account qui, quindi nulla è cambiato.</p><p>Se eri tu e non ricordi la password, puoi reimpostarla:</p><p><br/><a href="%2$s" class="btn-primary">Reimposta la tua password</a><br/><br/></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Se non eri tu, puoi ignorare questo messaggio in tutta sicurezza.</p><p><br/>Cordiali saluti,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: 'Tentativo di registrazione su %s'
+    APPEARANCE: Aspetto
+    ATTEMPTS: tentativi
+    BTN_CANCEL: Annulla
+    BTN_FORGOT: Dimenticata
+    BTN_LOGIN: Login
+    BTN_LOGOUT: Logout
+    BTN_MAGIC_LINK: 'Login tramite link'
+    BTN_MAGIC_SEND_LINK: 'Invia link di accesso'
+    BTN_PASSKEY: 'Accedi con una passkey'
+    BTN_REGISTER: Registrati
+    BTN_RESET: Reimposta
+    BTN_RESET_PASSWORD: 'Reimposta password'
+    BTN_SEND_INSTRUCTIONS: 'Invia istruzioni di ripristino'
+    BTN_SUBMIT: Invia
+    BTN_SUBMIT_PROFILE: Invia
+    BUILTIN_CSS: 'Usa CSS integrato'
+    BUILTIN_CSS_HELP: "Aggiunge il CSS del plugin Login alle pagine del sito, stilizzando il modulo di login e i messaggi. L'amministrazione non ne è influenzata. Disabilitalo per personalizzare lo stile direttamente nel tuo tema"
+    CONFIRM_NEW_PASSWORD: 'Conferma nuova password'
+    CURRENT_PASSWORD: 'Password attuale'
+    CURRENT_PASSWORD_REQUIRED: 'Inserisci la tua password attuale per impostarne una nuova.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Inserisci la tua password attuale per cambiare il tuo indirizzo email.'
+    CURRENT_PASSWORD_TOO_MANY: 'Troppe password errate. Riprova tra %s minuti.'
+    CURRENT_PASSWORD_WRONG: 'La tua password attuale non è corretta.'
+    DEFAULT_VALUES: 'Valori predefiniti'
+    DEFAULT_VALUES_HELP: "Elenco dei nomi dei campi e dei valori associati, che verranno aggiunti al profilo utente (file yaml) per impostazione predefinita, senza che siano configurabili dall'utente. Separa i valori multipli con una virgola, senza spazi tra i valori"
+    DYNAMIC_VISIBILITY: 'Visibilità pagina dinamica'
+    DYNAMIC_VISIBILITY_HELP: "Consente l'elaborazione dinamica della visibilità della pagina basata sulle regole di accesso se login.visibility_requires_access è impostato su true in una pagina"
+    EMAIL: Email
+    EMAIL_CHANGED_EMAIL_BODY: "<h1>Indirizzo email modificato</h1><p>Ciao %1$s,</p><p>L'indirizzo email associato al tuo account <b>%2$s</b> ora è <b>%3$s</b>, quindi le email provenienti dal sito verranno inviate a questo indirizzo d'ora in avanti.</p><p>Se hai effettuato tu questa modifica, non c'è altro da fare. Se non sei stato tu, contatta immediatamente il proprietario del sito.</p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>"
+    EMAIL_CHANGED_EMAIL_SUBJECT: "L'indirizzo email associato a %s è stato modificato"
+    EMAIL_CHANGE_CANCEL: 'Annulla la modifica'
+    EMAIL_CHANGE_CANCELLED: 'Modifica email annullata. Il tuo account continuerà a utilizzare %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: "La modifica dell'email è stata annullata e il tuo account continuerà a utilizzare %s. Se non hai richiesto tu questa operazione, qualcun altro potrebbe essere in grado di accedere al tuo account: cambia la tua password o contatta il proprietario del sito."
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Questo link non è più valido. La modifica potrebbe essere già stata annullata o confermata, oppure sostituita da una più recente.'
+    EMAIL_CHANGE_CONFIRMED: 'Il tuo indirizzo email ora è %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Conferma il tuo indirizzo email</h1><p>Ciao %1$s,</p><p>Hai richiesto di modificare l''indirizzo email associato al tuo account <b>%3$s</b> con questo. Clicca sul pulsante qui sotto per confermarlo. Il tuo account manterrà l''indirizzo attuale finché non lo farai.</p><p><br/><a href="%2$s" class="btn-primary">Conferma il tuo indirizzo email</a><br/><br/></p><p>Oppure incolla questo link nel tuo browser:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Il link è valido per 24 ore. Se non hai richiesto tu questa modifica, ignora questa email e nulla verrà modificato.</p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Conferma il tuo nuovo indirizzo email su %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Questo link è scaduto. Accedi e inviane uno nuovo dal tuo profilo.'
+    EMAIL_CHANGE_LINK_INVALID: 'Questo link non è più valido. Potrebbe essere già stato utilizzato o sostituito da una versione più recente.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Non ci sono richieste di modifica email in sospeso.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>Richiesta di modifica email</h1><p>Ciao %1$s,</p><p>Qualcuno ha richiesto di modificare l''indirizzo email del tuo account <b>%2$s</b> in <b>%3$s</b>. Nulla cambierà finché non verrà aperto il link che abbiamo inviato a quell''indirizzo.</p><p>Se sei stato tu, non c''è nulla da fare. Se non sei stato tu, annulla subito la modifica:</p><p><br/><a href="%4$s" class="btn-primary">Annulla la modifica</a><br/><br/></p><p>Oppure incolla questo link nel tuo browser:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Successivamente cambia la tua password o contatta il proprietario del sito, poiché qualcun altro potrebbe essere in grado di accedere al tuo account.</p><p><br/>Cordiali saluti,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Qualcuno ha richiesto di cambiare il tuo indirizzo email su %s'
+    EMAIL_CHANGE_RESEND: 'Invia nuovamente il link'
+    EMAIL_CHANGE_SENT: 'Abbiamo inviato un link di conferma a %s. Il tuo indirizzo email cambierà una volta aperto il link.'
+    EMAIL_CHANGE_TOO_MANY: 'Troppe richieste di modifica email. Riprova tra %s minuti.'
+    EMAIL_CHANGE_WAITING: "La tua modifica a <strong>%1$s</strong> è in attesa. Apri il link che abbiamo inviato a quell'indirizzo per confermarlo. Fino ad allora, il tuo account continuerà a utilizzare <strong>%2$s</strong>."
+    EMAIL_FOOTER: GetGrav.org
+    EMAIL_LINKS: 'Link email'
+    EMAIL_NOT_AVAILABLE: "L'indirizzo email %s esiste già, per favore scegli un altro indirizzo email"
+    EMAIL_SENDING_FAILURE: "Si è verificato un errore durante l'invio dell'email"
+    EMAIL_VALIDATION_MESSAGE: 'Deve essere un indirizzo email valido'
+    ENTER_EMAIL: 'Inserisci la tua email'
+    ENTER_NEW_PASSWORD: 'Inserisci una nuova password'
+    ENTER_PASSWORD: 'Inserisci una password'
+    ENTER_PASSWORD_AGAIN: 'Inserisci nuovamente la password'
+    FAILED_TO_SEND_EMAILS: 'Impossibile inviare email a: %s'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Impossibile reimpostare la password per %s, la funzionalità di reset della password è temporaneamente bloccata, riprova più tardi (massimo %s minuti)'
+    FORGOT_EMAIL_BODY: '<h1>Reimpostazione password</h1><p>Gentile %1$s,</p><p>È stata effettuata una richiesta su <b>%4$s</b> per reimpostare la tua password.</p><p><br /><a href="%2$s" class="btn-primary">Clicca qui per reimpostare la tua password</a><br /><br /></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Cordiali saluti,<br /><br />%3$s</p>'
+    FORGOT_EMAIL_NOT_CONFIGURED: "Impossibile reimpostare la password. Questo sito non è configurato per l'invio di email"
+    FORGOT_EMAIL_SUBJECT: 'Richiesta di reimpostazione password per %s'
+    FORGOT_FAILED_TO_EMAIL: 'Impossibile inviare le istruzioni via email, riprova più tardi'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "Se l'account esiste, le istruzioni per reimpostare la password sono state inviate via email"
+    FORGOT_PAGE_DESC: 'Inserisci la tua email per recuperare la password'
+    FORGOT_PAGE_HEADING: 'Recupera la tua password'
+    FORGOT_PAGE_TITLE: 'Password dimenticata'
+    FORGOT_TEMPORARILY_UNAVAILABLE: "Il ripristino della password è temporaneamente non disponibile. Contatta l'amministratore del sito."
+    FULL_NAME: 'Nome completo'
+    GROUPS_HELP: 'Elenco dei gruppi di cui farà parte il nuovo utente registrato, se previsto'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">NOTA: Se non hai richiesto questa email o non riconosci il sito di origine: <strong>«%s»</strong>, ignora o elimina questa email.</div>'
+    INVALID_FORM: '<strong>Errore:</strong> Modulo non valido'
+    INVALID_INVITE_EMAILS: '<strong>Errore:</strong> È stato fornito un elenco di email non valido'
+    INVALID_REQUEST: 'Richiesta non valida'
+    INVITATION_EMAIL_BODY: '<h1>Invito all''account</h1><p>Ciao,</p><p>Sei stato invitato a unirti a <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Crea subito il tuo account</a><br/><br/></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Ti diamo il benvenuto per registrare un account sul sito.'
+    INVITATION_EMAIL_SUBJECT: 'Sei stato invitato a unirti a %s'
+    IPV6_SUBNET_SIZE: 'Dimensione sottorete IPv6'
+    IPV6_SUBNET_SIZE_HELP: 'Il numero di indirizzi IPv6 tipicamente assegnati a una macchina'
+    LOCKOUT_COLUMN_LABEL: 'Blocco (Lockout)'
+    LOCKOUT_COLUMN_VALUE: 'Bloccato (%s tentativi)'
+    LOCKOUT_NOT_LOCKED: '«%s» non è stato bloccato'
+    LOCKOUT_UNLOCKED: 'Blocco login rimosso per «%s»'
+    LOCKOUT_UNLOCK_LABEL: 'Rimuovi blocco login'
+    LOGGED_OUT: 'Sei stato disconnesso con successo...'
+    LOGIN_AFTER_REGISTRATION: 'Accedi dopo la registrazione'
+    LOGIN_AFTER_REGISTRATION_HELP: "Effettua subito il login dell'utente dopo la registrazione. Se è richiesta l'attivazione via email, l'utente verrà loggato immediatamente dopo aver attivato l'account"
+    LOGIN_FAILED: 'Accesso fallito...'
+    LOGIN_METHODS: 'Metodi di Accesso'
+    LOGIN_PAGE_HEADING: 'Login Utente'
+    LOGIN_PAGE_TITLE: Login
+    LOGIN_SECTION: Accedi
+    LOGIN_SUCCESSFUL: "Hai effettuato l'accesso con successo."
+    LOGOUT_SECTION: Logout
+    MAGIC_LINK: 'Magic Link'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Impossibile inviare il link di accesso. Questo sito non è configurato per inviare email.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: "Sono stati trovati account multipli per questa email. L'accesso tramite link è temporaneamente non disponibile. Contatta l'amministratore."
+    MAGIC_LINK_ENABLED: 'Abilita accesso tramite magic-link'
+    MAGIC_LINK_ENABLED_HELP: 'Consenti agli utenti di richiedere un link di accesso monouso via email'
+    MAGIC_LINK_EXPIRED: 'Il link di accesso è scaduto, si prega di richiederne uno nuovo'
+    MAGIC_LINK_INVALID: 'Link di accesso non valido, si prega di riprovare'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Numero massimo di richieste magic-link'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Impostazione protezione anti-flood per magic-link (0 - non limitato)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Intervallo massimo richieste magic-link'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Intervallo di tempo per il numero massimo di richieste magic-link'
+    MAGIC_LINK_RATE_LIMITED: 'Troppe richieste. Per favore, attendi %s minuti prima di riprovare.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Rotta dopo la richiesta del link magico'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Rotta verso cui reindirizzare dopo aver richiesto un link di accesso magico'
+    MAGIC_LINK_SENT: "Se l'account esiste, è stato inviato un link di accesso tramite email"
+    MAGIC_LINK_TTL: 'TTL del link magico'
+    MAGIC_LINK_TTL_HELP: 'Quanto tempo rimane valido il link di accesso, in minuti'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Link di accesso</h1><p>Ciao,</p><p>Hai richiesto un link di accesso singolo per <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Accedi</a><br/><br/></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Usa il link singolo qui sotto per accedere.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: 'Link di accesso %s'
+    MAGIC_PAGE_DESC: 'Inserisci il tuo indirizzo email per ricevere un link di accesso singolo.'
+    MAGIC_PAGE_TITLE: 'Accedi tramite link email'
+    MANUALLY_ENABLE: 'Abilitazione manuale'
+    MANUALLY_ENABLE_HELP: "Quando si utilizzano 'email di attivazione' ed 'email di notifica', è possibile garantire che l'utente possa auto-attivarsi, ma è necessario abilitare manualmente l'utente per l'accesso"
+    MAX_2FA_COUNT: 'Numero massimo di tentativi 2FA'
+    MAX_2FA_COUNT_HELP: 'Quanti codici a due fattori errati possono essere inviati per un account prima che ulteriori tentativi vengano rifiutati (0 - non limitato)'
+    MAX_2FA_INTERVAL: 'Intervallo massimo tentativi 2FA'
+    MAX_2FA_INTERVAL_HELP: "L'intervallo di tempo per il valore del numero massimo di tentativi 2FA"
+    MAX_LOGINS_COUNT: 'Numero massimo di accessi'
+    MAX_LOGINS_COUNT_HELP: 'Impostazione di protezione contro le intrusioni (0 - non limitato)'
+    MAX_LOGINS_INTERVAL: 'Intervallo massimo accessi'
+    MAX_LOGINS_INTERVAL_HELP: "L'intervallo di tempo per il valore del numero di accessi"
+    MAX_REGISTRATIONS_COUNT: 'Numero massimo di tentativi di registrazione'
+    MAX_REGISTRATIONS_COUNT_HELP: "Quanti tentativi di registrazione può effettuare un indirizzo nell'intervallo di tempo sottostante (0 - non limitato)"
+    MAX_REGISTRATIONS_INTERVAL: 'Intervallo massimo tentativi di registrazione'
+    MAX_REGISTRATIONS_INTERVAL_HELP: "L'intervallo di tempo per il valore del numero massimo di tentativi di registrazione"
+    MAX_RESETS_COUNT: 'Numero massimo di reimpostazioni password'
+    MAX_RESETS_COUNT_HELP: 'Impostazione protezione da inondazione reimpostazione password (0 - non limitato)'
+    MAX_RESETS_INTERVAL: 'Intervallo massimo per le reimpostazioni password'
+    MAX_RESETS_INTERVAL_HELP: "L'intervallo di tempo per il valore massimo di reimpostazioni password"
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Numero massimo di tentativi con token'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Quanti link falliti di reimpostazione password o attivazione account possono essere inviati per un account prima che ulteriori tentativi vengano rifiutati (0 - non limitato)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Intervallo massimo tentativi con token'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: "L'intervallo di tempo per il valore massimo di tentativi con token"
+    MINUTES: minuti
+    NOTIFICATION_EMAIL_BODY: '<h1>Nuovo Utente</h1><p>Ciao, un nuovo utente si è registrato su %1$s.</p><p><ul><li>Nome utente: <b>%2$s</b></li><li>Email: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Visita %1$s</a><br/><br/></p>'
+    NOTIFICATION_EMAIL_SUBJECT: 'Nuovo utente su %s'
+    OPTIONS: Opzioni
+    PAGE_ACCESS: 'Accesso Pagina'
+    PAGE_RESTRICTED: "L'accesso è limitato, per favore effettua il login..."
+    PASSKEYS: Passkey
+    PASSKEYS_ENABLED: Passkey
+    PASSKEYS_ENABLED_HELP: "Permette agli account di aggiungere passkey sul proprio profilo e di accedere, sia al sito che all'Admin, senza password. Una passkey funziona anche al posto del codice di Autenticazione a 2 Fattori. Richiede Grav 2 e HTTPS"
+    PASSKEYS_HELP: "Una passkey ti permette di accedere con la tua impronta digitale, il volto o il PIN del dispositivo, da un gestore di password come 1Password, Portachiavi iCloud o Google Password Manager, o una chiave di sicurezza. Funziona su questo sito e nell'Admin."
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Tentativi passkey falliti'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Risposte passkey che falliscono da un indirizzo prima che debba attendere'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Finestra tentativi passkey falliti'
+    PASSKEYS_ORIGIN: 'Origine passkey'
+    PASSKEYS_ORIGIN_HELP: "L'indirizzo che i browser riportano quando si utilizza una passkey, come https://example.com. Lascia vuoto per utilizzare system.custom_base_url, altrimenti l'indirizzo della richiesta. Impostalo quando il sito si trova dietro un proxy che modifica lo schema o la porta"
+    PASSKEYS_RP_ID: 'Dominio passkey'
+    PASSKEYS_RP_ID_HELP: "L'host a cui appartengono le passkey. Lascia vuoto per usare l'host di questo sito. Un dominio padre (example.com per www.example.com) permette alle passkey di funzionare attraverso i suoi sottodomini"
+    PASSKEY_ADD: 'Aggiungi una passkey'
+    PASSKEY_ADDED: 'Passkey aggiunta (%s). Da questo momento ti consentirà di accedere automaticamente.'
+    PASSKEY_ADDED_ON: 'Aggiunta il %s'
+    PASSKEY_ALREADY_SAVED: 'Questo gestore password o dispositivo possiede già una passkey per questo account.'
+    PASSKEY_CANCEL: Annulla
+    PASSKEY_CANCELLED: 'Nessuna passkey utilizzata. Riprova quando sei pronto, oppure accedi con la tua password.'
+    PASSKEY_CONFIRM_CODE: 'Codice 2FA corrente'
+    PASSKEY_CONFIRM_PASSWORD: 'Password corrente'
+    PASSKEY_EXPIRED: "L'operazione ha richiesto troppo tempo. Per favore, riprova."
+    PASSKEY_FAILED: 'Qualcosa è andato storto. Per favore, riprova.'
+    PASSKEY_IN_USE: 'Questa passkey è già in uso.'
+    PASSKEY_LAST_USED: 'ultima volta il %s'
+    PASSKEY_NEVER_USED: 'non ancora utilizzata'
+    PASSKEY_NONE: 'Nessuna passkey presente.'
+    PASSKEY_NOT_CHECKED: 'Impossibile verificare la passkey. Riprova o utilizza un altro gestore password o dispositivo.'
+    PASSKEY_NOT_FOUND: 'Questa passkey non appartiene a questo account.'
+    PASSKEY_NOT_THIS_ACCOUNT: "Questa passkey non appartiene a questo account. Prova con un'altra o inserisci il tuo codice."
+    PASSKEY_OR: o
+    PASSKEY_PROOF_NONE: "Imposta prima una password o l'autenticazione a due fattori sul tuo account. Le passkey non possono essere aggiunte o rimosse solo dal browser con cui hai effettuato l'accesso."
+    PASSKEY_PROOF_PASSWORD: 'Inserisci la tua password attuale per modificare le tue passkey.'
+    PASSKEY_PROOF_WAIT: 'Troppi tentativi errati. Per favore, riprova tra %s minuti.'
+    PASSKEY_REMOVE: Rimuovi
+    PASSKEY_REMOVED: 'Passkey rimossa (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Rimuovere questa passkey? Non ti consentirà più di accedere.'
+    PASSKEY_RENAME: Rinomina
+    PASSKEY_SAVE: Salva
+    PASSKEY_SIGN_IN_FAILED: "La passkey non ti ha permesso di accedere. Se l'hai rimossa dal tuo account, accedi con la tua password."
+    PASSKEY_SYNCED: sincronizzato
+    PASSKEY_TOO_MANY: 'Questo account ha raggiunto il numero massimo di passkey. Rimuovine una che non utilizzi più prima di procedere.'
+    PASSKEY_TOO_MANY_TRIES: 'Troppi tentativi con passkey. Attendi qualche minuto e riprova.'
+    PASSKEY_UNREADABLE: 'Il browser ha inviato una risposta non leggibile. Per favore riprova.'
+    PASSKEY_UNSUPPORTED: 'Questo browser non può utilizzare le passkey in questa sede.'
+    PASSKEY_USE_INSTEAD: 'Usa invece la tua passkey'
+    PASSKEY_WAITING: 'In attesa della passkey…'
+    PASSWORD: Password
+    PASSWORDS_DO_NOT_MATCH: 'Le password non corrispondono. Controlla di aver inserito la stessa password due volte'
+    PASSWORD_CHANGED: 'La tua password è stata modificata. Qualsiasi altro browser collegato al tuo account è stato disconnesso.'
+    PASSWORD_NOT_VALID: 'La password deve contenere almeno un numero, una lettera maiuscola, una minuscola e deve essere lunga almeno 8 caratteri'
+    PASSWORD_RESET: 'Reimpostazione password'
+    PASSWORD_VALIDATION_MESSAGE: 'La password deve contenere almeno un numero, una lettera maiuscola, una minuscola e deve essere lunga almeno 8 caratteri'
+    PLUGIN_LOGIN_DISABLED: 'Il plugin Login è stato disabilitato'
+    PROFILE_NOT_UPDATED: 'Impossibile aggiornare il profilo'
+    PROFILE_PAGE_TITLE: Profilo
+    PROFILE_UPDATED: 'Il tuo profilo è stato aggiornato'
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Applica le regole di <code>access</code> della pagina ai media richiesti tramite il percorso della pagina, come <code>/la-mia-pagina/report.pdf</code>. Non può proteggere una richiesta effettuata direttamente al percorso del file sotto <code>user/pages/</code>, poiché il server web risponde a tali richieste senza eseguire Grav. I file che non devono mai essere letti da un visitatore anonimo non dovrebbero essere memorizzati come media di pagina.'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Proteggi i media di una pagina protetta da login'
+    RATE_LIMITS: 'Limiti di frequenza'
+    REDIRECT_AFTER_ACTIVATION: "Percorso dopo l'attivazione dell'utente"
+    REDIRECT_AFTER_ACTIVATION_HELP: "Utilizzato se all'utente viene richiesto di attivare l'account via email. Una volta attivato, verrà visualizzato questo percorso"
+    REDIRECT_AFTER_LOGIN: 'Reindirizzamento dopo il login'
+    REDIRECT_AFTER_LOGIN_HELP: "L'utente deve essere reindirizzato verso un percorso specifico dopo il login?"
+    REDIRECT_AFTER_LOGOUT: 'Reindirizzamento dopo il logout'
+    REDIRECT_AFTER_LOGOUT_HELP: "L'utente deve essere reindirizzato verso un percorso specifico dopo il logout?"
+    REDIRECT_AFTER_REGISTRATION: 'Percorso dopo la registrazione'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Percorso personalizzato verso cui reindirizzare dopo la registrazione'
+    REDIRECT_TO_LOGIN: 'Reindirizza al login'
+    REDIRECT_TO_LOGIN_HELP: "L'utente deve essere reindirizzato a una pagina di login o visualizzare il login nel percorso corrente?"
+    REGISTER_PAGE_DESC: 'Crea un nuovo account utente inserendo tutti i campi richiesti qui sotto:'
+    REGISTER_PAGE_HEADING: Registrati
+    REGISTER_PAGE_TITLE: 'Registra utente'
+    REGISTRATION_DISABLED: 'Registrazione disabilitata'
+    REGISTRATION_EMAILS: Email
+    REGISTRATION_FIELDS: 'Campi di registrazione'
+    REGISTRATION_FIELDS_HELP: "Aggiungi i campi che verranno inseriti nel file Yaml dell'utente. I campi non elencati qui non saranno aggiunti anche se presenti nel modulo di registrazione"
+    REGISTRATION_FIELD_KEY: 'Nome del campo'
+    REGISTRATION_SECTION: Registrazione
+    REGISTRATION_THANK_YOU: 'Grazie per esserti registrato.'
+    REMEMBER_ME: Ricordami
+    REMEMBER_ME_ALWAYS: 'Ricorda ogni accesso'
+    REMEMBER_ME_ALWAYS_HELP: 'Mantieni gli utenti connessi dopo ogni accesso al sito, tramite password, passkey, magic link o un servizio di accesso, senza chiedere conferma. La casella di controllo "Ricordami" nel modulo di login viene nascosta. Gli accessi all''amministrazione non sono influenzati'
+    REMEMBER_ME_HELP: "Imposta un cookie persistente sul tuo browser per consentire l'autenticazione persistente tra le sessioni."
+    REMEMBER_ME_STOLEN_COOKIE: 'Qualcun altro ha utilizzato le tue credenziali di accesso per accedere a questa pagina! Tutte le sessioni sono state chiuse. Per favore accedi con le tue credenziali e controlla i tuoi dati.'
+    REQUIRE_TRUSTED_HOST: 'Richiedi Host Attendibile'
+    REQUIRE_TRUSTED_HOST_HELP: "Se abilitato, le email di reset della password, attivazione, magic login e invito non vengono inviate a meno che non sia configurato un Site Host (o la base URL personalizzata del core), invece di ricorrere all'host della richiesta. Impedisce che questi link puntino a un host contraffatto"
+    RESETS: reset
+    RESET_INVALID_LINK: 'Link di ripristino non valido, per favore riprova'
+    RESET_LINK_EXPIRED: 'Il link di ripristino è scaduto, per favore riprova'
+    RESET_PAGE_HEADING: 'Ripristino password'
+    RESET_PAGE_TITLE: 'Ripristina password'
+    RESET_PASSWORD_RESET: 'La password è stata ripristinata'
+    ROUTE: 'Percorso di login'
+    ROUTES: Percorsi
+    ROUTE_ACTIVATE: 'Percorso di attivazione utente'
+    ROUTE_AFTER_LOGIN: 'Percorso dopo il login'
+    ROUTE_AFTER_LOGIN_HELP: 'Percorso personalizzato verso cui reindirizzare dopo il login'
+    ROUTE_AFTER_LOGOUT: 'Percorso dopo il logout'
+    ROUTE_AFTER_LOGOUT_HELP: 'Percorso personalizzato verso cui reindirizzare dopo il logout'
+    ROUTE_CONFIRM_EMAIL: 'Percorso di conferma cambio email'
+    ROUTE_FORGOT: 'Percorso password dimenticata'
+    ROUTE_HELP: 'Percorso personalizzato per una pagina di login personalizzata fornita dal tema'
+    ROUTE_MAGIC: 'Percorso richiesta magic link'
+    ROUTE_MAGIC_LOGIN: 'Percorso login magic link'
+    ROUTE_PROFILE: 'Percorso profilo utente'
+    ROUTE_REGISTER: 'Percorso di registrazione'
+    ROUTE_REGISTER_HELP: 'Percorso per la pagina di registrazione. Impostalo se desideri utilizzare la pagina di registrazione integrata. Lascialo vuoto se hai il tuo modulo di registrazione personalizzato'
+    ROUTE_RESET: 'Percorso ripristino password'
+    SECONDS: secondi
+    SECURITY_TAB: Sicurezza
+    SEND_ACTIVATION_EMAIL: 'Invia email di attivazione'
+    SEND_ACTIVATION_EMAIL_HELP: "Invia un'email all'utente per attivare il proprio account. Abilita l'opzione `Imposta l'utente come disabilitato` quando utilizzi questa funzione, in modo che l'utente venga impostato come disabilitato e venga inviata un'email per attivare l'account"
+    SEND_NOTIFICATION_EMAIL: 'Invia email di notifica'
+    SEND_NOTIFICATION_EMAIL_HELP: "Notifica all'amministratore del sito che un nuovo utente si è registrato. L'email sarà inviata all'indirizzo indicato nel campo `A` nella configurazione del Plugin Email"
+    SEND_WELCOME_EMAIL: 'Invia email di benvenuto'
+    SEND_WELCOME_EMAIL_HELP: "Invia un'email al nuovo utente registrato"
+    SESSION: 'Sessione «Ricordami»'
+    SESSIONS: Sessioni
+    SESSION_USER_SYNC: "Sincronizza l'utente nella sessione"
+    SESSION_USER_SYNC_HELP: "Se abilitato, l'utente nella sessione viene mantenuto sincronizzato con il file utente archiviato. ATTENZIONE: questa funzionalità potrebbe compromettere alcuni plugin esistenti che aggiornano l'oggetto utente nella sessione senza salvarlo nel file system utilizzando il metodo `$user->save()`."
+    SET_USER_DISABLED: "Imposta l'utente come disabilitato"
+    SET_USER_DISABLED_HELP: "Da utilizzare preferibilmente insieme all'opzione «Invia email di attivazione». Aggiunge l'utente a Grav, ma lo imposta come disabilitato"
+    SHOW_PASSWORD_FORM: 'Mostra modulo password'
+    SHOW_PASSWORD_FORM_HELP: "Mostra il modulo nome utente e password nella pagina di login del sito; le schermate di login dell'amministrazione non vengono influenzate (Admin2 ha la sua impostazione nel plugin API). Disabilitalo per offrire solo altre opzioni di accesso, come i pulsanti di single sign-on o il login tramite link; il modulo viene comunque visualizzato se non ne sono disponibili altri. Nasconderlo non blocca gli accessi tramite password. Altri plugin possono sovrascrivere questa impostazione."
+    SIGNED_OUT: 'Sei stato disconnesso. Per favore, effettua di nuovo il login.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'La password del tuo account è stata modificata, quindi sei stato disconnesso. Per favore, effettua di nuovo il login.'
+    SIGN_OUT_ALL_CLASSIC: 'La disconnessione di tutti gli utenti funziona in Admin2, o sul server con:'
+    SIGN_OUT_ALL_CONFIRM: 'Disconnettere tutti gli account ora, incluso il tuo? Tutti dovranno effettuare nuovamente il login e anche Admin2 te lo richiederà.'
+    SIGN_OUT_ALL_DONE: '%d account disconnessi ovunque; le loro chiavi API continueranno a funzionare.'
+    SIGN_OUT_ALL_DONE_NONE: 'Nessun account è stato disconnesso ovunque.'
+    SIGN_OUT_ALL_DONE_ONE: '1 account disconnesso ovunque; le sue chiavi API continueranno a funzionare.'
+    SIGN_OUT_ALL_FAILED: 'Impossibile disconnettere: %s (vedi il log di Grav).'
+    SIGN_OUT_ALL_HELP: "Termina le sessioni del browser, i cookie «ricordami» e gli accessi ad Admin2 di ogni account, incluso il tuo, e le sessioni degli utenti senza un file account (es. login OAuth2 non salvati). Tutti devono effettuare nuovamente l'accesso, anche tu in Admin2; solo il tuo login front-end in questo browser rimane attivo. Account, password e chiavi API rimangono invariati. Per un singolo account: «Disconnetti ovunque» sulla pagina dell'utente o nella lista Utenti in Admin2. Sul server, per un account o per tutti: `bin/plugin login sign-out`."
+    SIGN_OUT_ALL_LABEL: 'Disconnetti tutti gli utenti'
+    SIGN_OUT_ALL_SESSIONS: "Ogni sessione che ha effettuato l'accesso prima di ora è stata terminata, incluse quelle degli utenti senza un file account."
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'Le sessioni degli utenti senza un file account non hanno potuto essere terminate: non è stato possibile scrivere il file user/data/login/sign-out-all.yaml (vedi il log di Grav).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Solo i super amministratori possono disconnettere tutti gli utenti.'
+    SIGN_OUT_CONFIRM: "Vuoi disconnettere questo account da ogni browser e da Admin2? Anche i cookie di «ricordami» smetteranno di funzionare. L'account, la sua password e le sue chiavi API rimarranno invariati."
+    SIGN_OUT_DONE: '«%s» disconnesso ovunque.'
+    SIGN_OUT_LABEL: 'Disconnetti ovunque'
+    SIGN_OUT_NO_ACCOUNT: "L'utente «%s» non esiste."
+    SIGN_OUT_RELOGIN: "Admin2 ti chiederà di effettuare nuovamente l'accesso."
+    SIGN_OUT_SUPER_ONLY: 'Solo i super admin possono disconnettere gli account super admin.'
+    SITE_ACCESS_HELP: 'Elenco dei livelli di accesso al sito che avrà il nuovo utente registrato. Esempio: `login` -> `true` '
+    SITE_HOST: 'Host del sito'
+    SITE_HOST_HELP: "Per una maggiore sicurezza, forza l'utilizzo di questo URL in tutte le email di reimpostazione password, attivazione, login magico e invito. Lascia vuoto per utilizzare l'URL predefinito del sito"
+    TIMEOUT_HELP: "Imposta il timeout della sessione in secondi quando «Ricordami» è abilitato e selezionato dall'utente. Il minimo è 604800, che corrisponde a 1 settimana"
+    TITLE: Titolo
+    TOO_MANY_2FA_ATTEMPTS: 'Troppi codici a due fattori errati nel tempo configurato (%s minuti)'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Troppi tentativi di accesso falliti nel tempo configurato (%s minuti)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Troppi tentativi di accesso falliti. Riprova tra %s minuti'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Troppi tentativi di registrazione nel tempo configurato (%s minuti)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Impostazioni di accesso'
+    TRUSTED_HOST_SAVED: 'I link nelle email ora utilizzano {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Usa {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Non hai accesso a questa pagina...'
+    UNAUTHORIZED_PAGE_TITLE: 'Non autorizzato'
+    UNTRUSTED_HOST_NOTICE: 'I link nelle email non sono ancora collegati a un host attendibile, pertanto le email di reimpostazione password, attivazione, login magico e invito ricorrono all''host della richiesta. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Come risolvere il problema</a>'
+    USERNAME: 'Nome utente'
+    USERNAME_EMAIL: 'Nome utente/Email'
+    USERNAME_NOT_AVAILABLE: 'Il nome utente %s esiste già, per favore scegline un altro'
+    USERNAME_NOT_VALID: 'Il nome utente deve avere una lunghezza compresa tra 3 e 16 caratteri, includendo lettere minuscole, numeri, trattini bassi e trattini. Lettere maiuscole, spazi e caratteri speciali non sono consentiti'
+    USER_ACCOUNTS: 'Account utente'
+    USER_ACCOUNT_DISABLED: 'Il tuo account utente è disabilitato o non è stato ancora attivato.'
+    USER_ACTIVATED_SUCCESSFULLY: 'Account utente attivato con successo'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: "Account utente attivato, ma l'account è in fase di revisione"
+    USER_INVITATION_INVALID: 'Questo invito è già stato utilizzato o non è mai esistito.'
+    USER_IS_REMOTE_ONLY: 'Questo utente si è autenticato con un servizio remoto, quindi il profilo non può essere salvato'
+    USER_NEEDS_EMAIL_FIELD: "L'utente necessita di un campo email"
+    USER_PROFILE: 'Profilo Utente'
+    USER_REGISTRATION: 'Registrazione Utente'
+    USER_REGISTRATION_DISABLED: 'La registrazione utente è stata disabilitata'
+    USER_REGISTRATION_ENABLED_HELP: 'Abilita la registrazione utente'
+    USE_PARENT_ACL_HELP: 'Controlla le regole di accesso del genitore se non sono definite regole'
+    USE_PARENT_ACL_LABEL: 'Usa le regole di accesso del genitore'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Convalida la doppia immissione della password'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Convalida e confronta due campi diversi per le password, denominati `password1` e `password2`. Abilita questa opzione se hai due campi password nel modulo di registrazione'
+    VERIFY_EMAIL_CHANGE: "Conferma le modifiche all'email"
+    VERIFY_EMAIL_CHANGE_HELP: "Quando qualcuno cambia la propria email sul proprio profilo, un link viene inviato al nuovo indirizzo e l'account viene aggiornato solo dopo che il link è stato aperto. Gli amministratori che modificano un account non sono interessati."
+    WELCOME: Benvenuto
+    WELCOME_EMAIL_BODY: '<h1>Account Creato</h1><p>Ciao %1$s, </p><p>Il tuo account è stato creato correttamente su <b>%3$s</b>.</p><p><br/><a href="%2$s" class="btn-primary">Accedi Ora</a><br/><br/></p><p>In alternativa, copia il seguente URL nella barra degli indirizzi del tuo browser:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Cordiali saluti,<br/><br/>%4$s</p>'
+    WELCOME_EMAIL_SUBJECT: 'Benvenuto su %s'
+    WELCOME_NOTICE_MSG: 'Ciao %s, il tuo account è stato creato correttamente'

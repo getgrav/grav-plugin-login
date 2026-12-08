@@ -1,133 +1,379 @@
 PLUGIN_LOGIN:
-  USERNAME: "Usuário"
-  EMAIL: "E-mail"
-  USERNAME_EMAIL: "Usuário/E-mail"
-  PASSWORD: "Senha"
-  ACCESS_DENIED: "Acesso negado"
-  LOGIN_FAILED: "Falha no login"
-  LOGIN_SUCCESSFUL: "Login efetuado com sucesso!"
-  BTN_LOGIN: "Entrar"
-  BTN_LOGOUT: "Sair"
-  BTN_FORGOT: "Esqueci"
-  BTN_REGISTER: "Registrar"
-  BTN_RESET: "Recuperar Senha"
-  BTN_SEND_INSTRUCTIONS: "Enviar e-mail para recuperação"
-  RESET_LINK_EXPIRED: "O link de recuperação expirou, tente novamente!"
-  RESET_PASSWORD_RESET: "Senha foi recuperada!"
-  RESET_INVALID_LINK: "Link de recuperação de senha inválido, tente novamente!"
-  FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "As instruções para recuperar sua senha foram enviadas para seu e-mail!"
-  FORGOT_FAILED_TO_EMAIL: "Falha ao tentar recuperar a senha, tente novamente mais tarde!"
-  FORGOT_EMAIL_NOT_CONFIGURED: "Não é possível recuperar a senha. Este site não está configurado para enviar e-mails!"
-  FORGOT_EMAIL_SUBJECT: "%s requer recuperação da senha"
-  FORGOT_EMAIL_BODY: "<h1>Recuperação da Senha</h1><p>Olá %1$s,</p><p>Foi feito um pedido no <b>%4$s</b> para recuperar sua senha.</p><p><br /><a href=\"%2$s\" class=\"btn btn-primary\">Clique aqui para recuperar sua senha</a><br /><br /></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p> <p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p> <p><br />Atenciosamente,<br /><br />%3$s</p>"
-  SESSION: "&ldquo;Lembrar-me&rdquo;-Session"
-  REMEMBER_ME: "Lembrar-me"
-  REMEMBER_ME_HELP: "Defina um cookie persistente no seu navegador para permitir a autenticação de login entre as sessões."
-  REMEMBER_ME_STOLEN_COOKIE: "Outra pessoa usou seu login para acessar essa página. Todas as sessões foram encerradas. Por favor, entre com seu login e confirme seus dados."	
-  BUILTIN_CSS: "Use CSS embutido"
-  BUILTIN_CSS_HELP: "Inclui o CSS fornecido pelo plugin do administrador"
-  ROUTE: "Rota de login"
-  ROUTE_HELP: "Rota personalizada para uma página de login personalizada fornecida pelo seu tema"
-  ROUTE_REGISTER: "Rpta de registro"
-  ROUTE_REGISTER_HELP: "Rota para a página de registro. Confirme aqui se você quer usar a a página de registro embutida. Deixe vazio se você tem seu próprio formulário de registro"
-  USERNAME_NOT_VALID: "O nome de usuário deve ter de 3 a 16 caracteres, incluindo letras minúsculas, números, sinais de travessão e hífens. Letras maiúsculas, espaços e caracteres especiais não são aceitos"
-  USERNAME_NOT_AVAILABLE: "Usuário %s já existe, escolha outro nome de usuário!"
-  EMAIL_NOT_AVAILABLE: "Endereço de e-mail %s já existe, por favor escolha outro endereço de email!"
-  PASSWORD_NOT_VALID: "A senha deve conter pelo menos um número, uma letra maiúscula e uma letra minúscula, e pelo menos 8 caracteres ou mais"
-  PASSWORDS_DO_NOT_MATCH: "Senhas diferentes. Confirme se você informou a mesma senha"
-  USER_NEEDS_EMAIL_FIELD: "O usuário precisa de um campo de e-mail!"
-  EMAIL_SENDING_FAILURE: "Ocorreu um erro ao enviar o e-mail!"
-  ACTIVATION_EMAIL_SUBJECT: "Link para ativar sua conta no %s"
-  ACTIVATION_EMAIL_BODY: "<h1>Ativação da conta</h1><p>Olá %1$s, </p><p>Sua conta foi criada com sucesso em <b>%3$s</b>, mas você não pode fazer login até que ela seja ativada.</p><p><br/><a href=\"%2$s\" class=\"btn-primary\">Ative sua conta agora</a><br/><br/></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p><p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>"
-  ACTIVATION_NOTICE_MSG: "Olá %s, sua conta foi criada, confira seu e-mail para ativá-la!"
-  WELCOME_EMAIL_SUBJECT: "Seja Bem Vindo ao %s"
-  WELCOME_EMAIL_BODY: "<h1>Sua conta foi Ativada</h1><p>Olá %1$s, </p><p>Sua conta foi ativada com sucesso em <b>%3$s</b>. Utilize a senha padrão <strong>XqyLrr9Tzs</strong> para realizar seu primeiro acesso. Após o login, clique no seu nome e altere sua senha.</p><p><br/><a href=\"%2$s\/login\" class=\"btn-primary\">Faça já seu primeiro Acesso</a><br/><br/></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p><p class=\"word-break\"><a href=\"%2$s\/login\">%2$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>"
-  WELCOME_NOTICE_MSG: "Olá %s, sua conta foi criada com sucesso!"
-  NOTIFICATION_EMAIL_SUBJECT: "Novo usuário registrado em %s!"
-  NOTIFICATION_EMAIL_BODY: "<h1>Novo Usuário</h1><p>Olá, um novo usuário foi registrado e ativado no %1$s.</p><p><ul><li>Usuário: <b>%2$s</b></li><li>E-mail: <b>%3$s</b></ul><p><p><br/><a href=\"%4$s\" class=\"btn-primary\">Visitar %1$s</a><br/><br/></p>"
-  EMAIL_FOOTER: "Portal da Revenda"
-  ACTIVATION_LINK_EXPIRED: "Link de ativação expirado!"
-  USER_ACTIVATED_SUCCESSFULLY: "Conta ativada com Sucesso!"
-  USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: "Conta de usuário ativada, mas precisa ser habilitada!"
-  INVALID_REQUEST: "Requisição Inválida!"
-  USER_REGISTRATION: "Usuário Registrado!"
-  USER_REGISTRATION_ENABLED_HELP: "Habilita o registro do usuário"
-  VALIDATE_PASSWORD1_AND_PASSWORD2: "Validar senha informada duas vezes"
-  VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: "Validar e comparar dois campos diferentes para senha, chamados `password1` e `password2`. Habilite essa opção se você tem dois campos de senha no formulário de registro."
-  SET_USER_DISABLED: "Desativar o usuário"
-  SET_USER_DISABLED_HELP: "Melhor utilizar com o e-mail de ativação. Adiciona o usuário ao Grav, mas configura como inativo"
-  LOGIN_AFTER_REGISTRATION: "Entre com o usuário após ativação"
-  LOGIN_AFTER_REGISTRATION_HELP: "Entre com o usuário imediatamente após o registro. Se email de ativação for solicitado, o usuário será logado imediatamente após a ativação da conta"
-  SEND_ACTIVATION_EMAIL:  "Enviar email de ativação"
-  SEND_ACTIVATION_EMAIL_HELP: "Envia um email ao usuário para ativar sua conta. Habilitar a opção `Configurar usuário como inativo` quando usar este recurso, para que o usuário fique inativo e um email será enviado para ativar a conta"
-  SEND_NOTIFICATION_EMAIL: "Enviar email de notificação"
-  SEND_NOTIFICATION_EMAIL_HELP: "Notifica o administrador do site que um novo usuário foi registrado. O email sera enviado para o campo `To` no plugin de configuração de email"
-  SEND_WELCOME_EMAIL: "Envia email de boas vindas"
-  SEND_WELCOME_EMAIL_HELP: "Envia um email para o usuário recém registrado"
-  DEFAULT_VALUES: "Valores padrão"
-  DEFAULT_VALUES_HELP: "Lista de nomes e valores de campos associados, que serão adicionados ao perfil do usuário (arquivo yaml) por padrão, sem serem configuráveis pelo usuário. Separe vários valores com uma vírgula, sem espaços entre os valores"	
-  ADDITIONAL_PARAM_KEY: "Parâmetro"
-  ADDITIONAL_PARAM_VALUE: "Valor"
-  REGISTRATION_FIELDS: "Campos de registro"
-  REGISTRATION_FIELDS_HELP: "Adicione os campos que serão adicionados ao arquivo Yaml do usuário. Os campos não listados aqui não serão adicionados, mesmo que presentes no formulário de registro"
-  REGISTRATION_FIELD_KEY: "Nome do campo"
-  REDIRECT_AFTER_LOGIN: "Redirecione após login"
-  REDIRECT_AFTER_LOGIN_HELP: "Rota personalizada para redirecionar após login"
-  REDIRECT_AFTER_LOGOUT: "Redirecionar após logout"
-  REDIRECT_AFTER_LOGOUT_HELP: "Rota personalizada para redirecionar após logout"
-  REDIRECT_AFTER_REGISTRATION: "Redirecionar após registro"
-  REDIRECT_AFTER_REGISTRATION_HELP: "Rota personalizada para redirecionar após o registro"
-  OPTIONS: "Opções"
-  EMAIL_VALIDATION_MESSAGE: "O endereço de email deve ser válido!"
-  PASSWORD_VALIDATION_MESSAGE: "A senha deve conter pelo menos um número e uma letra maiúscula e minúscula e pelo menos 8 ou mais caracteres"
-  TIMEOUT_HELP: "Define o tempo limite da sessão em segundos quando o recurso Remember Me é ativado e verificado pelo usuário. O mínimo é 604800, o que significa 1 semana"
-  GROUPS_HELP: "Lista de grupos dos quais o novo usuário registrado fará parte, se houver"
-  SITE_ACCESS_HELP: "Lista de níveis de acesso ao site que o novo usuário registrado terá. eXEMPLO: `login` -> `true` "
-  WELCOME: "Bem Vindo"
-  REDIRECT_AFTER_ACTIVATION: "Redirecionar após a ativação do usuário"
-  REDIRECT_AFTER_ACTIVATION_HELP: "Usado se o usuário precisar ativar a conta por email. Uma vez ativado, este caminho será mostrado"
-  REGISTRATION_DISABLED: "Registro desativado"
-  USE_PARENT_ACL_LABEL: "Use regras de acesso pai"
-  USE_PARENT_ACL_HELP: "Verifique as regras de acesso pai se nenhuma regra estiver definida"
-  PROTECT_PROTECTED_PAGE_MEDIA_LABEL: "Proteja uma página de mídia protegida por login"
-  PROTECT_PROTECTED_PAGE_MEDIA_HELP: "Se ativada, a mídia de uma página protegida por login também é protegida por login e não pode ser vista a menos que esteja logado"
-  SECURITY_TAB: "Segurança"
-  MAX_RESETS_COUNT: "Contagem máxima de redefinições de senha"
-  MAX_RESETS_COUNT_HELP: "Configuração de proteção contra excessivas redefinições de senha (0 - ilimitado)"
-  MAX_RESETS_INTERVAL: "Intervalo máximo de redefinições de senha"
-  MAX_RESETS_INTERVAL_HELP: "O intervalo de tempo para a senha máxima redefine o valor da contagem"
-  FORGOT_CANNOT_RESET_IT_IS_BLOCKED: "Não é possível recuperar a senha para %s, funcionalidade de recuperar senha temporariamente bloqueada, por favor tente mais tarde (no máximo %s minutos)"
-  MAX_LOGINS_COUNT: "Contagem máxima de logins"
-  MAX_LOGINS_COUNT_HELP: "Configuração de proteção contra excessos (0 - ilimitado)"
-  MAX_LOGINS_INTERVAL: "Intervalo máximo de logins"
-  MAX_LOGINS_INTERVAL_HELP: "O intervalo de tempo para o valor da contagem de login"
-  TOO_MANY_LOGIN_ATTEMPTS: "Muitas tentativas, falha de login no tempo configurado (%s minutos)!"
-  SECONDS: "segundos"
-  MINUTES: "minutos"
-  RESETS: "redefinições"
-  ATTEMPTS: "tentativas"
-  ROUTES: "Rotas"
-  ROUTE_FORGOT: "Rota para esqueci a senha"
-  ROUTE_RESET: "Rota para redefenir a senha"
-  ROUTE_PROFILE: "Rota para perfil do usuário"
-  ROUTE_ACTIVATE: "Rota pra ativação do usuário"
-  LOGGED_OUT: "Você foi desconectado com sucesso!"
-  PAGE_RESTRICTED: "Acesso restrito, por favor faça login!"
-  DYNAMIC_VISIBILITY: "Visibilidade dinâmica da página"
-  DYNAMIC_VISIBILITY_HELP: "Permite o processamento dinâmico da base de visibilidade da página nas regras de acesso se login.visibility_requires_access estiver definido como true em uma página"
-  USER_IS_REMOTE_ONLY: "Este usuário foi autenticado com um serviço remoto, assim o perfil não pode ser salvo!"
-  2FA_TITLE: "Autenticação de 2 Fatores"
-  2FA_INSTRUCTIONS: "##### 2-Fator de autenticação\nVocê tem **2FA** habilitados nessa conta. Por favor, use seu aplicativo **2FA** e entre com os **6-digit code** para completar o processo de login."
-  2FA_REGEN_HINT: "A regeneração da senha exigirá que você atualize seu aplicativo de autenticação"
-  2FA_FAILED: "Código de autenticação inválido, por favor tente novamente!"
-  2FA_ENABLED: "2FA ativado"
-  2FA_ENABLED_HELP: "Ative a autenticação para todos os usuários"
-  2FA_CODE_INPUT: "000000"
-  2FA_SECRET: "Senha de autenticação"
-  2FA_SECRET_HELP: "Escaneie este QR Code no seu [aplicativo de autenticação](https://learn.getgrav.org/admin-panel/2fa#apps). Também é uma boa ideia salvar a senha em um local seguro, caso você precise reinstalar seu aplicativo. Verifique em [Grav docs](https://learn.getgrav.org/admin-panel/2fa) para mais informações"
-  2FA_REGENERATE: "Regenerar"
-  BTN_CANCEL: "Cancelar"
-  MANUALLY_ENABLE: "Habilitar manualmente"
-  MANUALLY_ENABLE_HELP: "Quando usar 'activation email' e 'notification email', você pode garantir auto-ativação do usuário, mas requer habilitação manual do usuário para fazer login"
-  IPV6_SUBNET_SIZE: "IPv6 tamanho da sub-rede"
-  IPV6_SUBNET_SIZE_HELP: "O número do endereço IPv6 normalmente atribuído a uma máquina"
+    USERNAME: Usuário
+    EMAIL: E-mail
+    USERNAME_EMAIL: Usuário/E-mail
+    PASSWORD: Senha
+    ACCESS_DENIED: 'Acesso negado'
+    LOGIN_FAILED: 'Falha no login'
+    LOGIN_SUCCESSFUL: 'Login efetuado com sucesso!'
+    BTN_LOGIN: Entrar
+    BTN_LOGOUT: Sair
+    BTN_FORGOT: Esqueci
+    BTN_REGISTER: Registrar
+    BTN_RESET: 'Recuperar Senha'
+    BTN_SEND_INSTRUCTIONS: 'Enviar e-mail para recuperação'
+    RESET_LINK_EXPIRED: 'O link de recuperação expirou, tente novamente!'
+    RESET_PASSWORD_RESET: 'Senha foi recuperada!'
+    RESET_INVALID_LINK: 'Link de recuperação de senha inválido, tente novamente!'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'As instruções para recuperar sua senha foram enviadas para seu e-mail!'
+    FORGOT_FAILED_TO_EMAIL: 'Falha ao tentar recuperar a senha, tente novamente mais tarde!'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'Não é possível recuperar a senha. Este site não está configurado para enviar e-mails!'
+    FORGOT_EMAIL_SUBJECT: '%s requer recuperação da senha'
+    FORGOT_EMAIL_BODY: '<h1>Recuperação da Senha</h1><p>Olá %1$s,</p><p>Foi feito um pedido no <b>%4$s</b> para recuperar sua senha.</p><p><br /><a href="%2$s" class="btn btn-primary">Clique aqui para recuperar sua senha</a><br /><br /></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Atenciosamente,<br /><br />%3$s</p>'
+    SESSION: '&ldquo;Lembrar-me&rdquo;-Session'
+    REMEMBER_ME: Lembrar-me
+    REMEMBER_ME_HELP: 'Defina um cookie persistente no seu navegador para permitir a autenticação de login entre as sessões.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Outra pessoa usou seu login para acessar essa página. Todas as sessões foram encerradas. Por favor, entre com seu login e confirme seus dados.'
+    BUILTIN_CSS: 'Use CSS embutido'
+    BUILTIN_CSS_HELP: 'Inclui o CSS fornecido pelo plugin do administrador'
+    ROUTE: 'Rota de login'
+    ROUTE_HELP: 'Rota personalizada para uma página de login personalizada fornecida pelo seu tema'
+    ROUTE_REGISTER: 'Rpta de registro'
+    ROUTE_REGISTER_HELP: 'Rota para a página de registro. Confirme aqui se você quer usar a a página de registro embutida. Deixe vazio se você tem seu próprio formulário de registro'
+    USERNAME_NOT_VALID: 'O nome de usuário deve ter de 3 a 16 caracteres, incluindo letras minúsculas, números, sinais de travessão e hífens. Letras maiúsculas, espaços e caracteres especiais não são aceitos'
+    USERNAME_NOT_AVAILABLE: 'Usuário %s já existe, escolha outro nome de usuário!'
+    EMAIL_NOT_AVAILABLE: 'Endereço de e-mail %s já existe, por favor escolha outro endereço de email!'
+    PASSWORD_NOT_VALID: 'A senha deve conter pelo menos um número, uma letra maiúscula e uma letra minúscula, e pelo menos 8 caracteres ou mais'
+    PASSWORDS_DO_NOT_MATCH: 'Senhas diferentes. Confirme se você informou a mesma senha'
+    USER_NEEDS_EMAIL_FIELD: 'O usuário precisa de um campo de e-mail!'
+    EMAIL_SENDING_FAILURE: 'Ocorreu um erro ao enviar o e-mail!'
+    ACTIVATION_EMAIL_SUBJECT: 'Link para ativar sua conta no %s'
+    ACTIVATION_EMAIL_BODY: '<h1>Ativação da conta</h1><p>Olá %1$s, </p><p>Sua conta foi criada com sucesso em <b>%3$s</b>, mas você não pode fazer login até que ela seja ativada.</p><p><br/><a href="%2$s" class="btn-primary">Ative sua conta agora</a><br/><br/></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    ACTIVATION_NOTICE_MSG: 'Olá %s, sua conta foi criada, confira seu e-mail para ativá-la!'
+    WELCOME_EMAIL_SUBJECT: 'Seja Bem Vindo ao %s'
+    WELCOME_EMAIL_BODY: '<h1>Sua conta foi Ativada</h1><p>Olá %1$s, </p><p>Sua conta foi ativada com sucesso em <b>%3$s</b>. Utilize a senha padrão <strong>XqyLrr9Tzs</strong> para realizar seu primeiro acesso. Após o login, clique no seu nome e altere sua senha.</p><p><br/><a href="%2$s/login" class="btn-primary">Faça já seu primeiro Acesso</a><br/><br/></p><p>Como alternativa, copie a seguinte URL na barra de endereços do navegador:</p><p class="word-break"><a href="%2$s/login">%2$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    WELCOME_NOTICE_MSG: 'Olá %s, sua conta foi criada com sucesso!'
+    NOTIFICATION_EMAIL_SUBJECT: 'Novo usuário registrado em %s!'
+    NOTIFICATION_EMAIL_BODY: '<h1>Novo Usuário</h1><p>Olá, um novo usuário foi registrado e ativado no %1$s.</p><p><ul><li>Usuário: <b>%2$s</b></li><li>E-mail: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Visitar %1$s</a><br/><br/></p>'
+    EMAIL_FOOTER: 'Portal da Revenda'
+    ACTIVATION_LINK_EXPIRED: 'Link de ativação expirado!'
+    USER_ACTIVATED_SUCCESSFULLY: 'Conta ativada com Sucesso!'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Conta de usuário ativada, mas precisa ser habilitada!'
+    INVALID_REQUEST: 'Requisição Inválida!'
+    USER_REGISTRATION: 'Usuário Registrado!'
+    USER_REGISTRATION_ENABLED_HELP: 'Habilita o registro do usuário'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Validar senha informada duas vezes'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Validar e comparar dois campos diferentes para senha, chamados `password1` e `password2`. Habilite essa opção se você tem dois campos de senha no formulário de registro.'
+    SET_USER_DISABLED: 'Desativar o usuário'
+    SET_USER_DISABLED_HELP: 'Melhor utilizar com o e-mail de ativação. Adiciona o usuário ao Grav, mas configura como inativo'
+    LOGIN_AFTER_REGISTRATION: 'Entre com o usuário após ativação'
+    LOGIN_AFTER_REGISTRATION_HELP: 'Entre com o usuário imediatamente após o registro. Se email de ativação for solicitado, o usuário será logado imediatamente após a ativação da conta'
+    SEND_ACTIVATION_EMAIL: 'Enviar email de ativação'
+    SEND_ACTIVATION_EMAIL_HELP: 'Envia um email ao usuário para ativar sua conta. Habilitar a opção `Configurar usuário como inativo` quando usar este recurso, para que o usuário fique inativo e um email será enviado para ativar a conta'
+    SEND_NOTIFICATION_EMAIL: 'Enviar email de notificação'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Notifica o administrador do site que um novo usuário foi registrado. O email sera enviado para o campo `To` no plugin de configuração de email'
+    SEND_WELCOME_EMAIL: 'Envia email de boas vindas'
+    SEND_WELCOME_EMAIL_HELP: 'Envia um email para o usuário recém registrado'
+    DEFAULT_VALUES: 'Valores padrão'
+    DEFAULT_VALUES_HELP: 'Lista de nomes e valores de campos associados, que serão adicionados ao perfil do usuário (arquivo yaml) por padrão, sem serem configuráveis pelo usuário. Separe vários valores com uma vírgula, sem espaços entre os valores'
+    ADDITIONAL_PARAM_KEY: Parâmetro
+    ADDITIONAL_PARAM_VALUE: Valor
+    REGISTRATION_FIELDS: 'Campos de registro'
+    REGISTRATION_FIELDS_HELP: 'Adicione os campos que serão adicionados ao arquivo Yaml do usuário. Os campos não listados aqui não serão adicionados, mesmo que presentes no formulário de registro'
+    REGISTRATION_FIELD_KEY: 'Nome do campo'
+    REDIRECT_AFTER_LOGIN: 'Redirecione após login'
+    REDIRECT_AFTER_LOGIN_HELP: 'Rota personalizada para redirecionar após login'
+    REDIRECT_AFTER_LOGOUT: 'Redirecionar após logout'
+    REDIRECT_AFTER_LOGOUT_HELP: 'Rota personalizada para redirecionar após logout'
+    REDIRECT_AFTER_REGISTRATION: 'Redirecionar após registro'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Rota personalizada para redirecionar após o registro'
+    OPTIONS: Opções
+    EMAIL_VALIDATION_MESSAGE: 'O endereço de email deve ser válido!'
+    PASSWORD_VALIDATION_MESSAGE: 'A senha deve conter pelo menos um número e uma letra maiúscula e minúscula e pelo menos 8 ou mais caracteres'
+    TIMEOUT_HELP: 'Define o tempo limite da sessão em segundos quando o recurso Remember Me é ativado e verificado pelo usuário. O mínimo é 604800, o que significa 1 semana'
+    GROUPS_HELP: 'Lista de grupos dos quais o novo usuário registrado fará parte, se houver'
+    SITE_ACCESS_HELP: 'Lista de níveis de acesso ao site que o novo usuário registrado terá. eXEMPLO: `login` -> `true` '
+    WELCOME: 'Bem Vindo'
+    REDIRECT_AFTER_ACTIVATION: 'Redirecionar após a ativação do usuário'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Usado se o usuário precisar ativar a conta por email. Uma vez ativado, este caminho será mostrado'
+    REGISTRATION_DISABLED: 'Registro desativado'
+    USE_PARENT_ACL_LABEL: 'Use regras de acesso pai'
+    USE_PARENT_ACL_HELP: 'Verifique as regras de acesso pai se nenhuma regra estiver definida'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Proteja uma página de mídia protegida por login'
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Se ativada, a mídia de uma página protegida por login também é protegida por login e não pode ser vista a menos que esteja logado'
+    SECURITY_TAB: Segurança
+    MAX_RESETS_COUNT: 'Contagem máxima de redefinições de senha'
+    MAX_RESETS_COUNT_HELP: 'Configuração de proteção contra excessivas redefinições de senha (0 - ilimitado)'
+    MAX_RESETS_INTERVAL: 'Intervalo máximo de redefinições de senha'
+    MAX_RESETS_INTERVAL_HELP: 'O intervalo de tempo para a senha máxima redefine o valor da contagem'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Não é possível recuperar a senha para %s, funcionalidade de recuperar senha temporariamente bloqueada, por favor tente mais tarde (no máximo %s minutos)'
+    MAX_LOGINS_COUNT: 'Contagem máxima de logins'
+    MAX_LOGINS_COUNT_HELP: 'Configuração de proteção contra excessos (0 - ilimitado)'
+    MAX_LOGINS_INTERVAL: 'Intervalo máximo de logins'
+    MAX_LOGINS_INTERVAL_HELP: 'O intervalo de tempo para o valor da contagem de login'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Muitas tentativas, falha de login no tempo configurado (%s minutos)!'
+    SECONDS: segundos
+    MINUTES: minutos
+    RESETS: redefinições
+    ATTEMPTS: tentativas
+    ROUTES: Rotas
+    ROUTE_FORGOT: 'Rota para esqueci a senha'
+    ROUTE_RESET: 'Rota para redefenir a senha'
+    ROUTE_PROFILE: 'Rota para perfil do usuário'
+    ROUTE_ACTIVATE: 'Rota pra ativação do usuário'
+    LOGGED_OUT: 'Você foi desconectado com sucesso!'
+    PAGE_RESTRICTED: 'Acesso restrito, por favor faça login!'
+    DYNAMIC_VISIBILITY: 'Visibilidade dinâmica da página'
+    DYNAMIC_VISIBILITY_HELP: 'Permite o processamento dinâmico da base de visibilidade da página nas regras de acesso se login.visibility_requires_access estiver definido como true em uma página'
+    USER_IS_REMOTE_ONLY: 'Este usuário foi autenticado com um serviço remoto, assim o perfil não pode ser salvo!'
+    2FA_TITLE: 'Autenticação de 2 Fatores'
+    2FA_INSTRUCTIONS: |-
+        ##### 2-Fator de autenticação
+        Você tem **2FA** habilitados nessa conta. Por favor, use seu aplicativo **2FA** e entre com os **6-digit code** para completar o processo de login.
+    2FA_REGEN_HINT: 'A regeneração da senha exigirá que você atualize seu aplicativo de autenticação'
+    2FA_FAILED: 'Código de autenticação inválido, por favor tente novamente!'
+    2FA_ENABLED: '2FA ativado'
+    2FA_ENABLED_HELP: 'Ative a autenticação para todos os usuários'
+    2FA_CODE_INPUT: '000000'
+    2FA_SECRET: 'Senha de autenticação'
+    2FA_SECRET_HELP: 'Escaneie este QR Code no seu [aplicativo de autenticação](https://learn.getgrav.org/admin-panel/2fa#apps). Também é uma boa ideia salvar a senha em um local seguro, caso você precise reinstalar seu aplicativo. Verifique em [Grav docs](https://learn.getgrav.org/admin-panel/2fa) para mais informações'
+    2FA_REGENERATE: Regenerar
+    BTN_CANCEL: Cancelar
+    MANUALLY_ENABLE: 'Habilitar manualmente'
+    MANUALLY_ENABLE_HELP: "Quando usar 'activation email' e 'notification email', você pode garantir auto-ativação do usuário, mas requer habilitação manual do usuário para fazer login"
+    IPV6_SUBNET_SIZE: 'IPv6 tamanho da sub-rede'
+    IPV6_SUBNET_SIZE_HELP: 'O número do endereço IPv6 normalmente atribuído a uma máquina'
+    2FA_CANCEL: Cancelar
+    2FA_CODE_REQUIRED: 'Insira o código do seu aplicativo autenticador para desativar a Autenticação de Dois Fatores ou regenerar o segredo.'
+    2FA_CODE_TOO_MANY: 'Muitos códigos incorretos. Tente novamente em %s minutos.'
+    2FA_CODE_WRONG: 'Esse código de Autenticação de Dois Fatores não está correto.'
+    2FA_CONFIRM_DISABLE: 'Confirmar desativação'
+    2FA_CURRENT_CODE: 'Código 2FA atual'
+    2FA_CURRENT_CODE_HELP: 'Necessário apenas para desativar a Autenticação de Dois Fatores ou regenerar o segredo: insira o código que seu aplicativo autenticador mostra agora.'
+    2FA_DISABLE: Desativar
+    2FA_DISABLE_PROMPT: 'Insira o código que seu aplicativo autenticador mostra agora para desativar a Autenticação de Dois Fatores.'
+    2FA_ENABLE: 'Ativar 2FA'
+    2FA_ENTER_CODE: 'Insira o código de 6 dígitos do seu aplicativo autenticador.'
+    2FA_FINISH_TEXT: 'Escaneie o código QR com seu aplicativo autenticador e insira o código de 6 dígitos exibido. A 2FA permanecerá desativada até que o código seja validado.'
+    2FA_FINISH_TITLE: 'Finalizar ativação da 2FA'
+    2FA_OFF_TEXT: 'Adicione uma segunda etapa ao login: um código de 6 dígitos de um aplicativo autenticador no seu celular.'
+    2FA_OFF_TITLE: 'A Autenticação de Dois Fatores está desativada'
+    2FA_ON_TEXT: 'Fazer login com sua senha solicitará o código do seu aplicativo autenticador.'
+    2FA_ON_TITLE: 'A Autenticação de Dois Fatores está ativada'
+    2FA_QR_ALT: 'Código QR para seu aplicativo autenticador'
+    2FA_REGENERATE_PROMPT: 'Insira o código que seu aplicativo autenticador mostra agora para substituir o segredo. A 2FA ficará desativada até que você verifique um código do novo código QR.'
+    2FA_REQUEST_FAILED: 'Algo não funcionou. Recarregue a página e tente novamente.'
+    2FA_SECRET_MANUAL: 'Segredo (para entrada manual)'
+    2FA_SECRET_NOT_SAVED: 'Não há código QR para validar esse código. Pressione Ativar 2FA para obter um.'
+    2FA_SETUP_CODE_REQUIRED: 'Insira o código que seu aplicativo autenticador mostra para o código QR para ativar a Autenticação de Dois Fatores.'
+    2FA_SETUP_CODE_WRONG: 'Esse código não corresponde ao código QR nesta página. Escaneie-o novamente no seu aplicativo autenticador e insira o código exibido.'
+    2FA_TURNED_OFF: 'A Autenticação de Dois Fatores foi desativada. O login não solicitará mais um código.'
+    2FA_TURNED_ON: 'A autenticação de dois fatores está ativada. Sempre que você entrar com sua senha, será solicitado o código do seu aplicativo autenticador.'
+    2FA_VERIFICATION_CODE: 'Código de verificação'
+    2FA_VERIFY_ENABLE: 'Verificar e ativar'
+    ACCOUNT_ACTIVATION: 'Ativação de conta'
+    ACCOUNT_MENU_BUTTON: 'Botão do Menu da Conta'
+    ACCOUNT_MENU_BUTTON_HELP: 'O que o menu da conta logada exibe no cabeçalho do site. Com o ícone, o nome da conta é movido para o topo do menu'
+    ACCOUNT_MENU_BUTTON_ICON: 'Ícone do usuário'
+    ACCOUNT_MENU_BUTTON_NAME: 'Nome da conta'
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Tentativa de registro</h1><p>Olá,</p><p>Alguém acabou de tentar registrar uma nova conta em <b>%1$s</b> usando este endereço de e-mail. Você já possui uma conta aqui, então nada foi alterado.</p><p>Se foi você e você não se lembra da sua senha, você pode redefini-la:</p><p><br/><a href="%2$s" class="btn-primary">Redefinir sua senha</a><br/><br/></p><p>Alternativamente, copie a seguinte URL na barra de endereço do seu navegador:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Se não foi você, você pode ignorar esta mensagem com segurança.</p><p><br/>Atenciosamente,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: 'Tentativa de registro em %s'
+    APPEARANCE: Aparência
+    BTN_MAGIC_LINK: 'Login por link'
+    BTN_MAGIC_SEND_LINK: 'Enviar link de acesso'
+    BTN_PASSKEY: 'Entrar com uma chave de acesso'
+    BTN_RESET_PASSWORD: 'Redefinir senha'
+    BTN_SUBMIT: Enviar
+    BTN_SUBMIT_PROFILE: Enviar
+    CONFIRM_NEW_PASSWORD: 'Confirmar nova senha'
+    CURRENT_PASSWORD: 'Senha atual'
+    CURRENT_PASSWORD_REQUIRED: 'Insira sua senha atual para definir uma nova.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Insira sua senha atual para alterar seu endereço de e-mail.'
+    CURRENT_PASSWORD_TOO_MANY: 'Muitas tentativas incorretas de senha. Por favor, tente novamente em %s minutos.'
+    CURRENT_PASSWORD_WRONG: 'Sua senha atual está incorreta.'
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>Endereço de e-mail alterado</h1><p>Olá %1$s,</p><p>O endereço de e-mail em sua conta <b>%2$s</b> agora é <b>%3$s</b>, portanto, os e-mails do site serão enviados para lá a partir de agora.</p><p>Se foi você quem fez essa alteração, não há mais nada a fazer. Se não foi, entre em contato com o administrador do site imediatamente.</p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'Seu endereço de e-mail em %s foi alterado'
+    EMAIL_CHANGE_CANCEL: 'Cancelar a alteração'
+    EMAIL_CHANGE_CANCELLED: 'Alteração de e-mail cancelada. Sua conta continua usando %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'A alteração de e-mail foi cancelada e sua conta continua usando %s. Se você não solicitou isso, outra pessoa pode estar conseguindo acessar sua conta; portanto, altere sua senha ou entre em contato com o administrador do site.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Este link não funciona mais. A alteração pode ter sido cancelada ou confirmada anteriormente, ou substituída por uma mais recente.'
+    EMAIL_CHANGE_CONFIRMED: 'Seu endereço de e-mail agora é %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Confirme seu endereço de e-mail</h1><p>Olá %1$s,</p><p>Você solicitou a alteração do endereço de e-mail em sua conta <b>%3$s</b> para este. Clique no botão abaixo para confirmá-lo. Sua conta manterá o endereço atual até que você faça isso.</p><p><br/><a href="%2$s" class="btn-primary">Confirme seu endereço de e-mail</a><br/><br/></p><p>Ou cole este link em seu navegador:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>O link funciona por 24 horas. Se você não solicitou essa alteração, ignore este e-mail e nada será alterado.</p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Confirme seu novo endereço de e-mail em %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Este link expirou. Faça login e envie um novo a partir do seu perfil.'
+    EMAIL_CHANGE_LINK_INVALID: 'Este link não funciona mais. Ele pode já ter sido usado ou substituído por um mais recente.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Não há nenhuma alteração de e-mail pendente.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>Alteração de e-mail solicitada</h1><p>Olá %1$s,</p><p>Alguém solicitou a alteração do endereço de e-mail em sua conta <b>%2$s</b> para <b>%3$s</b>. Nada muda até que o link que enviamos para esse endereço seja aberto.</p><p>Se foi você, não há nada a fazer. Se não foi, cancele a alteração agora:</p><p><br/><a href="%4$s" class="btn-primary">Cancelar a alteração</a><br/><br/></p><p>Ou cole este link em seu navegador:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Em seguida, altere sua senha ou entre em contato com o proprietário do site, pois outra pessoa pode estar conseguindo acessar sua conta.</p><p><br/>Atenciosamente,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Alguém solicitou a alteração do seu endereço de e-mail em %s'
+    EMAIL_CHANGE_RESEND: 'Enviar o link novamente'
+    EMAIL_CHANGE_SENT: 'Enviamos um link de confirmação para %s. Seu endereço de e-mail será alterado assim que você abri-lo.'
+    EMAIL_CHANGE_TOO_MANY: 'Muitas solicitações de alteração de e-mail. Por favor, tente novamente em %s minutos.'
+    EMAIL_CHANGE_WAITING: 'Sua alteração para <strong>%1$s</strong> está pendente. Abra o link que enviamos para esse endereço para confirmá-la. Até lá, sua conta continuará usando <strong>%2$s</strong>.'
+    EMAIL_LINKS: 'Links de e-mail'
+    ENTER_EMAIL: 'Insira seu e-mail'
+    ENTER_NEW_PASSWORD: 'Insira a nova senha'
+    ENTER_PASSWORD: 'Insira uma senha'
+    ENTER_PASSWORD_AGAIN: 'Insira a senha novamente'
+    FAILED_TO_SEND_EMAILS: 'Falha ao enviar e-mails para: %s'
+    FORGOT_PAGE_DESC: 'Insira seu e-mail para recuperar sua senha'
+    FORGOT_PAGE_HEADING: 'Recuperar sua senha'
+    FORGOT_PAGE_TITLE: 'Esqueceu a senha'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'A redefinição de senha está temporariamente indisponível. Entre em contato com o administrador do site.'
+    FULL_NAME: 'Nome completo'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">NOTA: Se você não iniciou este e-mail ou não reconhece o site de origem: <strong>„%s“</strong>, por favor, ignore ou exclua este e-mail.</div>'
+    INVALID_FORM: '<strong>Erro:</strong> Formulário inválido'
+    INVALID_INVITE_EMAILS: '<strong>Erro:</strong> Foi fornecida uma lista inválida de e-mails'
+    INVITATION_EMAIL_BODY: '<h1>Convite de Conta</h1><p>Olá, </p><p>Você foi convidado para participar de <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Crie sua Conta Agora</a><br/><br/></p><p>Alternativamente, copie a URL a seguir na barra de endereços do seu navegador:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Nós convidamos você a registrar uma conta no site.'
+    INVITATION_EMAIL_SUBJECT: 'Você foi convidado para participar de %s'
+    LOCKOUT_COLUMN_LABEL: Bloqueio
+    LOCKOUT_COLUMN_VALUE: 'Bloqueado (%s tentativas)'
+    LOCKOUT_NOT_LOCKED: '„%s” não foi bloqueado'
+    LOCKOUT_UNLOCKED: 'Limpo o bloqueio de login para „%s”'
+    LOCKOUT_UNLOCK_LABEL: 'Limpar bloqueio de login'
+    LOGIN_METHODS: 'Métodos de Login'
+    LOGIN_PAGE_HEADING: 'Login de Usuário'
+    LOGIN_PAGE_TITLE: Login
+    LOGIN_SECTION: Entrar
+    LOGOUT_SECTION: Sair
+    MAGIC_LINK: 'Link Mágico'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Não é possível enviar o link de login. Este site não está configurado para enviar e-mails.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Múltiplas contas foram encontradas para este e-mail. O login por link está temporariamente indisponível. Por favor, entre em contato com o administrador.'
+    MAGIC_LINK_ENABLED: 'Habilitar login por link mágico'
+    MAGIC_LINK_ENABLED_HELP: 'Permitir que usuários solicitem um link de login único por e-mail'
+    MAGIC_LINK_EXPIRED: 'O link de login expirou, por favor solicite um novo'
+    MAGIC_LINK_INVALID: 'Link de login inválido, por favor tente novamente'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Número máximo de solicitações de link mágico'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Configuração de proteção contra spam de link mágico (0 - sem limite)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Intervalo máximo de solicitações de link mágico'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Intervalo de tempo para a contagem máxima de solicitações de link mágico'
+    MAGIC_LINK_RATE_LIMITED: 'Muitas solicitações. Por favor, aguarde %s minutos antes de tentar novamente.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Rota após solicitação de link mágico'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Rota para redirecionar após solicitar um link de login mágico'
+    MAGIC_LINK_SENT: 'Se a conta existir, um link de acesso foi enviado por e-mail'
+    MAGIC_LINK_TTL: 'TTL do link mágico'
+    MAGIC_LINK_TTL_HELP: 'Por quanto tempo o link de login permanece válido, em minutos'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Link de Acesso</h1><p>Olá,</p><p>Você solicitou um link de acesso único para <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Entrar</a><br/><br/></p><p>Alternativamente, copie a seguinte URL na barra de endereços do seu navegador:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Atenciosamente,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Use o link único abaixo para entrar.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: 'Link de acesso %s'
+    MAGIC_PAGE_DESC: 'Insira seu endereço de e-mail para receber um link de acesso único.'
+    MAGIC_PAGE_TITLE: 'Entrar por link de e-mail'
+    MAX_2FA_COUNT: 'Contagem máxima de tentativas de 2FA'
+    MAX_2FA_COUNT_HELP: 'Quantos códigos de dois fatores incorretos podem ser enviados para uma conta antes que novas tentativas sejam recusadas (0 - sem limite)'
+    MAX_2FA_INTERVAL: 'Intervalo máximo de tentativas de 2FA'
+    MAX_2FA_INTERVAL_HELP: 'O intervalo de tempo para o valor da contagem máxima de tentativas de 2FA'
+    MAX_REGISTRATIONS_COUNT: 'Contagem máxima de tentativas de registro'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Quantas tentativas de registro um endereço pode fazer no período abaixo (0 - sem limite)'
+    MAX_REGISTRATIONS_INTERVAL: 'Intervalo máximo de tentativas de registro'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'O intervalo de tempo para o valor da contagem máxima de tentativas de registro'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Contagem máxima de tentativas de token'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Quantos links de redefinição de senha ou ativação de conta falhos podem ser enviados para uma conta antes que novas tentativas sejam recusadas (0 - sem limite)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Intervalo máximo de tentativas de token'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'O intervalo de tempo para o valor da contagem máxima de tentativas de token'
+    PAGE_ACCESS: 'Acesso à página'
+    PASSKEYS: 'Chaves de acesso'
+    PASSKEYS_ENABLED: 'Chaves de acesso'
+    PASSKEYS_ENABLED_HELP: 'Permite que contas adicionem passkeys aos seus perfis e façam login com elas, tanto no site quanto no Admin, sem a necessidade de senha. Uma passkey também funciona no lugar do código de Autenticação de Dois Fatores. Requer Grav 2 e HTTPS'
+    PASSKEYS_HELP: 'Uma passkey permite que você faça login com sua impressão digital, rosto ou PIN do dispositivo, a partir de um gerenciador de senhas como o 1Password, iCloud Keychain ou Gerenciador de Senhas do Google, ou uma chave de segurança. Ela funciona neste site e no Admin.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Tentativas falhas de passkey'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Respostas de passkey que falham de um endereço antes que ele precise aguardar'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Janela de tentativas falhas de passkey'
+    PASSKEYS_ORIGIN: 'Origem da passkey'
+    PASSKEYS_ORIGIN_HELP: 'O endereço que os navegadores relatam ao usar uma passkey, como https://example.com. Deixe vazio para usar system.custom_base_url, ou então o endereço da requisição. Defina quando o site estiver atrás de um proxy que altera o esquema ou a porta'
+    PASSKEYS_RP_ID: 'Domínio da passkey'
+    PASSKEYS_RP_ID_HELP: 'O host ao qual as passkeys pertencem. Deixe vazio para usar o host deste site. Um domínio pai (example.com para www.example.com) permite que as passkeys funcionem em seus subdomínios'
+    PASSKEY_ADD: 'Adicionar uma passkey'
+    PASSKEY_ADDED: 'Passkey adicionada (%s). A partir de agora, ela fará login automaticamente.'
+    PASSKEY_ADDED_ON: 'Adicionada %s'
+    PASSKEY_ALREADY_SAVED: 'Esse gerenciador de senhas ou dispositivo já possui uma passkey para esta conta.'
+    PASSKEY_CANCEL: Cancelar
+    PASSKEY_CANCELLED: 'Nenhuma passkey foi usada. Tente novamente quando estiver pronto, ou faça login com sua senha.'
+    PASSKEY_CONFIRM_CODE: 'Código de 2FA atual'
+    PASSKEY_CONFIRM_PASSWORD: 'Senha atual'
+    PASSKEY_EXPIRED: 'Demorou muito tempo. Por favor, tente novamente.'
+    PASSKEY_FAILED: 'Algo deu errado. Por favor, tente novamente.'
+    PASSKEY_IN_USE: 'Essa passkey já está em uso.'
+    PASSKEY_LAST_USED: 'último uso em %s'
+    PASSKEY_NEVER_USED: 'ainda não usada'
+    PASSKEY_NONE: 'Nenhuma passkey ainda.'
+    PASSKEY_NOT_CHECKED: 'Essa passkey não pôde ser verificada. Tente novamente ou use outro gerenciador de senhas ou dispositivo.'
+    PASSKEY_NOT_FOUND: 'Essa passkey não pertence a esta conta.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Essa passkey não pertence a esta conta. Tente outra ou insira seu código.'
+    PASSKEY_OR: ou
+    PASSKEY_PROOF_NONE: 'Defina primeiro uma senha ou autenticação de dois fatores em sua conta. Passkeys não podem ser adicionadas ou removidas apenas por um navegador autenticado.'
+    PASSKEY_PROOF_PASSWORD: 'Insira sua senha atual para alterar suas passkeys.'
+    PASSKEY_PROOF_WAIT: 'Muitas senhas incorretas. Tente novamente em %s minutos.'
+    PASSKEY_REMOVE: Remover
+    PASSKEY_REMOVED: 'Passkey removida (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Remover esta passkey? Ela não permitirá mais que você inicie sessão.'
+    PASSKEY_RENAME: Renomear
+    PASSKEY_SAVE: Salvar
+    PASSKEY_SIGN_IN_FAILED: 'Essa passkey não permitiu seu acesso. Se você a removeu da sua conta, inicie sessão com sua senha.'
+    PASSKEY_SYNCED: sincronizado
+    PASSKEY_TOO_MANY: 'Essa é a quantidade máxima de passkeys que uma conta pode ter. Remova uma que você não usa mais primeiro.'
+    PASSKEY_TOO_MANY_TRIES: 'Muitas tentativas de passkey. Aguarde alguns minutos e tente novamente.'
+    PASSKEY_UNREADABLE: 'O navegador enviou uma resposta que não pôde ser lida. Tente novamente.'
+    PASSKEY_UNSUPPORTED: 'Este navegador não pode usar passkeys aqui.'
+    PASSKEY_USE_INSTEAD: 'Usar minha passkey'
+    PASSKEY_WAITING: 'Aguardando sua passkey…'
+    PASSWORD_CHANGED: 'Sua senha foi alterada. Qualquer outro navegador autenticado na sua conta foi desconectado.'
+    PASSWORD_RESET: 'Redefinição de Senha'
+    PLUGIN_LOGIN_DISABLED: 'O plugin Login foi desativado'
+    PROFILE_NOT_UPDATED: 'Seu perfil não pôde ser atualizado'
+    PROFILE_PAGE_TITLE: Perfil
+    PROFILE_UPDATED: 'Seu perfil foi atualizado'
+    RATE_LIMITS: 'Limites de Taxa'
+    REDIRECT_TO_LOGIN: 'Redirecionar para o login'
+    REDIRECT_TO_LOGIN_HELP: 'O usuário deve ser redirecionado para uma página de login ou o login deve ser exibido na rota atual?'
+    REGISTER_PAGE_DESC: 'Crie uma nova conta de usuário preenchendo todos os campos obrigatórios abaixo:'
+    REGISTER_PAGE_HEADING: Registrar
+    REGISTER_PAGE_TITLE: 'Registrar Usuário'
+    REGISTRATION_EMAILS: E-mails
+    REGISTRATION_SECTION: Registro
+    REGISTRATION_THANK_YOU: 'Obrigado por se registrar.'
+    REMEMBER_ME_ALWAYS: 'Lembrar a cada login'
+    REMEMBER_ME_ALWAYS_HELP: 'Manter as pessoas conectadas após cada login no site, via senha, chave de acesso (passkey), link mágico ou serviço de login, sem perguntar. A caixa de seleção "Lembrar-me" do formulário de login é ocultada. Logins de administrador não são afetados.'
+    REQUIRE_TRUSTED_HOST: 'Exigir Host Confiável'
+    REQUIRE_TRUSTED_HOST_HELP: 'Quando ativado, e-mails de redefinição de senha, ativação, login mágico e convite não são enviados a menos que um Host do Site (ou a URL Base Personalizada do núcleo) esteja configurado, em vez de recorrer ao host da solicitação. Impede que esses links apontem para um host falsificado.'
+    RESET_PAGE_HEADING: 'Redefinição de Senha'
+    RESET_PAGE_TITLE: 'Redefinir senha'
+    ROUTE_AFTER_LOGIN: 'Rota após o login'
+    ROUTE_AFTER_LOGIN_HELP: 'Rota personalizada para redirecionar após o login'
+    ROUTE_AFTER_LOGOUT: 'Rota após o logout'
+    ROUTE_AFTER_LOGOUT_HELP: 'Rota personalizada para redirecionar após o logout'
+    ROUTE_CONFIRM_EMAIL: 'Rota de confirmação de alteração de e-mail'
+    ROUTE_MAGIC: 'Rota de solicitação de link mágico'
+    ROUTE_MAGIC_LOGIN: 'Rota de login por link mágico'
+    SESSIONS: Sessões
+    SESSION_USER_SYNC: 'Sincronizar Usuário na Sessão'
+    SESSION_USER_SYNC_HELP: 'Se ativado, o usuário na sessão é mantido em sincronia com o arquivo de usuário armazenado. AVISO: Este recurso pode quebrar alguns plugins existentes que atualizam o objeto de usuário na sessão sem salvá-lo no sistema de arquivos usando o método `$user->save()`.'
+    SHOW_PASSWORD_FORM: 'Mostrar Formulário de Senha'
+    SHOW_PASSWORD_FORM_HELP: 'Exibir o formulário de nome de usuário e senha na página de login do site; as telas de login do admin não são afetadas (o Admin2 tem sua própria configuração no plugin API). Desative-o para oferecer apenas outras opções de login, como botões de login único ou Login por link; o formulário ainda será exibido se não houver nenhuma outra opção. Ocultá-lo não bloqueia logins por senha. Outros plugins podem substituir esta configuração.'
+    SIGNED_OUT: 'Você foi desconectado. Por favor, entre novamente.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'A senha da sua conta foi alterada, portanto você foi desconectado. Por favor, entre novamente.'
+    SIGN_OUT_ALL_CLASSIC: 'Desconectar todos os usuários funciona no Admin2, ou no servidor com:'
+    SIGN_OUT_ALL_CONFIRM: 'Desconectar todas as contas agora, incluindo a sua? Todos terão que entrar novamente, e o Admin2 também solicitará que você faça o mesmo.'
+    SIGN_OUT_ALL_DONE: '%d contas foram desconectadas em todos os lugares; suas chaves de API continuam funcionando.'
+    SIGN_OUT_ALL_DONE_NONE: 'Nenhuma conta foi desconectada em todos os lugares.'
+    SIGN_OUT_ALL_DONE_ONE: '1 conta foi desconectada em todos os lugares; sua chave de API continua funcionando.'
+    SIGN_OUT_ALL_FAILED: 'Não foi possível desconectar: %s (veja o log do Grav).'
+    SIGN_OUT_ALL_HELP: "Finaliza as sessões do navegador, cookies 'lembrar-me' e logins no Admin2 de todas as contas, incluindo a sua, e as sessões de usuários sem um arquivo de conta (por exemplo, logins OAuth2 não salvos). Todos precisam entrar novamente, você também no Admin2; apenas seu próprio login no front-end neste navegador permanece. Contas, senhas e chaves de API permanecem como estão. Para uma conta: 'Desconectar em todos os lugares' na página do usuário ou na lista de Usuários no Admin2. No servidor, para uma conta ou para todos: `bin/plugin login sign-out`."
+    SIGN_OUT_ALL_LABEL: 'Desconectar todos os usuários'
+    SIGN_OUT_ALL_SESSIONS: 'Toda sessão que entrou antes de agora também foi encerrada, incluindo aquelas de usuários sem um arquivo de conta.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'As sessões de usuários sem um arquivo de conta não puderam ser encerradas: user/data/login/sign-out-all.yaml não pôde ser gravado (veja o log do Grav).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Apenas super administradores podem desconectar todos os usuários.'
+    SIGN_OUT_CONFIRM: "Desconectar esta conta de todos os navegadores e do Admin2? Seus cookies 'lembrar-me' também pararão de funcionar. A conta, sua senha e suas chaves de API permanecem como estão."
+    SIGN_OUT_DONE: 'Conta «%s» desconectada em todos os lugares.'
+    SIGN_OUT_LABEL: 'Desconectar em todos os lugares'
+    SIGN_OUT_NO_ACCOUNT: 'O usuário «%s» não existe.'
+    SIGN_OUT_RELOGIN: 'O Admin2 solicitará que você entre novamente.'
+    SIGN_OUT_SUPER_ONLY: 'Apenas super administradores podem desconectar contas de super administrador.'
+    SITE_HOST: 'Host do Site'
+    SITE_HOST_HELP: 'Para segurança extra, force esta URL a ser usada em todos os e-mails de redefinição de senha, ativação, login mágico e convite. Deixe vazio para usar a URL padrão do site'
+    TITLE: Título
+    TOO_MANY_2FA_ATTEMPTS: 'Muitos códigos de autenticação de dois fatores incorretos no tempo configurado (%s minutos)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Muitas tentativas de login falhas. Por favor, tente novamente em %s minutos'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Muitas tentativas de registro no tempo configurado (%s minutos)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Configurações de login'
+    TRUSTED_HOST_SAVED: 'Os links de e-mail agora usam {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Usar {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Você não tem acesso a esta página...'
+    UNAUTHORIZED_PAGE_TITLE: 'Não autorizado'
+    UNTRUSTED_HOST_NOTICE: 'Os links de e-mail ainda não estão vinculados a um host confiável, portanto, redefinição de senha, ativação, login mágico e e-mails de convite recorrem ao host da solicitação. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Como corrigir isso</a>'
+    USER_ACCOUNTS: 'Contas de usuário'
+    USER_ACCOUNT_DISABLED: 'Sua conta de usuário está desativada ou ainda não foi ativada.'
+    USER_INVITATION_INVALID: 'Este convite já foi utilizado ou nunca existiu.'
+    USER_PROFILE: 'Perfil de usuário'
+    USER_REGISTRATION_DISABLED: 'O registro de usuários foi desativado'
+    VERIFY_EMAIL_CHANGE: 'Confirmar alterações de e-mail'
+    VERIFY_EMAIL_CHANGE_HELP: 'Quando alguém altera seu e-mail no perfil, um link é enviado para o novo endereço e a conta só é alterada após a abertura do link. Administradores editando uma conta não são afetados.'

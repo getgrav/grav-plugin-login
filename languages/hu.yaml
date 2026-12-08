@@ -1,35 +1,379 @@
 PLUGIN_LOGIN:
-  ACCESS_DENIED: "Hozzáférés megtagadva..."
-  LOGIN_FAILED: "Sikertelen belépés..."
-  LOGIN_SUCCESSFUL: "Sikeresen beléptél."
-  LOGGED_OUT: "Sikeresen kiléptél."
-  BTN_LOGIN: "Belépés"
-  BTN_LOGOUT: "Kilépés"
-  BTN_FORGOT: "Elfelejtettem"
-  BTN_REGISTER: "Regisztráció"
-  BTN_RESET_PASSWORD: "Reset Password"
-  BTN_RESET: "Reset"
-  BTN_SEND_INSTRUCTIONS: "Send Reset Instructions"
-  BTN_SUBMIT: "Submit"
-  # as in "save profile"
-  BTN_SUBMIT_PROFILE: "Submit"
-  REMEMBER_ME: "Jegyezz meg"
-  REMEMBER_ME_HELP: "Elhelyezünk egy hosszú lejáratú sütit a böngésződben, hogy belépve maradhass két munkamenet között."
-  REMEMBER_ME_STOLEN_COOKIE: "Valaki a belépési adataid felhasználásával látogatta meg ezt az oldalt! Minden munkamenetet kiléptettünk. Kérlek, jelentkezz be ismét és ellenőrizd az adataidat."
-  BUILTIN_CSS: "Beépített CSS használata"
-  BUILTIN_CSS_HELP: "Az admin plugin által biztosított CSS beillesztése"
-  ROUTE: "Belépés útvonala"
-  ROUTE_HELP: "Egyedi útvonal egy egyedi belépő oldalhoz, melyet az aktuális téma biztosít"
-  ROUTE_REGISTER: "Regisztráció útvonala"
-  ROUTE_REGISTER_HELP: "A regisztrációs oldal elérési útja. Akkor állítsd be, ha a beépített regisztrációs oldalt szeretnéd használni"
-  USERNAME_NOT_VALID: "A felhasználónév 3-16 karakter hosszú legyen, tartalmazhat kisbetűket, számokat, aláhúzást és kötőjelet. Nagybetűk, szóköz és speciális karakterek használata nem megengedett"
-  USERNAME_NOT_AVAILABLE: "%s nevű felhasználó már létezik, kérlek válassz más felhasználónevet"
-  PASSWORD_NOT_VALID: "A jelszónak tartalmaznia kell legalább egy számot, egy kisbetűt és egy nagybetűt, valamint legalább 8 karakter hosszú kell, hogy legyen"
-  PASSWORDS_DO_NOT_MATCH: "A két jelszó nem egyezik meg. Győzödj meg róla, hogy azonos legyen a kettő"
-  PROFILE_UPDATED: "Your profile has been updated"
-  ENTER_EMAIL: "Enter your email"
-  ENTER_NEW_PASSWORD: "Enter new password"
-  ENTER_PASSWORD: "Enter a password"
-  ENTER_PASSWORD_AGAIN: "Enter the password again"
-  REGISTRATION_THANK_YOU: "Thank you for registering."
-  USER_ACCOUNT_DISABLED: "Your user account is disabled or it has not yet been activated."
+    ACCESS_DENIED: 'Hozzáférés megtagadva...'
+    LOGIN_FAILED: 'Sikertelen belépés...'
+    LOGIN_SUCCESSFUL: 'Sikeresen beléptél.'
+    LOGGED_OUT: 'Sikeresen kiléptél.'
+    BTN_LOGIN: Belépés
+    BTN_LOGOUT: Kilépés
+    BTN_FORGOT: Elfelejtettem
+    BTN_REGISTER: Regisztráció
+    BTN_RESET_PASSWORD: 'Reset Password'
+    BTN_RESET: Reset
+    BTN_SEND_INSTRUCTIONS: 'Send Reset Instructions'
+    BTN_SUBMIT: Submit
+    BTN_SUBMIT_PROFILE: Submit
+    REMEMBER_ME: 'Jegyezz meg'
+    REMEMBER_ME_HELP: 'Elhelyezünk egy hosszú lejáratú sütit a böngésződben, hogy belépve maradhass két munkamenet között.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Valaki a belépési adataid felhasználásával látogatta meg ezt az oldalt! Minden munkamenetet kiléptettünk. Kérlek, jelentkezz be ismét és ellenőrizd az adataidat.'
+    BUILTIN_CSS: 'Beépített CSS használata'
+    BUILTIN_CSS_HELP: 'Az admin plugin által biztosított CSS beillesztése'
+    ROUTE: 'Belépés útvonala'
+    ROUTE_HELP: 'Egyedi útvonal egy egyedi belépő oldalhoz, melyet az aktuális téma biztosít'
+    ROUTE_REGISTER: 'Regisztráció útvonala'
+    ROUTE_REGISTER_HELP: 'A regisztrációs oldal elérési útja. Akkor állítsd be, ha a beépített regisztrációs oldalt szeretnéd használni'
+    USERNAME_NOT_VALID: 'A felhasználónév 3-16 karakter hosszú legyen, tartalmazhat kisbetűket, számokat, aláhúzást és kötőjelet. Nagybetűk, szóköz és speciális karakterek használata nem megengedett'
+    USERNAME_NOT_AVAILABLE: '%s nevű felhasználó már létezik, kérlek válassz más felhasználónevet'
+    PASSWORD_NOT_VALID: 'A jelszónak tartalmaznia kell legalább egy számot, egy kisbetűt és egy nagybetűt, valamint legalább 8 karakter hosszú kell, hogy legyen'
+    PASSWORDS_DO_NOT_MATCH: 'A két jelszó nem egyezik meg. Győzödj meg róla, hogy azonos legyen a kettő'
+    PROFILE_UPDATED: 'Your profile has been updated'
+    ENTER_EMAIL: 'Enter your email'
+    ENTER_NEW_PASSWORD: 'Enter new password'
+    ENTER_PASSWORD: 'Enter a password'
+    ENTER_PASSWORD_AGAIN: 'Enter the password again'
+    REGISTRATION_THANK_YOU: 'Thank you for registering.'
+    USER_ACCOUNT_DISABLED: 'Your user account is disabled or it has not yet been activated.'
+    2FA_CANCEL: Mégse
+    2FA_CODE_INPUT: '000000'
+    2FA_CODE_REQUIRED: 'Adja meg a hitelesítő alkalmazásából származó kódot a kétlépcsős azonosítás (2FA) kikapcsolásához vagy a titkos kulcs újragenerálásához.'
+    2FA_CODE_TOO_MANY: 'Túl sok hibás kód. Kérjük, próbálja újra %s perc múlva.'
+    2FA_CODE_WRONG: 'A kétlépcsős azonosítás kódja helytelen.'
+    2FA_CONFIRM_DISABLE: 'Letiltás megerősítése'
+    2FA_CURRENT_CODE: 'Jelenlegi 2FA kód'
+    2FA_CURRENT_CODE_HELP: 'Csak a kétlépcsős azonosítás kikapcsolásához vagy a titkos kulcs újragenerálásához szükséges: adja meg a hitelesítő alkalmazásban éppen látható kódot.'
+    2FA_DISABLE: Letiltás
+    2FA_DISABLE_PROMPT: 'Adja meg a hitelesítő alkalmazásban éppen látható kódot a kétlépcsős azonosítás kikapcsolásához.'
+    2FA_ENABLE: '2FA engedélyezése'
+    2FA_ENABLED: '2FA engedélyezve'
+    2FA_ENABLED_HELP: 'Lehetővé teszi a kétlépcsős azonosítás beállítását a profiloldalon. Ha egy fiókon be van állítva a kétlépcsős azonosítás, a rendszer akkor is kérni fogja a kódot, ha ez a beállítás mást mond.'
+    2FA_ENTER_CODE: 'Adja meg a 6-jegyű kódot a hitelesítő alkalmazásából.'
+    2FA_FAILED: 'Érvénytelen kétlépcsős azonosítási kód, kérjük, próbálja újra...'
+    2FA_FINISH_TEXT: 'Olvassa be a QR-kódot a hitelesítő alkalmazásával, majd adja meg az alkalmazás által mutatott 6-jegyű kódot. A 2FA kikapcsolva marad, amíg a kód ellenőrzése sikeres nem lesz.'
+    2FA_FINISH_TITLE: '2FA engedélyezésének befejezése'
+    2FA_INSTRUCTIONS: |-
+        ##### Kétlépcsős azonosítás
+        Fiókján engedélyezve van a **2FA**. Kérjük, használja a **2FA** alkalmazását az aktuális **6-jegyű kód** megadásához a bejelentkezési folyamat befejezéséhez.
+    2FA_OFF_TEXT: 'Adjon hozzá egy második lépést a bejelentkezéshez: egy 6-jegyű kód a telefonján lévő hitelesítő alkalmazásból.'
+    2FA_OFF_TITLE: 'A kétlépcsős azonosítás ki van kapcsolva'
+    2FA_ON_TEXT: 'A jelszóval történő bejelentkezéskor a rendszer kéri a hitelesítő alkalmazás kódját.'
+    2FA_ON_TITLE: 'A kétlépcsős azonosítás be van kapcsolva'
+    2FA_QR_ALT: 'QR-kód a hitelesítő alkalmazásához'
+    2FA_REGENERATE: Újragenerálás
+    2FA_REGENERATE_PROMPT: 'Adja meg a hitelesítő alkalmazásában éppen látható kódot a titkos kulcs cseréjéhez. A 2FA ki lesz kapcsolva, amíg nem ellenőriz egy kódot az új QR-kódból.'
+    2FA_REGEN_HINT: 'A titkos kód újragenerálása után frissítened kell a hitelesítő alkalmazásodat.'
+    2FA_REQUEST_FAILED: 'Ez nem sikerült. Töltsd újra az oldalt és próbáld meg újra.'
+    2FA_SECRET: '2FA titkos kód'
+    2FA_SECRET_HELP: 'Olvasd be ezt a QR-kódot a [Hitelesítő alkalmazásodba](https://learn.getgrav.org/admin-panel/2fa#apps). Az is jó ötlet, ha biztonságos helyen elmented a titkos kódot arra az esetre, ha újra kellene telepítened az alkalmazást. További információkért tekintsd meg a [Grav dokumentációt](https://learn.getgrav.org/admin-panel/2fa).'
+    2FA_SECRET_MANUAL: 'Titkos kód (kézi bevitelhez)'
+    2FA_SECRET_NOT_SAVED: 'Nincs QR-kód, amihez ellenőrizni lehetne a kódot. Nyomd meg a 2FA engedélyezése gombot egy új kód beszerzéséhez.'
+    2FA_SETUP_CODE_REQUIRED: 'Írd be a hitelesítő alkalmazásodban a QR-kódhoz megjelenő kódot a kétlépcsős hitelesítés bekapcsolásához.'
+    2FA_SETUP_CODE_WRONG: 'A kód nem egyezik az oldalon lévő QR-kóddal. Olvasd be újra a hitelesítő alkalmazásba, és írd be az általa mutatott kódot.'
+    2FA_TITLE: 'Kétlépcsős hitelesítés'
+    2FA_TURNED_OFF: 'A kétlépcsős hitelesítés most ki van kapcsolva. A bejelentkezéshez már nem szükséges kód.'
+    2FA_TURNED_ON: 'A kétlépcsős hitelesítés most be van kapcsolva. Minden alkalommal, amikor jelszóval jelentkezel be, a rendszer kérni fogja a hitelesítő alkalmazásodból származó kódot.'
+    2FA_VERIFICATION_CODE: 'Ellenőrző kód'
+    2FA_VERIFY_ENABLE: 'Ellenőrzés és engedélyezés'
+    ACCOUNT_ACTIVATION: 'Fiók aktiválása'
+    ACCOUNT_MENU_BUTTON: 'Fiókmenü gomb'
+    ACCOUNT_MENU_BUTTON_HELP: 'Ez jelenik meg a bejelentkezett felhasználó menüjében az oldal fejlécében. Ikon használata esetén a felhasználónév a menü tetejére kerül'
+    ACCOUNT_MENU_BUTTON_ICON: 'Felhasználói ikon'
+    ACCOUNT_MENU_BUTTON_NAME: Fióknév
+    ACTIVATION_EMAIL_BODY: '<h1>Fiók aktiválása</h1><p>Szia %1$s!</p><p>A fiókod sikeresen létrejött a <b>%3$s</b> oldalon, de a bejelentkezéshez aktiválnod kell.</p><p><br/><a href="%2$s" class="btn-primary">Fiók aktiválása most</a><br/><br/></p><p>Alternatív megoldásként másold be az alábbi URL-t a böngésződ címsorába:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Üdvözlettel:<br/><br/>%4$s</p>'
+    ACTIVATION_EMAIL_SUBJECT: 'A fiókod aktiválása: %s'
+    ACTIVATION_LINK_EXPIRED: 'Az aktiváló link lejárt'
+    ACTIVATION_NOTICE_MSG: 'Szia %s, a fiókod létrejött. Kérjük, ellenőrizd az e-mailjeidet a teljes aktiváláshoz.'
+    ADDITIONAL_PARAM_KEY: Paraméter
+    ADDITIONAL_PARAM_VALUE: Érték
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Regisztrációs kísérlet</h1><p>Üdvözlünk!</p><p>Valaki épp most próbált meg új fiókot regisztrálni a <b>%1$s</b> oldalon ezzel az e-mail címmel. Mivel már van fiókod itt, semmi sem változott.</p><p>Ha te voltál az, és elfelejtetted a jelszavadat, itt alaphelyzetbe állíthatod:</p><p><br/><a href="%2$s" class="btn-primary">Jelszó visszaállítása</a><br/><br/></p><p>Alternatív megoldásként másold be az alábbi URL-t a böngésződ címsorába:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Ha nem te voltál, nyugodtan figyelmen kívül hagyhatod ezt az üzenetet.</p><p><br/>Üdvözlettel:<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: '%s regisztrációs kísérlet'
+    APPEARANCE: Megjelenés
+    ATTEMPTS: próbálkozás
+    BTN_CANCEL: Mégse
+    BTN_MAGIC_LINK: 'Bejelentkezés linken keresztül'
+    BTN_MAGIC_SEND_LINK: 'Bejelentkezési link küldése'
+    BTN_PASSKEY: 'Bejelentkezés jelkulccsal'
+    CONFIRM_NEW_PASSWORD: 'Új jelszó megerősítése'
+    CURRENT_PASSWORD: 'Jelenlegi jelszó'
+    CURRENT_PASSWORD_REQUIRED: 'Adja meg a jelenlegi jelszavát az új beállításához.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Adja meg a jelenlegi jelszavát az e-mail cím módosításához.'
+    CURRENT_PASSWORD_TOO_MANY: 'Túl sok hibás jelszó. Kérjük, próbálja újra %s perc múlva.'
+    CURRENT_PASSWORD_WRONG: 'A jelenlegi jelszava nem megfelelő.'
+    DEFAULT_VALUES: 'Alapértelmezett értékek'
+    DEFAULT_VALUES_HELP: 'A felhasználói profilhoz (yaml fájl) alapértelmezetten hozzáadandó mezőnevek és értékek listája, amelyeket a felhasználó nem módosíthat. A több értéket vesszővel válassza el, szóközök nélkül.'
+    DYNAMIC_VISIBILITY: 'Dinamikus oldal láthatóság'
+    DYNAMIC_VISIBILITY_HELP: 'Lehetővé teszi az oldal láthatóságának dinamikus kezelését a hozzáférési szabályok alapján, ha a login.visibility_requires_access beállítás igaz (true) az oldalon.'
+    EMAIL: E-mail
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>E-mail cím megváltoztatva</h1><p>Szia %1$s,</p><p>A <b>%2$s</b> fiókodhoz tartozó e-mail cím mostantól <b>%3$s</b>, így az oldalról érkező e-mailek ezentúl erre a címre érkeznek.</p><p>Ha te hajtottad végre ezt a változtatást, nincs több teendőd. Ha nem te voltál, azonnal vedd fel a kapcsolatot az oldal tulajdonosával.</p><p><br/>Üdvözlettel,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'Az e-mail címed a következő oldalon megváltozott: %s'
+    EMAIL_CHANGE_CANCEL: 'Változtatás visszavonása'
+    EMAIL_CHANGE_CANCELLED: 'E-mail cím módosítása visszavonva. A fiókod továbbra is a %s címet használja.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'Az e-mail cím módosítása vissza lett vonva, a fiókod továbbra is a %s címet használja. Ha nem te kérted a módosítást, valaki más hozzáférhetett a fiókodhoz, ezért változtasd meg a jelszavadat vagy lépj kapcsolatba az oldal tulajdonosával.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Ez a link már nem érvényes. A módosítás korábban már vissza lett vonva, meg lett erősítve, vagy egy újabb link váltotta fel.'
+    EMAIL_CHANGE_CONFIRMED: 'Az e-mail címed mostantól %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Erősítsd meg az e-mail címedet</h1><p>Szia %1$s,</p><p>Azt kérted, hogy a <b>%3$s</b> fiókodhoz tartozó e-mail címet erre a címre változtasd. Kattints az alábbi gombra a megerősítéshez. A fiókod a jelenlegi címet használja, amíg ezt meg nem teszed.</p><p><br/><a href="%2$s" class="btn-primary">E-mail cím megerősítése</a><br/><br/></p><p>Vagy másold be ezt a linket a böngésződbe:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>A link 24 órán át érvényes. Ha nem te kérted a módosítást, hagyd figyelmen kívül ezt az e-mailt, és semmi sem fog változni.</p><p><br/>Üdvözlettel,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Erősítsd meg az új e-mail címedet a következő oldalon: %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Ez a link lejárt. Jelentkezz be, és küldj egy újat a profilodból.'
+    EMAIL_CHANGE_LINK_INVALID: 'Ez a link már nem érvényes. Lehet, hogy már felhasználták, vagy egy újabb link váltotta fel.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Jelenleg nincs függőben lévő e-mail cím módosítás.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>E-mail cím módosítási kérelem</h1><p>Szia %1$s!</p><p>Valaki kezdeményezte a(z) <b>%2$s</b> fiókodhoz tartozó e-mail cím megváltoztatását erre: <b>%3$s</b>. Semmi sem változik, amíg a megadott címre küldött hivatkozást meg nem nyitod.</p><p>Ha te voltál, nincs teendőd. Ha nem te voltál, azonnal töröld a változtatást:</p><p><br/><a href="%4$s" class="btn-primary">Változtatás törlése</a><br/><br/></p><p>Vagy másold be ezt a hivatkozást a böngésződbe:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Ezután változtasd meg a jelszavadat, vagy lépj kapcsolatba a webhely tulajdonosával, mivel valaki más is hozzáférhetett a fiókodhoz.</p><p><br/>Üdvözlettel,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Valaki módosítani szerette volna az e-mail címedet a(z) %s webhelyen'
+    EMAIL_CHANGE_RESEND: 'Hivatkozás újraküldése'
+    EMAIL_CHANGE_SENT: 'Küldtünk egy megerősítő hivatkozást a(z) %s címre. Az e-mail címed a hivatkozás megnyitása után módosul.'
+    EMAIL_CHANGE_TOO_MANY: 'Túl sok e-mail cím módosítási kérelem. Kérjük, próbáld újra %s perc múlva.'
+    EMAIL_CHANGE_WAITING: 'A(z) <strong>%1$s</strong> címre történő módosítás várakozik. A megerősítéshez nyisd meg az erre a címre küldött hivatkozást. Addig a fiókod továbbra is a(z) <strong>%2$s</strong> címet használja.'
+    EMAIL_FOOTER: GetGrav.org
+    EMAIL_LINKS: 'E-mail hivatkozások'
+    EMAIL_NOT_AVAILABLE: 'A(z) %s e-mail cím már létezik, kérjük, válassz másikat.'
+    EMAIL_SENDING_FAILURE: 'Hiba történt az e-mail küldése során'
+    EMAIL_VALIDATION_MESSAGE: 'Érvényes e-mail címnek kell lennie'
+    FAILED_TO_SEND_EMAILS: 'Nem sikerült e-mailt küldeni a következő címekre: %s'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Nem állítható vissza a jelszó a következőhöz: %s; a jelszó-visszaállítás funkció átmenetileg zárolva, kérjük, próbáld később (maximum %s perc)'
+    FORGOT_EMAIL_BODY: '<h1>Jelszó-visszaállítás</h1><p>Kedves %1$s!</p><p>Kérelem érkezett a(z) <b>%4$s</b> webhelyen a jelszavad visszaállítására.</p><p><br /><a href="%2$s" class="btn-primary">Kattints ide a jelszavad visszaállításához</a><br /><br /></p><p>Alternatív megoldásként másold be a következő URL-t a böngésződ címsorába:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Üdvözlettel,<br /><br />%3$s</p>'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'A jelszó nem állítható vissza. Ez a webhely nincs beállítva e-mailek küldésére.'
+    FORGOT_EMAIL_SUBJECT: '%s jelszó-visszaállítási kérelem'
+    FORGOT_FAILED_TO_EMAIL: 'Nem sikerült elküldeni az utasításokat e-mailben, kérjük, próbáld újra később'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'Ha létezik fiók ezzel az e-mail címmel, akkor kiküldtük a jelszó-visszaállítási utasításokat'
+    FORGOT_PAGE_DESC: 'Add meg az e-mail címedet a jelszavad helyreállításához'
+    FORGOT_PAGE_HEADING: 'Jelszó helyreállítása'
+    FORGOT_PAGE_TITLE: 'Elfelejtett jelszó'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'A jelszó-visszaállítás átmenetileg nem érhető el. Kérjük, vedd fel a kapcsolatot a webhely rendszergazdájával.'
+    FULL_NAME: 'Teljes név'
+    GROUPS_HELP: 'Azon csoportok listája, amelyeknek az újonnan regisztrált felhasználó tagja lesz (ha van ilyen)'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">MEGJEGYZÉS: Ha nem te kezdeményezted ezt az e-mailt, vagy nem ismered fel a kezdeményező webhelyet: <strong>„%s”</strong>, kérjük, hagyd figyelmen kívül vagy töröld ezt az üzenetet.</div>'
+    INVALID_FORM: '<strong>Hiba:</strong> Érvénytelen űrlap'
+    INVALID_INVITE_EMAILS: '<strong>Hiba:</strong> Érvénytelen e-mail lista lett megadva'
+    INVALID_REQUEST: 'Érvénytelen kérés'
+    INVITATION_EMAIL_BODY: '<h1>Fiókmeghívó</h1><p>Szia!</p><p>Meghívást kaptál a(z) <b>%1$s</b> oldalra.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Fiók létrehozása most</a><br/><br/></p><p>Alternatív megoldásként másold be az alábbi URL-t a böngésződ címsorába:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Üdvözlettel,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Örülünk, hogy regisztrálsz az oldalra.'
+    INVITATION_EMAIL_SUBJECT: 'Meghívást kaptál a(z) %s oldalra'
+    IPV6_SUBNET_SIZE: 'IPv6 alhálózat mérete'
+    IPV6_SUBNET_SIZE_HELP: 'A géphez általában rendelt IPv6 címek száma'
+    LOCKOUT_COLUMN_LABEL: Zárolás
+    LOCKOUT_COLUMN_VALUE: 'Zárolva (%s kísérlet)'
+    LOCKOUT_NOT_LOCKED: '„%s” nem lett zárolva'
+    LOCKOUT_UNLOCKED: '„%s” bejelentkezési zárolása feloldva'
+    LOCKOUT_UNLOCK_LABEL: 'Bejelentkezési zárolás feloldása'
+    LOGIN_AFTER_REGISTRATION: 'Felhasználó bejelentkeztetése regisztráció után'
+    LOGIN_AFTER_REGISTRATION_HELP: 'A felhasználó automatikus bejelentkeztetése a regisztrációt követően. Ha e-mailes aktiválás szükséges, a felhasználó a fiók aktiválása után azonnal bejelentkezik'
+    LOGIN_METHODS: 'Bejelentkezési módok'
+    LOGIN_PAGE_HEADING: 'Felhasználói bejelentkezés'
+    LOGIN_PAGE_TITLE: Bejelentkezés
+    LOGIN_SECTION: Bejelentkezés
+    LOGOUT_SECTION: Kijelentkezés
+    MAGIC_LINK: 'Varázslink (Magic Link)'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Nem küldhető el a bejelentkezési link. Ez az oldal nincs beállítva e-mailek küldésére.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Több fiók is tartozik ehhez az e-mail címhez. A linkkel történő bejelentkezés átmenetileg nem elérhető. Kérjük, vedd fel a kapcsolatot az adminisztrátorral.'
+    MAGIC_LINK_ENABLED: 'Varázslinkes bejelentkezés engedélyezése'
+    MAGIC_LINK_ENABLED_HELP: 'Lehetővé teszi a felhasználók számára, hogy egyszer használatos bejelentkezési linket kérjenek e-mailben'
+    MAGIC_LINK_EXPIRED: 'A bejelentkezési link lejárt, kérlek igényelj egy újat'
+    MAGIC_LINK_INVALID: 'Érvénytelen bejelentkezési link, kérlek próbáld újra'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Magic-link kérések maximális száma'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Magic-link flood védelem beállítása (0 - nincs korlátozva)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Magic-link kérések maximális időköze'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Időköz a magic-link kérések maximális számához'
+    MAGIC_LINK_RATE_LIMITED: 'Túl sok kérés. Kérlek várj %s percet az újabb próbálkozás előtt.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Magic-link kérés utáni útvonal'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Átirányítási útvonal egy magic bejelentkezési link igénylése után'
+    MAGIC_LINK_SENT: 'Ha a fiók létezik, a bejelentkezési linket elküldtük e-mailben'
+    MAGIC_LINK_TTL: 'Magic-link érvényességi ideje (TTL)'
+    MAGIC_LINK_TTL_HELP: 'Mennyi ideig érvényes a bejelentkezési link, percekben kifejezve'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Bejelentkezési link</h1><p>Üdvözlünk,</p><p>Egyszeri bejelentkezési linket igényeltél a következőhöz: <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Bejelentkezés</a><br/><br/></p><p>Alternatív megoldásként másold be az alábbi URL-t a böngésződ címsorába:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Üdvözlettel,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Használd az alábbi egyszeri linket a bejelentkezéshez.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: '%s Bejelentkezési link'
+    MAGIC_PAGE_DESC: 'Add meg az e-mail címedet az egyszeri bejelentkezési link fogadásához.'
+    MAGIC_PAGE_TITLE: 'Bejelentkezés e-mail linken keresztül'
+    MANUALLY_ENABLE: 'Manuális engedélyezés'
+    MANUALLY_ENABLE_HELP: "Az 'aktiváló e-mail' és 'értesítő e-mail' használatakor biztosíthatod, hogy a felhasználó saját maga aktiválja a fiókját, de a felhasználó bejelentkezéséhez manuális engedélyezés szükséges"
+    MAX_2FA_COUNT: '2FA próbálkozások maximális száma'
+    MAX_2FA_COUNT_HELP: 'Hány hibás kétfaktoros kód küldhető be egy fiókhoz, mielőtt a további próbálkozásokat letiltjuk (0 - nincs korlátozva)'
+    MAX_2FA_INTERVAL: '2FA próbálkozások maximális időköze'
+    MAX_2FA_INTERVAL_HELP: 'A 2FA próbálkozások maximális számának időköze'
+    MAX_LOGINS_COUNT: 'Maximális bejelentkezések száma'
+    MAX_LOGINS_COUNT_HELP: 'Flood védelem beállítása (0 - nincs korlátozva)'
+    MAX_LOGINS_INTERVAL: 'Maximális bejelentkezési időköz'
+    MAX_LOGINS_INTERVAL_HELP: 'A bejelentkezések számának időintervalluma'
+    MAX_REGISTRATIONS_COUNT: 'Maximális regisztrációs kísérletek száma'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Hány regisztrációs kísérletet végezhet egy cím az alábbi időkereten belül (0 - nincs korlátozva)'
+    MAX_REGISTRATIONS_INTERVAL: 'Maximális regisztrációs kísérletek időköze'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'A maximális regisztrációs kísérletek számának időintervalluma'
+    MAX_RESETS_COUNT: 'Maximális jelszó-visszaállítások száma'
+    MAX_RESETS_COUNT_HELP: 'Jelszó-visszaállítási flood-védelem beállítása (0 - nincs korlátozva)'
+    MAX_RESETS_INTERVAL: 'Maximális jelszó-visszaállítások időköze'
+    MAX_RESETS_INTERVAL_HELP: 'A maximális jelszó-visszaállítások számának időintervalluma'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Maximális token-kísérletek száma'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Hány sikertelen jelszó-visszaállítási vagy fiókaktiválási link küldhető be egy fiókhoz, mielőtt a további kísérleteket elutasítja a rendszer (0 - nincs korlátozva)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Maximális token-kísérletek időköze'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'A maximális token-kísérletek számának időintervalluma'
+    MINUTES: perc
+    NOTIFICATION_EMAIL_BODY: '<h1>Új felhasználó</h1><p>Üdv, új felhasználó regisztrált a(z) %1$s oldalon.</p><p><ul><li>Felhasználónév: <b>%2$s</b></li><li>E-mail: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Látogassa meg a(z) %1$s oldalt</a><br/><br/></p>'
+    NOTIFICATION_EMAIL_SUBJECT: 'Új felhasználó a(z) %s oldalon'
+    OPTIONS: Beállítások
+    PAGE_ACCESS: 'Oldal hozzáférés'
+    PAGE_RESTRICTED: 'A hozzáférés korlátozott, kérjük jelentkezzen be...'
+    PASSKEYS: Jelszókulcsok
+    PASSKEYS_ENABLED: Jelszókulcsok
+    PASSKEYS_ENABLED_HELP: 'Lehetővé teszi a fiókok számára jelszókulcsok hozzáadását a profiljukhoz, és jelszó nélküli bejelentkezést a webhelyre és az Admin felületre. A jelszókulcs a kétlépcsős hitelesítési kód helyett is működik. Grav 2 és HTTPS szükséges hozzá.'
+    PASSKEYS_HELP: 'A jelszókulcs lehetővé teszi a bejelentkezést az ujjlenyomatával, arcával vagy eszköz PIN-kódjával, jelszókezelőből, például 1Password, iCloud Keychain vagy Google Jelszókezelő segítségével, vagy biztonsági kulccsal. Működik ezen a webhelyen és az Admin felületen is.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Sikertelen jelszókulcs-kísérletek'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'A passkey-válaszok száma, amelyek sikertelensége után egy adott címnek várnia kell'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Sikertelen passkey-kísérletek időablaka'
+    PASSKEYS_ORIGIN: Passkey-eredet
+    PASSKEYS_ORIGIN_HELP: 'Az a cím, amelyet a böngészők passkey használatakor jelentenek, például https://example.com. Hagyja üresen a system.custom_base_url használatához, vagy a kérés címének használatához. Állítsa be, ha az oldal olyan proxy mögött található, amely megváltoztatja a sémát vagy a portot'
+    PASSKEYS_RP_ID: Passkey-tartomány
+    PASSKEYS_RP_ID_HELP: 'A gazdagép, amelyhez a passkey-k tartoznak. Hagyja üresen az oldal gazdagépének használatához. Egy szülő tartomány (például example.com a www.example.com helyett) lehetővé teszi, hogy a passkey-k az aldomaineken is működjenek'
+    PASSKEY_ADD: 'Passkey hozzáadása'
+    PASSKEY_ADDED: 'Passkey hozzáadva (%s). Mostantól önállóan bejelentkezteti Önt.'
+    PASSKEY_ADDED_ON: 'Hozzáadva: %s'
+    PASSKEY_ALREADY_SAVED: 'Ez a jelszókezelő vagy eszköz már tárol egy passkey-t ehhez a fiókhoz.'
+    PASSKEY_CANCEL: Mégsem
+    PASSKEY_CANCELLED: 'Nem használt passkey-t. Próbálja újra, amikor készen áll, vagy jelentkezzen be jelszavával.'
+    PASSKEY_CONFIRM_CODE: 'Aktuális 2FA-kód'
+    PASSKEY_CONFIRM_PASSWORD: 'Aktuális jelszó'
+    PASSKEY_EXPIRED: 'Ez túl sokáig tartott. Kérjük, próbálja újra.'
+    PASSKEY_FAILED: 'Valami elromlott. Kérjük, próbálja újra.'
+    PASSKEY_IN_USE: 'Az a passkey már használatban van.'
+    PASSKEY_LAST_USED: 'utoljára használva: %s'
+    PASSKEY_NEVER_USED: 'még nincs használva'
+    PASSKEY_NONE: 'Még nincsenek passkey-k.'
+    PASSKEY_NOT_CHECKED: 'A passkey ellenőrzése nem sikerült. Próbálja újra, vagy használjon másik jelszókezelőt vagy eszközt.'
+    PASSKEY_NOT_FOUND: 'Az a passkey nem ehhez a fiókhoz tartozik.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Az a passkey nem ehhez a fiókhoz tartozik. Próbáljon egy másikat, vagy adja meg a kódját.'
+    PASSKEY_OR: vagy
+    PASSKEY_PROOF_NONE: 'Először állítson be jelszót vagy kétfaktoros hitelesítést a fiókján. A passkey-k nem adhatók hozzá vagy távolíthatók el kizárólag egy bejelentkezett böngészőből.'
+    PASSKEY_PROOF_PASSWORD: 'Adja meg jelenlegi jelszavát a jelkulcsai (passkeys) módosításához.'
+    PASSKEY_PROOF_WAIT: 'Túl sok hibás jelszó. Kérjük, próbálja újra %s perc múlva.'
+    PASSKEY_REMOVE: Eltávolítás
+    PASSKEY_REMOVED: 'Jelkulcs eltávolítva (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Eltávolítja ezt a jelkulcsot? A továbbiakban nem használhatja bejelentkezésre.'
+    PASSKEY_RENAME: Átnevezés
+    PASSKEY_SAVE: Mentés
+    PASSKEY_SIGN_IN_FAILED: 'A jelkulcs nem tette lehetővé a bejelentkezést. Ha eltávolította a fiókjából, jelentkezzen be a jelszavával.'
+    PASSKEY_SYNCED: szinkronizálva
+    PASSKEY_TOO_MANY: 'Elérte a fiókhoz tartozó jelkulcsok maximális számát. Először távolítson el egyet, amelyet már nem használ.'
+    PASSKEY_TOO_MANY_TRIES: 'Túl sok jelkulcs-próbálkozás. Kérjük, várjon néhány percet, majd próbálja újra.'
+    PASSKEY_UNREADABLE: 'A böngésző olvashatatlan választ küldött. Kérjük, próbálja újra.'
+    PASSKEY_UNSUPPORTED: 'Ez a böngésző nem használhat itt jelkulcsokat.'
+    PASSKEY_USE_INSTEAD: 'Inkább használja a jelkulcsát'
+    PASSKEY_WAITING: 'Várakozás a jelkulcsra…'
+    PASSWORD: Jelszó
+    PASSWORD_CHANGED: 'Jelszava megváltozott. Minden más, a fiókjába bejelentkezett böngészőből kijelentkeztettük.'
+    PASSWORD_RESET: Jelszó-visszaállítás
+    PASSWORD_VALIDATION_MESSAGE: 'A jelszónak legalább egy számot, egy kis- és egy nagybetűt kell tartalmaznia, és legalább 8 karakter hosszúnak kell lennie'
+    PLUGIN_LOGIN_DISABLED: 'A Login bővítmény le lett tiltva'
+    PROFILE_NOT_UPDATED: 'Profilja nem frissíthető'
+    PROFILE_PAGE_TITLE: Profil
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Alkalmazza az oldal <code>access</code> szabályait az oldalon keresztül kért médiákra, mint például a <code>/my-page/report.pdf</code>. Nem védi meg azokat a kéréseket, amelyek közvetlenül a fájl <code>user/pages/</code> alatti elérési útjára érkeznek, mivel a webszerver ezekre a Grav futtatása nélkül válaszol. Azokat a fájlokat, amelyeket névtelen látogatók soha nem olvashatnak, nem szabad oldalmédiumként tárolni.'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Bejelentkezéssel védett oldalmédia védelme'
+    RATE_LIMITS: Sebességkorlátozások
+    REDIRECT_AFTER_ACTIVATION: 'Felhasználói aktiválás utáni útvonal'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Akkor használatos, ha a felhasználónak e-mailben kell aktiválnia a fiókját. Az aktiválást követően ez az útvonal jelenik meg'
+    REDIRECT_AFTER_LOGIN: 'Átirányítás bejelentkezés után'
+    REDIRECT_AFTER_LOGIN_HELP: 'A felhasználó bejelentkezés után egy adott útvonalra legyen átirányítva?'
+    REDIRECT_AFTER_LOGOUT: 'Átirányítás kijelentkezés után'
+    REDIRECT_AFTER_LOGOUT_HELP: 'A felhasználó kijelentkezés után egy adott útvonalra legyen átirányítva?'
+    REDIRECT_AFTER_REGISTRATION: 'Regisztráció utáni útvonal'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Egyéni útvonal a regisztráció utáni átirányításhoz'
+    REDIRECT_TO_LOGIN: 'Átirányítás bejelentkezésre'
+    REDIRECT_TO_LOGIN_HELP: 'A felhasználó át legyen irányítva a bejelentkezési oldalra, vagy a jelenlegi útvonalon jelenjen meg a bejelentkezés?'
+    REGISTER_PAGE_DESC: 'Hozzon létre egy új felhasználói fiókot az alábbi kötelező mezők kitöltésével:'
+    REGISTER_PAGE_HEADING: Regisztráció
+    REGISTER_PAGE_TITLE: 'Felhasználó regisztrálása'
+    REGISTRATION_DISABLED: 'Regisztráció letiltva'
+    REGISTRATION_EMAILS: E-mailek
+    REGISTRATION_FIELDS: 'Regisztrációs mezők'
+    REGISTRATION_FIELDS_HELP: 'Adja hozzá azokat a mezőket, amelyek bekerülnek a felhasználó YAML fájljába. Az itt fel nem sorolt mezők akkor sem kerülnek hozzáadásra, ha jelen vannak a regisztrációs űrlapon'
+    REGISTRATION_FIELD_KEY: 'Mező neve'
+    REGISTRATION_SECTION: Regisztráció
+    REMEMBER_ME_ALWAYS: 'Minden bejelentkezés megjegyzése'
+    REMEMBER_ME_ALWAYS_HELP: 'A felhasználók minden bejelentkezést követően bejelentkezve maradnak az oldalon – jelszó, jelszókulcs, varázslink vagy bejelentkezési szolgáltatás használata esetén is – kérdezés nélkül. A bejelentkezési űrlap „Emlékezz rám” jelölőnégyzete el lesz rejtve. Az adminisztrátori bejelentkezéseket ez nem érinti'
+    REQUIRE_TRUSTED_HOST: 'Megbízható állomás megkövetelése'
+    REQUIRE_TRUSTED_HOST_HELP: 'Ha engedélyezve van, a jelszó-visszaállító, aktiváló, varázsbejelentkezési és meghívó e-mailek csak akkor kerülnek kiküldésre, ha egy Webhely-gazdagép (vagy a rendszer alapértelmezett Egyéni alap URL-je) be van állítva, ahelyett, hogy a kérést indító gazdagépet használná. Ez megakadályozza, hogy a linkek hamis gazdagépre mutassanak'
+    RESETS: visszaállítások
+    RESET_INVALID_LINK: 'Érvénytelen visszaállítási link lett használva, kérjük, próbálja újra'
+    RESET_LINK_EXPIRED: 'A jelszóvisszaállító link lejárt, kérlek próbáld újra'
+    RESET_PAGE_HEADING: 'Jelszó visszaállítása'
+    RESET_PAGE_TITLE: 'Jelszó visszaállítása'
+    RESET_PASSWORD_RESET: 'A jelszó visszaállítása sikeres'
+    ROUTES: Útvonalak
+    ROUTE_ACTIVATE: 'Felhasználói aktiválás útvonala'
+    ROUTE_AFTER_LOGIN: 'Bejelentkezés utáni útvonal'
+    ROUTE_AFTER_LOGIN_HELP: 'Egyéni útvonal a bejelentkezés utáni átirányításhoz'
+    ROUTE_AFTER_LOGOUT: 'Kijelentkezés utáni útvonal'
+    ROUTE_AFTER_LOGOUT_HELP: 'Egyéni útvonal a kijelentkezés utáni átirányításhoz'
+    ROUTE_CONFIRM_EMAIL: 'Emailcím-módosítás megerősítési útvonala'
+    ROUTE_FORGOT: 'Elfelejtett jelszó útvonala'
+    ROUTE_MAGIC: 'Varázslink igénylési útvonala'
+    ROUTE_MAGIC_LOGIN: 'Varázslink bejelentkezési útvonala'
+    ROUTE_PROFILE: 'Felhasználói profil útvonala'
+    ROUTE_RESET: 'Jelszóvisszaállítási útvonal'
+    SECONDS: másodperc
+    SECURITY_TAB: Biztonság
+    SEND_ACTIVATION_EMAIL: 'Aktiváló email küldése'
+    SEND_ACTIVATION_EMAIL_HELP: 'Emailt küld a felhasználónak a fiókja aktiválásához. Engedélyezd a „Felhasználó letiltása” opciót e funkció használatakor, így a felhasználó letiltott állapotba kerül, és egy emailt kap a fiókja aktiválásához'
+    SEND_NOTIFICATION_EMAIL: 'Értesítő email küldése'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Értesíti a webhely adminisztrátorát, hogy egy új felhasználó regisztrált. Az email az Email Plugin konfigurációjában megadott „Címzett” mezőbe kerül elküldésre'
+    SEND_WELCOME_EMAIL: 'Üdvözlő email küldése'
+    SEND_WELCOME_EMAIL_HELP: 'Emailt küld az újonnan regisztrált felhasználónak'
+    SESSION: '„Emlékezz rám”-munkamenet'
+    SESSIONS: Munkamenetek
+    SESSION_USER_SYNC: 'Felhasználó szinkronizálása a munkamenetben'
+    SESSION_USER_SYNC_HELP: 'Ha engedélyezve van, a munkamenetben lévő felhasználó szinkronban marad a tárolt felhasználói fájllal. FIGYELMEZTETÉS: Ez a funkció néhány meglévő bővítményt működésképtelenné tehet, amelyek a `$user->save()` metódus használata nélkül frissítik a felhasználói objektumot a munkamenetben.'
+    SET_USER_DISABLED: 'Felhasználó letiltása'
+    SET_USER_DISABLED_HELP: 'Leginkább az „Aktiváló e-mail küldése” funkcióval együtt érdemes használni. Hozzáadja a felhasználót a Grav-hoz, de letiltott állapotba helyezi.'
+    SHOW_PASSWORD_FORM: 'Jelszómező megjelenítése'
+    SHOW_PASSWORD_FORM_HELP: 'A felhasználónév és jelszó mező megjelenítése a webhely bejelentkezési oldalán; az adminisztrációs bejelentkezési képernyőket ez nem érinti (az Admin2 saját beállítással rendelkezik az API bővítményben). Kapcsolja ki, ha csak egyéb bejelentkezési lehetőségeket szeretne kínálni, például egyszeri bejelentkezést (SSO) vagy link általi bejelentkezést; az űrlap akkor is megjelenik, ha nincs egyéb lehetőség. Az elrejtése nem blokkolja a jelszavas bejelentkezést. Más bővítmények felülbírálhatják ezt a beállítást.'
+    SIGNED_OUT: 'Kijelentkezett. Kérjük, jelentkezzen be újra.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'Fiókja jelszava megváltozott, ezért kijelentkeztettük. Kérjük, jelentkezzen be újra.'
+    SIGN_OUT_ALL_CLASSIC: 'Az összes felhasználó kijelentkeztetése az Admin2-ben, vagy a szerveren a következő paranccsal lehetséges:'
+    SIGN_OUT_ALL_CONFIRM: 'Minden fiókot kijelentkeztet most, beleértve a sajátját is? Mindenkinek újra be kell jelentkeznie, és az Admin2 is kérni fogja.'
+    SIGN_OUT_ALL_DONE: '%d fiók mindenhol kijelentkeztetve; az API-kulcsaik továbbra is működnek.'
+    SIGN_OUT_ALL_DONE_NONE: 'Egyetlen fiók sem lett mindenhol kijelentkeztetve.'
+    SIGN_OUT_ALL_DONE_ONE: '1 fiók mindenhol kijelentkeztetve; az API-kulcsai továbbra is működnek.'
+    SIGN_OUT_ALL_FAILED: 'Nem sikerült kijelentkeztetni: %s (lásd a Grav naplót).'
+    SIGN_OUT_ALL_HELP: 'Befejezi a böngésző-munkameneteket, a „jegyezz meg” sütiket és az Admin2 bejelentkezéseket minden fióknál, beleértve a sajátját is, valamint azoknak a felhasználóknak a munkameneteit, akiknek nincs fiókkönyvtáruk (pl. nem mentett OAuth2 bejelentkezések). Mindenkinek újra be kell jelentkeznie, Önnek is az Admin2-ben; csak a saját előoldali bejelentkezése marad aktív ebben a böngészőben. A fiókok, jelszavak és API-kulcsok változatlanok maradnak. Egy fiók esetén: válassza a „Kijelentkeztetés mindenhonnan” lehetőséget a felhasználói oldalon vagy az Admin2 felhasználói listájában. Szerveren, egy vagy minden fiók esetén: `bin/plugin login sign-out`.'
+    SIGN_OUT_ALL_LABEL: 'Összes felhasználó kijelentkeztetése'
+    SIGN_OUT_ALL_SESSIONS: 'Minden mostani bejelentkezést megelőző munkamenet is lezárult, beleértve a fiókkönyvtár nélküli felhasználókét is.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'A fiókkönyvtár nélküli felhasználók munkameneteit nem sikerült lezárni: a user/data/login/sign-out-all.yaml fájlt nem lehetett írni (lásd a Grav naplót).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Csak szuperadminisztrátorok jelentkeztethetik ki az összes felhasználót.'
+    SIGN_OUT_CONFIRM: 'Kijelentkezteti ezt a fiókot minden böngészőből és az Admin2-ből? A „jegyezz meg” sütik is leállnak. A fiók, a jelszó és az API-kulcsok változatlanok maradnak.'
+    SIGN_OUT_DONE: '„%s” mindenhol kijelentkeztetve.'
+    SIGN_OUT_LABEL: 'Kijelentkeztetés mindenhonnan'
+    SIGN_OUT_NO_ACCOUNT: 'A(z) „%s” felhasználó nem létezik.'
+    SIGN_OUT_RELOGIN: 'Az Admin2 kérni fogja, hogy jelentkezzen be újra.'
+    SIGN_OUT_SUPER_ONLY: 'Csak szuperadminisztrátorok jelentkeztethetnek ki szuperadminisztrátor fiókokat.'
+    SITE_ACCESS_HELP: 'Az új regisztrált felhasználó webhely-hozzáférési szintjeinek listája. Példa: `login` -> `true` '
+    SITE_HOST: 'Webhely gazdagép (Site Host)'
+    SITE_HOST_HELP: 'Az extra biztonság érdekében kényszerítse ezen URL használatát minden jelszó-visszaállítási, aktiválási, varázsbejelentkezési és meghívó e-mailben. Hagyja üresen az alapértelmezett webhely URL használatához.'
+    TIMEOUT_HELP: 'Beállítja a munkamenet időtúllépését másodpercben, amikor a „Remember Me” engedélyezve van és a felhasználó bejelölte. A minimum 604800, ami 1 hetet jelent.'
+    TITLE: Cím
+    TOO_MANY_2FA_ATTEMPTS: 'Túl sok helytelen kétlépcsős kód a megadott időn belül (%s perc)'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Túl sok sikertelen bejelentkezési kísérlet a megadott időn belül (%s perc)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Túl sok sikertelen bejelentkezési kísérlet. Kérjük, próbálja újra %s perc múlva'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Túl sok regisztrációs kísérlet a megadott időn belül (%s perc)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Bejelentkezési beállítások'
+    TRUSTED_HOST_SAVED: 'Az e-mail linkek mostantól a következőt használják: {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: '{site_url} használata'
+    UNAUTHORIZED_PAGE_HEADING: 'Nincs hozzáférése ehhez az oldalhoz...'
+    UNAUTHORIZED_PAGE_TITLE: 'Nem engedélyezett'
+    UNTRUSTED_HOST_NOTICE: 'Az e-mail linkek még nincsenek egy megbízható gazdagéphez rendelve, ezért a jelszó-visszaállítási, aktiválási, varázsbejelentkezési és meghívó e-mailek a kérést indító gazdagépet használják. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Hogyan javítható ez</a>'
+    USERNAME: Felhasználónév
+    USERNAME_EMAIL: Felhasználónév/E-mail
+    USER_ACCOUNTS: 'Felhasználói fiókok'
+    USER_ACTIVATED_SUCCESSFULLY: 'Felhasználói fiók sikeresen aktiválva'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Felhasználói fiók aktiválva, de a fiók felülvizsgálat alatt áll'
+    USER_INVITATION_INVALID: 'Ezt a meghívót már felhasználták, vagy nem is létezett.'
+    USER_IS_REMOTE_ONLY: 'Ez a felhasználó távoli szolgáltatással hitelesített, ezért a profil nem menthető'
+    USER_NEEDS_EMAIL_FIELD: 'A felhasználónak szüksége van egy e-mail mezőre'
+    USER_PROFILE: 'Felhasználói profil'
+    USER_REGISTRATION: 'Felhasználói regisztráció'
+    USER_REGISTRATION_DISABLED: 'A felhasználói regisztráció le van tiltva'
+    USER_REGISTRATION_ENABLED_HELP: 'Felhasználói regisztráció engedélyezése'
+    USE_PARENT_ACL_HELP: 'Ellenőrizze a szülői hozzáférési szabályokat, ha nincsenek szabályok definiálva'
+    USE_PARENT_ACL_LABEL: 'Szülői hozzáférési szabályok használata'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Kétszer megadott jelszó ellenőrzése'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'A `password1` és `password2` nevű jelszómezők ellenőrzése és összehasonlítása. Engedélyezze ezt, ha két jelszómezővel rendelkezik a regisztrációs űrlapon'
+    VERIFY_EMAIL_CHANGE: 'E-mail cím változtatásának megerősítése'
+    VERIFY_EMAIL_CHANGE_HELP: 'Amikor valaki módosítja az e-mail címét a profiljában, egy link kerül az új címre, és a fiók csak akkor vált át, ha megnyitják azt. A fiókot szerkesztő adminisztrátorokra ez nem vonatkozik.'
+    WELCOME: Üdvözöljük
+    WELCOME_EMAIL_BODY: '<h1>Fiók létrehozva</h1><p>Szia %1$s!</p><p>A fiókod sikeresen létrejött a <b>%3$s</b> webhelyen.</p><p><br/><a href="%2$s" class="btn-primary">Bejelentkezés most</a><br/><br/></p><p>Alternatív megoldásként másold be az alábbi URL-t a böngésződ címsorába:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Üdvözlettel,<br/><br/>%4$s</p>'
+    WELCOME_EMAIL_SUBJECT: 'Üdvözöljük a %s webhelyen'
+    WELCOME_NOTICE_MSG: 'Szia %s, a fiókod sikeresen létrejött'

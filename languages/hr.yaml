@@ -1,54 +1,379 @@
 PLUGIN_LOGIN:
-  ACCESS_DENIED: "Pristup odbijen..."
-  LOGIN_FAILED: "Prijava nije uspjela..."
-  BTN_LOGIN: "Prijava"
-  BTN_LOGOUT: "Odjava"
-  BTN_FORGOT: "Zaboravih"
-  BTN_REGISTER: "Registriraj"
-  REMEMBER_ME: "Zapamti me"
-  BTN_RESET_PASSWORD: "Reset Password"
-  BTN_RESET: "Reset"
-  BTN_SEND_INSTRUCTIONS: "Send Reset Instructions"
-  BTN_SUBMIT: "Submit"
-  # as in "save profile"
-  BTN_SUBMIT_PROFILE: "Submit"
-  BUILTIN_CSS: "Koristi ugrađeni CSS"
-  BUILTIN_CSS_HELP: "Uključi CSS koji dolazi sa admin pluginom"
-  ROUTE: "Putanja prijave"
-  ROUTE_REGISTER: "Putanja registracije"
-  USERNAME_NOT_VALID: "Korisničko ime bi trebalo biti između 3 i 16 znakova, uključujući mala slova, brojeve, _, i crtice. VELIKA SLOVA, razmaci, i posebni znakovi nisu dopušteni"
-  USERNAME_NOT_AVAILABLE: "Korisničko ime %s već postoji, odaberi neko drugo"
-  PASSWORD_NOT_VALID: "Lozinka mora sadržavati bar jedan broj i jedno veliko i malo slovo, i bar još 8 ili više znakova"
-  PASSWORDS_DO_NOT_MATCH: "Lozinke se ne slažu. Poonovo provjeri da li si unio istu lozinku dva puta"
-  USER_NEEDS_EMAIL_FIELD: "Korisnik treba email polje"
-  EMAIL_SENDING_FAILURE: "Došlo je do greške pri slanju emaila"
-  ACTIVATION_LINK_EXPIRED: "Aktivacijski link je istekao"
-  USER_ACTIVATED_SUCCESSFULLY: "Korisnik je uspješno aktiviran"
-  INVALID_REQUEST: "Nevaljani zahtjev"
-  USER_REGISTRATION: "Registracija korisnika"
-  USER_REGISTRATION_ENABLED_HELP: "Omogući registraciju korisnika"
-  VALIDATE_PASSWORD1_AND_PASSWORD2: "Validiraj duplo unesenu lozinku"
-  VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: "Validiraj i usporedi dva različčita polja za lozinke, imenovana `lozinka1` i `lozinka2`. Omogući ovo ako imaš dva polja za lozinke u formularu registracije"
-  LOGIN_AFTER_REGISTRATION: "Ulogiraj korisnika nakon reegistracije"
-  LOGIN_AFTER_REGISTRATION_HELP: "Ulogiraj korisnika odmah nakon registracije. Ako je potrebna email aktivacija, korisnik će biti ulogiran odmah nakon aktiviranja računa"
-  SEND_ACTIVATION_EMAIL:  "Pošalji aktivacijski email"
-  SEND_ACTIVATION_EMAIL_HELP: "Šalje email korisniku da aktivira svoja račun."
-  SEND_NOTIFICATION_EMAIL: "Pošalji email obavijest"
-  SEND_NOTIFICATION_EMAIL_HELP: "Obavještava administratora da se novi korisnik registrirao. Email će biti poslan na `To` polje u Email Plugin konfiguraciji"
-  SEND_WELCOME_EMAIL: "Pošalji email dobrodošlice"
-  SEND_WELCOME_EMAIL_HELP: "Šalje email novoregistriranom korisniku"
-  DEFAULT_VALUES: "Određene vrijednosti"
-  DEFAULT_VALUES_HELP: "List of field names and values associated, that will be added to the user profile (yaml file) by default, without being configurable by the user. Separate multiple values with a comma, with no spaces between the values"
-  ADDITIONAL_PARAM_KEY: "Parametar"
-  ADDITIONAL_PARAM_VALUE: "Vrijednost"
-  REGISTRATION_FIELDS: "Registracijska polja"
-  REGISTRATION_FIELDS_HELP: "Add the fields that will be added to the user yaml file. Fields not listed here will not be added even if present in the registration form"
-  REGISTRATION_FIELD_KEY: "Ime polja"
-  OPTIONS: "Opcije"
-  PROFILE_UPDATED: "Your profile has been updated"
-  ENTER_EMAIL: "Enter your email"
-  ENTER_NEW_PASSWORD: "Enter new password"
-  ENTER_PASSWORD: "Enter a password"
-  ENTER_PASSWORD_AGAIN: "Enter the password again"
-  REGISTRATION_THANK_YOU: "Thank you for registering."
-  USER_ACCOUNT_DISABLED: "Your user account is disabled or it has not yet been activated."
+    ACCESS_DENIED: 'Pristup odbijen...'
+    LOGIN_FAILED: 'Prijava nije uspjela...'
+    BTN_LOGIN: Prijava
+    BTN_LOGOUT: Odjava
+    BTN_FORGOT: Zaboravih
+    BTN_REGISTER: Registriraj
+    REMEMBER_ME: 'Zapamti me'
+    BTN_RESET_PASSWORD: 'Reset Password'
+    BTN_RESET: Reset
+    BTN_SEND_INSTRUCTIONS: 'Send Reset Instructions'
+    BTN_SUBMIT: Submit
+    BTN_SUBMIT_PROFILE: Submit
+    BUILTIN_CSS: 'Koristi ugrađeni CSS'
+    BUILTIN_CSS_HELP: 'Uključi CSS koji dolazi sa admin pluginom'
+    ROUTE: 'Putanja prijave'
+    ROUTE_REGISTER: 'Putanja registracije'
+    USERNAME_NOT_VALID: 'Korisničko ime bi trebalo biti između 3 i 16 znakova, uključujući mala slova, brojeve, _, i crtice. VELIKA SLOVA, razmaci, i posebni znakovi nisu dopušteni'
+    USERNAME_NOT_AVAILABLE: 'Korisničko ime %s već postoji, odaberi neko drugo'
+    PASSWORD_NOT_VALID: 'Lozinka mora sadržavati bar jedan broj i jedno veliko i malo slovo, i bar još 8 ili više znakova'
+    PASSWORDS_DO_NOT_MATCH: 'Lozinke se ne slažu. Poonovo provjeri da li si unio istu lozinku dva puta'
+    USER_NEEDS_EMAIL_FIELD: 'Korisnik treba email polje'
+    EMAIL_SENDING_FAILURE: 'Došlo je do greške pri slanju emaila'
+    ACTIVATION_LINK_EXPIRED: 'Aktivacijski link je istekao'
+    USER_ACTIVATED_SUCCESSFULLY: 'Korisnik je uspješno aktiviran'
+    INVALID_REQUEST: 'Nevaljani zahtjev'
+    USER_REGISTRATION: 'Registracija korisnika'
+    USER_REGISTRATION_ENABLED_HELP: 'Omogući registraciju korisnika'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Validiraj duplo unesenu lozinku'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Validiraj i usporedi dva različčita polja za lozinke, imenovana `lozinka1` i `lozinka2`. Omogući ovo ako imaš dva polja za lozinke u formularu registracije'
+    LOGIN_AFTER_REGISTRATION: 'Ulogiraj korisnika nakon reegistracije'
+    LOGIN_AFTER_REGISTRATION_HELP: 'Ulogiraj korisnika odmah nakon registracije. Ako je potrebna email aktivacija, korisnik će biti ulogiran odmah nakon aktiviranja računa'
+    SEND_ACTIVATION_EMAIL: 'Pošalji aktivacijski email'
+    SEND_ACTIVATION_EMAIL_HELP: 'Šalje email korisniku da aktivira svoja račun.'
+    SEND_NOTIFICATION_EMAIL: 'Pošalji email obavijest'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Obavještava administratora da se novi korisnik registrirao. Email će biti poslan na `To` polje u Email Plugin konfiguraciji'
+    SEND_WELCOME_EMAIL: 'Pošalji email dobrodošlice'
+    SEND_WELCOME_EMAIL_HELP: 'Šalje email novoregistriranom korisniku'
+    DEFAULT_VALUES: 'Određene vrijednosti'
+    DEFAULT_VALUES_HELP: 'List of field names and values associated, that will be added to the user profile (yaml file) by default, without being configurable by the user. Separate multiple values with a comma, with no spaces between the values'
+    ADDITIONAL_PARAM_KEY: Parametar
+    ADDITIONAL_PARAM_VALUE: Vrijednost
+    REGISTRATION_FIELDS: 'Registracijska polja'
+    REGISTRATION_FIELDS_HELP: 'Add the fields that will be added to the user yaml file. Fields not listed here will not be added even if present in the registration form'
+    REGISTRATION_FIELD_KEY: 'Ime polja'
+    OPTIONS: Opcije
+    PROFILE_UPDATED: 'Your profile has been updated'
+    ENTER_EMAIL: 'Enter your email'
+    ENTER_NEW_PASSWORD: 'Enter new password'
+    ENTER_PASSWORD: 'Enter a password'
+    ENTER_PASSWORD_AGAIN: 'Enter the password again'
+    REGISTRATION_THANK_YOU: 'Thank you for registering.'
+    USER_ACCOUNT_DISABLED: 'Your user account is disabled or it has not yet been activated.'
+    2FA_CANCEL: Odustani
+    2FA_CODE_INPUT: '000000'
+    2FA_CODE_REQUIRED: 'Unesite kod iz svoje aplikacije za autentifikaciju kako biste isključili dvofaktorsku provjeru autentičnosti ili ponovno generirali tajni ključ.'
+    2FA_CODE_TOO_MANY: 'Previše pogrešnih kodova. Molimo pokušajte ponovo za %s minuta.'
+    2FA_CODE_WRONG: 'Taj kod za dvofaktorsku provjeru autentičnosti nije točan.'
+    2FA_CONFIRM_DISABLE: 'Potvrdi isključivanje'
+    2FA_CURRENT_CODE: 'Trenutni 2FA kod'
+    2FA_CURRENT_CODE_HELP: 'Potrebno samo za isključivanje dvofaktorske provjere autentičnosti ili ponovno generiranje tajnog ključa: unesite kod koji aplikacija za autentifikaciju sada prikazuje.'
+    2FA_DISABLE: Isključi
+    2FA_DISABLE_PROMPT: 'Unesite kod koji aplikacija za autentifikaciju sada prikazuje kako biste isključili dvofaktorsku provjeru autentičnosti.'
+    2FA_ENABLE: 'Omogući 2FA'
+    2FA_ENABLED: '2FA omogućena'
+    2FA_ENABLED_HELP: 'Nudi postavljanje dvofaktorske provjere autentičnosti na stranici profila. Od računa koji ima postavljenu dvofaktorsku provjeru autentičnosti uvijek se traži kod, bez obzira na ovu postavku.'
+    2FA_ENTER_CODE: 'Unesite 6-znamenkasti kod iz svoje aplikacije za autentifikaciju.'
+    2FA_FAILED: 'Nevažeći kod za dvofaktorsku provjeru autentičnosti, pokušajte ponovo...'
+    2FA_FINISH_TEXT: 'Skenirajte QR kod pomoću aplikacije za autentifikaciju, a zatim unesite 6-znamenkasti kod koji prikazuje. 2FA ostaje isključena dok se kod ne provjeri.'
+    2FA_FINISH_TITLE: 'Završi omogućavanje 2FA'
+    2FA_INSTRUCTIONS: |-
+        ##### Dvofaktorska provjera autentičnosti
+        Na ovom računu imate omogućenu **2FA**. Molimo koristite svoju **2FA** aplikaciju za unos trenutnog **6-znamenkastog koda** kako biste dovršili proces prijave.
+    2FA_OFF_TEXT: 'Dodajte drugi korak prijavi: 6-znamenkasti kod iz aplikacije za autentifikaciju na vašem telefonu.'
+    2FA_OFF_TITLE: 'Dvofaktorska provjera autentičnosti je isključena'
+    2FA_ON_TEXT: 'Prijava lozinkom traži kod iz aplikacije za autentifikaciju.'
+    2FA_ON_TITLE: 'Dvofaktorska provjera autentičnosti je uključena'
+    2FA_QR_ALT: 'QR kod za vašu aplikaciju za autentifikaciju'
+    2FA_REGENERATE: 'Ponovno generiraj'
+    2FA_REGENERATE_PROMPT: 'Unesite kod koji aplikacija za autentifikaciju sada prikazuje kako biste zamijenili tajni ključ. 2FA je isključena dok ne potvrdite kod iz novog QR koda.'
+    2FA_REGEN_HINT: 'Regeneriranje tajnog ključa zahtijevat će od vas da ažurirate svoju aplikaciju za autentifikaciju'
+    2FA_REQUEST_FAILED: 'To nije uspjelo. Osvježite stranicu i pokušajte ponovno.'
+    2FA_SECRET: '2FA tajni ključ'
+    2FA_SECRET_HELP: 'Skenirajte ovaj QR kod u svoju [aplikaciju za autentifikaciju](https://learn.getgrav.org/admin-panel/2fa#apps). Također je dobra ideja sigurnosno kopirati tajni ključ na sigurno mjesto, u slučaju da trebate ponovno instalirati aplikaciju. Provjerite [Grav dokumentaciju](https://learn.getgrav.org/admin-panel/2fa) za više informacija '
+    2FA_SECRET_MANUAL: 'Tajni ključ (za ručni unos)'
+    2FA_SECRET_NOT_SAVED: 'Ne postoji QR kod s kojim bi se provjerio taj kod. Pritisnite Omogući 2FA da biste ga dobili.'
+    2FA_SETUP_CODE_REQUIRED: 'Unesite kod koji vaša aplikacija za autentifikaciju prikazuje za QR kod kako biste uključili dvostruku autentifikaciju.'
+    2FA_SETUP_CODE_WRONG: 'Taj kod se ne podudara s QR kodom na ovoj stranici. Ponovno ga skenirajte u svoju aplikaciju za autentifikaciju i unesite kod koji ona prikazuje.'
+    2FA_TITLE: 'Dvostruka autentifikacija'
+    2FA_TURNED_OFF: 'Dvostruka autentifikacija je sada isključena. Prijava više ne zahtijeva kod.'
+    2FA_TURNED_ON: 'Dvostruka autentifikacija je sada uključena. Svaki put kada se prijavite svojom lozinkom, od vas će se tražiti kod iz vaše aplikacije za autentifikaciju.'
+    2FA_VERIFICATION_CODE: 'Verifikacijski kod'
+    2FA_VERIFY_ENABLE: 'Potvrdi i omogući'
+    ACCOUNT_ACTIVATION: 'Aktivacija računa'
+    ACCOUNT_MENU_BUTTON: 'Gumb izbornika računa'
+    ACCOUNT_MENU_BUTTON_HELP: 'Ono što se prikazuje u izborniku prijavljenog računa u zaglavlju stranice. S ikonom, ime računa pomiče se na vrh izbornika'
+    ACCOUNT_MENU_BUTTON_ICON: 'Ikona korisnika'
+    ACCOUNT_MENU_BUTTON_NAME: 'Ime računa'
+    ACTIVATION_EMAIL_BODY: '<h1>Aktivacija računa</h1><p>Pozdrav %1$s, </p><p>Vaš račun je uspješno kreiran na <b>%3$s</b>, ali se ne možete prijaviti dok ga ne aktivirate.</p><p><br/><a href="%2$s" class="btn-primary">Aktivirajte svoj račun sada</a><br/><br/></p><p>Alternativno, kopirajte sljedeći URL u adresnu traku svog preglednika:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    ACTIVATION_EMAIL_SUBJECT: 'Aktivirajte svoj račun na %s'
+    ACTIVATION_NOTICE_MSG: 'Pozdrav %s, vaš račun je kreiran, molimo provjerite e-poštu da biste ga u potpunosti aktivirali'
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Pokušaj registracije</h1><p>Pozdrav,</p><p>Netko je upravo pokušao registrirati novi račun na <b>%1$s</b> koristeći ovu adresu e-pošte. Ovdje već imate račun, pa se ništa nije promijenilo.</p><p>Ako ste to bili vi i ne možete se sjetiti svoje lozinke, možete je resetirati:</p><p><br/><a href="%2$s" class="btn-primary">Resetirajte svoju lozinku</a><br/><br/></p><p>Alternativno, kopirajte sljedeći URL u adresnu traku svog preglednika:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Ako to niste bili vi, možete sigurno ignorirati ovu poruku.</p><p><br/>Srdačan pozdrav,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: 'Pokušaj registracije na %s'
+    APPEARANCE: Izgled
+    ATTEMPTS: pokušaja
+    BTN_CANCEL: Odustani
+    BTN_MAGIC_LINK: 'Prijava putem poveznice'
+    BTN_MAGIC_SEND_LINK: 'Pošalji poveznicu za prijavu'
+    BTN_PASSKEY: 'Prijavite se pomoću pristupnog ključa'
+    CONFIRM_NEW_PASSWORD: 'Potvrdite novu lozinku'
+    CURRENT_PASSWORD: 'Trenutna lozinka'
+    CURRENT_PASSWORD_REQUIRED: 'Unesite trenutnu lozinku kako biste postavili novu.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Unesite trenutnu lozinku kako biste promijenili adresu e-pošte.'
+    CURRENT_PASSWORD_TOO_MANY: 'Previše pogrešnih lozinki. Molimo pokušajte ponovno za %s minuta.'
+    CURRENT_PASSWORD_WRONG: 'Vaša trenutna lozinka nije točna.'
+    DYNAMIC_VISIBILITY: 'Dinamička vidljivost stranice'
+    DYNAMIC_VISIBILITY_HELP: 'Omogućuje dinamičku obradu vidljivosti stranice na temelju pravila pristupa ako je login.visibility_requires_access postavljeno na true na stranici'
+    EMAIL: E-pošta
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>Adresa e-pošte je promijenjena</h1><p>Bok %1$s,</p><p>Adresa e-pošte na vašem <b>%2$s</b> računu sada je <b>%3$s</b>, tako da će e-poruke s ove stranice od sada stizati na tu adresu.</p><p>Ako ste vi napravili ovu izmjenu, ne morate ništa više učiniti. Ako niste, odmah kontaktirajte vlasnika stranice.</p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'Vaša adresa e-pošte na %s je promijenjena'
+    EMAIL_CHANGE_CANCEL: 'Otkaži izmjenu'
+    EMAIL_CHANGE_CANCELLED: 'Izmjena e-pošte je otkazana. Vaš račun i dalje koristi %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'Izmjena e-pošte je otkazana i vaš račun i dalje koristi %s. Ako niste vi zatražili izmjenu, možda se netko drugi može prijaviti na vaš račun, stoga promijenite lozinku ili kontaktirajte vlasnika stranice.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Ova poveznica više ne radi. Izmjena je možda već otkazana ili potvrđena, ili zamijenjena novijom.'
+    EMAIL_CHANGE_CONFIRMED: 'Vaša adresa e-pošte sada je %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Potvrdite svoju adresu e-pošte</h1><p>Bok %1$s,</p><p>Zatražili ste promjenu adrese e-pošte na svom <b>%3$s</b> računu na ovu adresu. Kliknite gumb ispod kako biste je potvrdili. Vaš račun zadržava trenutnu adresu sve dok to ne učinite.</p><p><br/><a href="%2$s" class="btn-primary">Potvrdite svoju adresu e-pošte</a><br/><br/></p><p>Ili zalijepite ovu poveznicu u svoj preglednik:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Poveznica vrijedi 24 sata. Ako niste zatražili ovu izmjenu, zanemarite ovu e-poruku i ništa se neće promijeniti.</p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Potvrdite svoju novu adresu e-pošte na %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Ova poveznica je istekla. Prijavite se i pošaljite novu sa svog profila.'
+    EMAIL_CHANGE_LINK_INVALID: 'Ova poveznica više ne radi. Možda je već iskorištena ili zamijenjena novijom.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Nema izmjene e-pošte na čekanju.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>Zatražena izmjena adrese e-pošte</h1><p>Bok %1$s,</p><p>Netko je zatražio promjenu adrese e-pošte na vašem <b>%2$s</b> računu na <b>%3$s</b>. Ništa se ne mijenja dok se ne otvori poveznica koju smo poslali na tu adresu.</p><p>Ako ste to bili vi, ne morate ništa učiniti. Ako niste, odmah otkažite izmjenu:</p><p><br/><a href="%4$s" class="btn-primary">Otkažite izmjenu</a><br/><br/></p><p>Ili zalijepite ovu poveznicu u svoj preglednik:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Zatim promijenite lozinku ili kontaktirajte vlasnika stranice, jer možda se netko drugi može prijaviti na vaš račun.</p><p><br/>Srdačan pozdrav,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Netko je zatražio promjenu vaše adrese e-pošte na %s'
+    EMAIL_CHANGE_RESEND: 'Ponovno pošalji poveznicu'
+    EMAIL_CHANGE_SENT: 'Poslali smo poveznicu za potvrdu na %s. Vaša se adresa e-pošte mijenja nakon što je otvorite.'
+    EMAIL_CHANGE_TOO_MANY: 'Previše zahtjeva za promjenu e-adrese. Molimo pokušajte ponovo za %s minuta.'
+    EMAIL_CHANGE_WAITING: 'Vaša promjena na <strong>%1$s</strong> čeka na potvrdu. Otvorite poveznicu koju smo poslali na tu adresu kako biste je potvrdili. Do tada vaš račun i dalje koristi <strong>%2$s</strong>.'
+    EMAIL_FOOTER: GetGrav.org
+    EMAIL_LINKS: 'Poveznice e-pošte'
+    EMAIL_NOT_AVAILABLE: 'E-adresa %s već postoji, molimo odaberite drugu e-adresu'
+    EMAIL_VALIDATION_MESSAGE: 'Mora biti važeća e-adresa'
+    FAILED_TO_SEND_EMAILS: 'Slanje e-pošte na sljedeće adrese nije uspjelo: %s'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Nije moguće poništiti lozinku za %s, funkcionalnost poništavanja lozinke je privremeno blokirana, molimo pokušajte kasnije (najviše %s minuta)'
+    FORGOT_EMAIL_BODY: '<h1>Poništavanje lozinke</h1><p>Poštovani %1$s,</p><p>Na <b>%4$s</b> podnesen je zahtjev za poništavanje vaše lozinke.</p><p><br /><a href="%2$s" class="btn-primary">Kliknite ovdje za poništavanje lozinke</a><br /><br /></p><p>Alternativno, kopirajte sljedeću poveznicu u adresnu traku vašeg preglednika:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Srdačan pozdrav,<br /><br />%3$s</p>'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'Nije moguće poništiti lozinku. Ova stranica nije konfigurirana za slanje e-pošte'
+    FORGOT_EMAIL_SUBJECT: 'Zahtjev za poništavanje lozinke za %s'
+    FORGOT_FAILED_TO_EMAIL: 'Slanje uputa e-poštom nije uspjelo, molimo pokušajte ponovo kasnije'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'Ako račun postoji, upute za poništavanje lozinke poslane su putem e-pošte'
+    FORGOT_PAGE_DESC: 'Unesite svoju e-adresu za oporavak lozinke'
+    FORGOT_PAGE_HEADING: 'Oporavite lozinku'
+    FORGOT_PAGE_TITLE: 'Zaboravljena lozinka'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'Poništavanje lozinke je privremeno nedostupno. Molimo kontaktirajte administratora stranice.'
+    FULL_NAME: 'Puno ime'
+    GROUPS_HELP: 'Popis grupa kojima će novi registrirani korisnik pripadati, ako ih ima'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">NAPOMENA: Ako niste pokrenuli ovu e-poruku ili ne prepoznajete izvornu stranicu: <strong>„%s”</strong>, molimo vas da zanemarite ili izbrišete ovu poruku.</div>'
+    INVALID_FORM: '<strong>Pogreška:</strong> Neispravan obrazac'
+    INVALID_INVITE_EMAILS: '<strong>Pogreška:</strong> Naveden je neispravan popis e-adresa'
+    INVITATION_EMAIL_BODY: '<h1>Pozivnica za račun</h1><p>Pozdrav, </p><p>Pozvani ste da se pridružite <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Stvorite svoj račun sada</a><br/><br/></p><p>Alternativno, kopirajte sljedeću poveznicu u adresnu traku vašeg preglednika:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Dobrodošli ste registrirati račun na stranici.'
+    INVITATION_EMAIL_SUBJECT: 'Pozvani ste da se pridružite %s'
+    IPV6_SUBNET_SIZE: 'Veličina IPv6 podmreže'
+    IPV6_SUBNET_SIZE_HELP: 'Broj IPv6 adresa koji se obično dodjeljuje računalu'
+    LOCKOUT_COLUMN_LABEL: Zaključavanje
+    LOCKOUT_COLUMN_VALUE: 'Zaključano (%s pokušaja)'
+    LOCKOUT_NOT_LOCKED: '„%s” nije bio zaključan'
+    LOCKOUT_UNLOCKED: 'Očišćeno zaključavanje prijave za „%s”'
+    LOCKOUT_UNLOCK_LABEL: 'Očisti zaključavanje prijave'
+    LOGGED_OUT: 'Uspješno ste se odjavili...'
+    LOGIN_METHODS: 'Metode prijave'
+    LOGIN_PAGE_HEADING: 'Prijava korisnika'
+    LOGIN_PAGE_TITLE: Prijava
+    LOGIN_SECTION: Prijava
+    LOGIN_SUCCESSFUL: 'Uspješno ste se prijavili.'
+    LOGOUT_SECTION: Odjava
+    MAGIC_LINK: 'Magična poveznica'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Nije moguće poslati poveznicu za prijavu. Ova stranica nije konfigurirana za slanje e-pošte.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Pronađeno je više računa za ovu e-adresu. Prijava putem poveznice privremeno nije dostupna. Molimo obratite se administratoru.'
+    MAGIC_LINK_ENABLED: 'Omogući prijavu putem magične poveznice'
+    MAGIC_LINK_ENABLED_HELP: 'Dopusti korisnicima da zatraže jednokratnu poveznicu za prijavu putem e-pošte'
+    MAGIC_LINK_EXPIRED: 'Poveznica za prijavu je istekla, molimo zatražite novu'
+    MAGIC_LINK_INVALID: 'Korištena je nevažeća poveznica za prijavu, molimo pokušajte ponovno'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Maksimalan broj zahtjeva za magičnu poveznicu'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Postavka zaštite od poplave magičnih poveznica (0 - nije ograničeno)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Maksimalni interval zahtjeva za magičnu poveznicu'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Vremenski interval za maksimalan broj zahtjeva za magičnu poveznicu'
+    MAGIC_LINK_RATE_LIMITED: 'Previše zahtjeva. Molimo pričekajte %s minuta prije ponovnog pokušaja.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Ruta nakon zahtjeva za čarobnom poveznicom'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Ruta na koju se preusmjerava nakon zahtjeva za čarobnom poveznicom za prijavu'
+    MAGIC_LINK_SENT: 'Ako račun postoji, poveznica za prijavu poslana je putem e-pošte'
+    MAGIC_LINK_TTL: 'TTL čarobne poveznice'
+    MAGIC_LINK_TTL_HELP: 'Koliko dugo poveznica za prijavu ostaje važeća, u minutama'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Poveznica za prijavu</h1><p>Pozdrav,</p><p>Zatražili ste jednokratnu poveznicu za prijavu za <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Prijavi se</a><br/><br/></p><p>Alternativno, kopirajte sljedeću URL adresu u adresnu traku vašeg preglednika:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Koristite jednokratnu poveznicu u nastavku za prijavu.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: '%s poveznica za prijavu'
+    MAGIC_PAGE_DESC: 'Unesite svoju e-adresu kako biste primili jednokratnu poveznicu za prijavu.'
+    MAGIC_PAGE_TITLE: 'Prijava putem poveznice e-pošte'
+    MANUALLY_ENABLE: 'Ručno omogućivanje'
+    MANUALLY_ENABLE_HELP: "Kada koristite 'e-poštu za aktivaciju' i 'e-poštu za obavijesti', možete osigurati da se korisnik sam aktivira, ali to zahtijeva ručno omogućivanje korisniku da se prijavi"
+    MAX_2FA_COUNT: 'Maksimalan broj pokušaja 2FA'
+    MAX_2FA_COUNT_HELP: 'Koliko se pogrešnih dvofaktorskih kodova može poslati za jedan račun prije nego što se daljnji pokušaji odbiju (0 - nije ograničeno)'
+    MAX_2FA_INTERVAL: 'Interval za maksimalan broj 2FA pokušaja'
+    MAX_2FA_INTERVAL_HELP: 'Vremenski interval za vrijednost maksimalnog broja 2FA pokušaja'
+    MAX_LOGINS_COUNT: 'Maksimalan broj prijava'
+    MAX_LOGINS_COUNT_HELP: 'Postavka zaštite od preopterećenja (0 - nije ograničeno)'
+    MAX_LOGINS_INTERVAL: 'Interval za maksimalan broj prijava'
+    MAX_LOGINS_INTERVAL_HELP: 'Vremenski interval za vrijednost broja prijava'
+    MAX_REGISTRATIONS_COUNT: 'Maksimalan broj pokušaja registracije'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Koliko pokušaja registracije jedna adresa može napraviti u vremenskom okviru ispod (0 - nije ograničeno)'
+    MAX_REGISTRATIONS_INTERVAL: 'Interval za maksimalan broj pokušaja registracije'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'Vremenski interval za vrijednost maksimalnog broja pokušaja registracije'
+    MAX_RESETS_COUNT: 'Maksimalan broj ponovnih postavljanja lozinke'
+    MAX_RESETS_COUNT_HELP: 'Postavka zaštite od preopterećenja ponovnog postavljanja lozinke (0 - nije ograničeno)'
+    MAX_RESETS_INTERVAL: 'Maksimalni interval ponovnog postavljanja lozinke'
+    MAX_RESETS_INTERVAL_HELP: 'Vremenski interval za vrijednost maksimalnog broja ponovnih postavljanja lozinke'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Maksimalan broj pokušaja s tokenom'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Koliko se neuspjelih poveznica za ponovno postavljanje lozinke ili aktivaciju računa može poslati za jedan račun prije nego što se daljnji pokušaji odbiju (0 - nije ograničeno)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Maksimalni interval pokušaja s tokenom'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'Vremenski interval za vrijednost maksimalnog broja pokušaja s tokenom'
+    MINUTES: minute
+    NOTIFICATION_EMAIL_BODY: '<h1>Novi korisnik</h1><p>Pozdrav, novi korisnik se registrirao na %1$s.</p><p><ul><li>Korisničko ime: <b>%2$s</b></li><li>E-pošta: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Posjeti %1$s</a><br/><br/></p>'
+    NOTIFICATION_EMAIL_SUBJECT: 'Novi korisnik na %s'
+    PAGE_ACCESS: 'Pristup stranici'
+    PAGE_RESTRICTED: 'Pristup je ograničen, molimo prijavite se...'
+    PASSKEYS: Passkeys
+    PASSKEYS_ENABLED: Passkeys
+    PASSKEYS_ENABLED_HELP: 'Omogućuje računima dodavanje passkey-eva na njihov profil i prijavu pomoću njih na stranicu i u Admin, bez lozinke. Passkey također radi umjesto koda za dvofaktorsku autentifikaciju. Zahtijeva Grav 2 i HTTPS'
+    PASSKEYS_HELP: 'Passkey vas prijavljuje pomoću vašeg otiska prsta, lica ili PIN-a uređaja, iz upravitelja lozinki kao što su 1Password, iCloud Keychain ili Google Password Manager, ili sigurnosnog ključa. Radi na ovoj stranici i u Adminu.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Neuspjeli pokušaji s passkey-em'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Odgovori passkey-a koji ne uspiju s jedne adrese prije nego što mora čekati'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Prozor neuspjelih pokušaja s passkey-em'
+    PASSKEYS_ORIGIN: 'Izvor passkey-a'
+    PASSKEYS_ORIGIN_HELP: 'Adresa koju preglednici prijavljuju pri korištenju passkey-a, kao što je https://example.com. Ostavite prazno za korištenje system.custom_base_url, ili u protivnom adresu zahtjeva. Postavite kada se stranica nalazi iza proxy-ja koji mijenja shemu ili port'
+    PASSKEYS_RP_ID: 'Domena passkey-a'
+    PASSKEYS_RP_ID_HELP: 'Host kojem passkey-evi pripadaju. Ostavite prazno za korištenje hosta ove stranice. Nadređena domena (example.com za www.example.com) omogućuje passkey-evima rad na svim poddomenama'
+    PASSKEY_ADD: 'Dodaj passkey'
+    PASSKEY_ADDED: 'Passkey dodan (%s). Od sada vas samostalno prijavljuje.'
+    PASSKEY_ADDED_ON: 'Dodano %s'
+    PASSKEY_ALREADY_SAVED: 'Taj upravitelj lozinki ili uređaj već sadrži pristupni ključ za ovaj račun.'
+    PASSKEY_CANCEL: Odustani
+    PASSKEY_CANCELLED: 'Nijedan pristupni ključ nije korišten. Pokušajte ponovno kada budete spremni ili se prijavite lozinkom.'
+    PASSKEY_CONFIRM_CODE: 'Trenutačni 2FA kôd'
+    PASSKEY_CONFIRM_PASSWORD: 'Trenutačna lozinka'
+    PASSKEY_EXPIRED: 'Trajalo je predugo. Molimo, pokušajte ponovno.'
+    PASSKEY_FAILED: 'Nešto je pošlo po zlu. Molimo, pokušajte ponovno.'
+    PASSKEY_IN_USE: 'Taj pristupni ključ je već u upotrebi.'
+    PASSKEY_LAST_USED: 'posljednji put korišteno %s'
+    PASSKEY_NEVER_USED: 'još nije korišteno'
+    PASSKEY_NONE: 'Još nema pristupnih ključeva.'
+    PASSKEY_NOT_CHECKED: 'Taj pristupni ključ nije bilo moguće provjeriti. Pokušajte ponovno ili upotrijebite drugi upravitelj lozinki ili uređaj.'
+    PASSKEY_NOT_FOUND: 'Taj pristupni ključ ne pripada ovom računu.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Taj pristupni ključ nije jedan od ključeva ovog računa. Isprobajte drugi ili unesite svoj kôd.'
+    PASSKEY_OR: ili
+    PASSKEY_PROOF_NONE: 'Prvo postavite lozinku ili dvofaktorsku autentifikaciju (2FA) na svom računu. Pristupni ključevi se ne mogu dodavati ili uklanjati samo iz prijavljenog preglednika.'
+    PASSKEY_PROOF_PASSWORD: 'Unesite svoju trenutačnu lozinku za promjenu pristupnih ključeva.'
+    PASSKEY_PROOF_WAIT: 'Previše pogrešnih lozinki. Molimo, pokušajte ponovno za %s minuta.'
+    PASSKEY_REMOVE: Ukloni
+    PASSKEY_REMOVED: 'Pristupni ključ uklonjen (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Ukloniti ovaj pristupni ključ? Više vas neće prijavljivati.'
+    PASSKEY_RENAME: Preimenuj
+    PASSKEY_SAVE: Spremi
+    PASSKEY_SIGN_IN_FAILED: 'Taj pristupni ključ vas nije prijavio. Ako ste ga uklonili sa svog računa, prijavite se lozinkom.'
+    PASSKEY_SYNCED: sinkronizirano
+    PASSKEY_TOO_MANY: 'To je maksimalan broj pristupnih ključeva koje jedan račun može pohraniti. Prvo uklonite onaj koji više ne koristite.'
+    PASSKEY_TOO_MANY_TRIES: 'Previše pokušaja s pristupnim ključem. Pričekajte nekoliko minuta i pokušajte ponovno.'
+    PASSKEY_UNREADABLE: 'Preglednik je poslao odgovor koji nije bilo moguće pročitati. Molimo pokušajte ponovno.'
+    PASSKEY_UNSUPPORTED: 'Ovaj preglednik ne može koristiti pristupne ključeve ovdje.'
+    PASSKEY_USE_INSTEAD: 'Koristite svoj pristupni ključ umjesto toga'
+    PASSKEY_WAITING: 'Čekanje na vaš pristupni ključ…'
+    PASSWORD: Lozinka
+    PASSWORD_CHANGED: 'Vaša lozinka je promijenjena. Svi ostali preglednici prijavljeni na vaš račun su odjavljeni.'
+    PASSWORD_RESET: 'Ponovno postavljanje lozinke'
+    PASSWORD_VALIDATION_MESSAGE: 'Lozinka mora sadržavati najmanje jedan broj, jedno veliko i jedno malo slovo te najmanje 8 ili više znakova'
+    PLUGIN_LOGIN_DISABLED: 'Dodatak za prijavu (Login plugin) je onemogućen'
+    PROFILE_NOT_UPDATED: 'Vaš profil nije bilo moguće ažurirati'
+    PROFILE_PAGE_TITLE: Profil
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Primjenjuje pravila <code>pristupa</code> stranice na medije zatražene putem rute stranice, kao što je <code>/my-page/report.pdf</code>. Ne može zaštititi zahtjev upućen izravno na stazu datoteke ispod <code>user/pages/</code>, jer vaš web poslužitelj odgovara na njih bez pokretanja Grav-a. Datoteke koje anonimni posjetitelj nikada ne bi smio moći pročitati ne bi se trebale pohranjivati kao mediji stranice.'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Zaštiti medije stranice zaštićene prijavom'
+    RATE_LIMITS: 'Ograničenja brzine (Rate Limits)'
+    REDIRECT_AFTER_ACTIVATION: 'Ruta nakon aktivacije korisnika'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Koristi se ako se od korisnika traži aktivacija računa putem e-pošte. Nakon aktivacije, ova će ruta biti prikazana'
+    REDIRECT_AFTER_LOGIN: 'Preusmjeravanje nakon prijave'
+    REDIRECT_AFTER_LOGIN_HELP: 'Treba li korisnika preusmjeriti na određenu rutu nakon prijave?'
+    REDIRECT_AFTER_LOGOUT: 'Preusmjeravanje nakon odjave'
+    REDIRECT_AFTER_LOGOUT_HELP: 'Treba li korisnika preusmjeriti na određenu rutu nakon odjave?'
+    REDIRECT_AFTER_REGISTRATION: 'Ruta nakon registracije'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Prilagođena ruta za preusmjeravanje nakon registracije'
+    REDIRECT_TO_LOGIN: 'Preusmjeri na prijavu'
+    REDIRECT_TO_LOGIN_HELP: 'Treba li korisnik biti preusmjeren na stranicu za prijavu ili prikazati prijavu na trenutnoj ruti?'
+    REGISTER_PAGE_DESC: 'Kreirajte novi korisnički račun unosom svih obaveznih polja u nastavku:'
+    REGISTER_PAGE_HEADING: 'Registriraj se'
+    REGISTER_PAGE_TITLE: 'Registriraj korisnika'
+    REGISTRATION_DISABLED: 'Registracija onemogućena'
+    REGISTRATION_EMAILS: E-pošta
+    REGISTRATION_SECTION: Registracija
+    REMEMBER_ME_ALWAYS: 'Zapamti svaku prijavu'
+    REMEMBER_ME_ALWAYS_HELP: 'Zadrži korisnike prijavljenima nakon svake prijave na stranicu, putem lozinke, pristupnog ključa, čarobne poveznice ili usluge prijave, bez traženja potvrde. Potvrdni okvir „Zapamti me” u obrascu za prijavu je skriven. Prijave administratora nisu zahvaćene'
+    REMEMBER_ME_HELP: 'Postavlja trajni kolačić u vašem pregledniku kako bi se omogućila trajna autentifikacija prijave između sesija.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Netko drugi je koristio vaše podatke za prijavu za pristup ovoj stranici! Sve sesije su odjavljene. Molimo prijavite se sa svojim vjerodajnicama i provjerite svoje podatke.'
+    REQUIRE_TRUSTED_HOST: 'Zahtijevaj pouzdanog domaćina (host)'
+    REQUIRE_TRUSTED_HOST_HELP: 'Kada je omogućeno, e-poruke za poništavanje lozinke, aktivaciju, čarobnu prijavu i pozivnice ne šalju se osim ako je konfiguriran domaćin stranice (ili osnovni Custom Base URL), umjesto vraćanja na izvornog domaćina zahtjeva. Sprječava usmjeravanje tih poveznica na lažnog domaćina'
+    RESETS: poništavanja
+    RESET_INVALID_LINK: 'Korištena je nevažeća poveznica za poništavanje, pokušajte ponovo'
+    RESET_LINK_EXPIRED: 'Poveznica za poništavanje je istekla, pokušajte ponovo'
+    RESET_PAGE_HEADING: 'Poništavanje lozinke'
+    RESET_PAGE_TITLE: 'Poništi lozinku'
+    RESET_PASSWORD_RESET: 'Lozinka je poništena'
+    ROUTES: Rute
+    ROUTE_ACTIVATE: 'Ruta za aktivaciju korisnika'
+    ROUTE_AFTER_LOGIN: 'Ruta nakon prijave'
+    ROUTE_AFTER_LOGIN_HELP: 'Prilagođena ruta za preusmjeravanje nakon prijave'
+    ROUTE_AFTER_LOGOUT: 'Ruta nakon odjave'
+    ROUTE_AFTER_LOGOUT_HELP: 'Prilagođena putanja za preusmjeravanje nakon odjave'
+    ROUTE_CONFIRM_EMAIL: 'Putanja za potvrdu promjene e-pošte'
+    ROUTE_FORGOT: 'Putanja za zaboravljenu lozinku'
+    ROUTE_HELP: 'Prilagođena putanja do prilagođene stranice za prijavu koju nudi vaša tema'
+    ROUTE_MAGIC: 'Putanja za zahtjev za čarobnu poveznicu (Magic link)'
+    ROUTE_MAGIC_LOGIN: 'Putanja za prijavu putem čarobne poveznice'
+    ROUTE_PROFILE: 'Putanja korisničkog profila'
+    ROUTE_REGISTER_HELP: 'Putanja do stranice za registraciju. Postavite ovo ako želite koristiti ugrađenu stranicu za registraciju. Ostavite prazno ako imate vlastiti obrazac za registraciju'
+    ROUTE_RESET: 'Putanja za resetiranje lozinke'
+    SECONDS: sekundi
+    SECURITY_TAB: Sigurnost
+    SESSION: '„Zapamti me” sesija'
+    SESSIONS: Sesije
+    SESSION_USER_SYNC: 'Sinkronizacija korisnika u sesiji'
+    SESSION_USER_SYNC_HELP: 'Ako je omogućeno, korisnik u sesiji sinkronizira se s pohranjenom korisničkom datotekom. UPOZORENJE: Ova značajka može prekinuti neke postojeće dodatke koji ažuriraju korisnički objekt u sesiji bez spremanja u datotečni sustav pomoću metode `$user->save()`.'
+    SET_USER_DISABLED: 'Postavi korisnika kao onemogućenog'
+    SET_USER_DISABLED_HELP: 'Najbolje koristiti zajedno s e-poštom „Pošalji aktivacijsku e-poštu”. Dodaje korisnika u Grav, ali ga postavlja kao onemogućenog'
+    SHOW_PASSWORD_FORM: 'Prikaži obrazac za lozinku'
+    SHOW_PASSWORD_FORM_HELP: 'Prikaži obrazac za korisničko ime i lozinku na stranici za prijavu na web-mjestu; zasloni za prijavu u administraciju nisu pogođeni (Admin2 ima vlastitu postavku u API dodatku). Isključite ovo kako biste ponudili samo druge opcije prijave, kao što su gumbi za jedinstvenu prijavu (SSO) ili prijava putem poveznice; obrazac se i dalje prikazuje ako nema drugih opcija. Skrivanje obrasca ne blokira prijave lozinkom. Drugi dodaci mogu nadjačati ovu postavku.'
+    SIGNED_OUT: 'Odjavljeni ste. Molimo prijavite se ponovno.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'Lozinka za vaš račun je promijenjena, stoga ste odjavljeni. Molimo prijavite se ponovno.'
+    SIGN_OUT_ALL_CLASSIC: 'Odjavljivanje svih korisnika funkcionira u Admin2 ili na poslužitelju pomoću:'
+    SIGN_OUT_ALL_CONFIRM: 'Odjaviti sve račune sada, uključujući i vaš? Svi se moraju ponovno prijaviti, a Admin2 će to tražiti i od vas.'
+    SIGN_OUT_ALL_DONE: 'Odjavljeno %d računa svugdje; njihovi API ključevi nastavljaju raditi.'
+    SIGN_OUT_ALL_DONE_NONE: 'Niti jedan račun nije odjavljen svugdje.'
+    SIGN_OUT_ALL_DONE_ONE: '1 račun je odjavljen svugdje; njegovi API ključevi nastavljaju raditi.'
+    SIGN_OUT_ALL_FAILED: 'Nije bilo moguće odjaviti: %s (pogledajte Grav zapisnik).'
+    SIGN_OUT_ALL_HELP: "Završava sesije preglednika, kolačiće 'zapamti me' i Admin2 prijave svakog računa, uključujući vaš, te sesije korisnika bez datoteke računa (npr. nespremljene OAuth2 prijave). Svi se moraju ponovno prijaviti, uključujući i vas u Admin2; samo vaša vlastita front-end prijava u ovom pregledniku ostaje. Računi, lozinke i API ključevi ostaju kakvi jesu. Za jedan račun: 'Odjavi se svugdje' na korisničkoj stranici ili na popisu korisnika u Admin2. Na poslužitelju, za jedan račun ili sve: `bin/plugin login sign-out`."
+    SIGN_OUT_ALL_LABEL: 'Odjavi sve korisnike'
+    SIGN_OUT_ALL_SESSIONS: 'Svaka sesija koja se prijavila prije sada je također završila, uključujući one korisnika bez datoteke računa.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'Sesije korisnika bez datoteke računa nisu mogle biti završene: user/data/login/sign-out-all.yaml nije bilo moguće zapisati (pogledajte Grav zapisnik).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Samo super administratori mogu odjaviti sve korisnike.'
+    SIGN_OUT_CONFIRM: "Odjaviti ovaj račun iz svakog preglednika i Admin2? Njegovi 'zapamti me' kolačići također prestaju raditi. Račun, lozinka i API ključevi ostaju kakvi jesu."
+    SIGN_OUT_DONE: 'Račun „%s” je odjavljen svugdje.'
+    SIGN_OUT_LABEL: 'Odjavi se svugdje'
+    SIGN_OUT_NO_ACCOUNT: 'Korisnik „%s” ne postoji.'
+    SIGN_OUT_RELOGIN: 'Admin2 će od vas tražiti da se ponovno prijavite.'
+    SIGN_OUT_SUPER_ONLY: 'Samo super administratori mogu odjaviti račune super administratora.'
+    SITE_ACCESS_HELP: 'Popis razina pristupa stranici koje će novi registrirani korisnik imati. Primjer: `login` -> `true` '
+    SITE_HOST: 'Domaćin stranice'
+    SITE_HOST_HELP: 'Radi dodatne sigurnosti, prisilite ovaj URL da se koristi u svim e-porukama za poništavanje lozinke, aktivaciju, čarobnu prijavu i pozivnice. Ostavite prazno za korištenje zadanog URL-a stranice'
+    TIMEOUT_HELP: "Postavlja vrijeme čekanja sesije u sekundama kada je 'Zapamti me' omogućeno i označeno od strane korisnika. Minimum je 604800, što znači 1 tjedan"
+    TITLE: Naslov
+    TOO_MANY_2FA_ATTEMPTS: 'Previše netočnih dvofaktorskih kodova u konfiguriranom vremenu (%s minuta)'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Previše neuspješnih pokušaja prijave u konfiguriranom vremenu (%s minuta)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Previše neuspješnih pokušaja prijave. Molimo pokušajte ponovno za %s minuta'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Previše pokušaja registracije u konfiguriranom vremenu (%s minuta)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Postavke prijave'
+    TRUSTED_HOST_SAVED: 'Poveznice e-pošte sada koriste {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Koristi {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Nemate pristup ovoj stranici...'
+    UNAUTHORIZED_PAGE_TITLE: Neautorizirano
+    UNTRUSTED_HOST_NOTICE: 'Poveznice u e-pošti još nisu povezane s pouzdanim hostom, stoga se e-poruke za ponovno postavljanje lozinke, aktivaciju, čarobnu prijavu i pozivnice vraćaju na host zahtjeva. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Kako ovo popraviti</a>'
+    USERNAME: 'Korisničko ime'
+    USERNAME_EMAIL: 'Korisničko ime/E-pošta'
+    USER_ACCOUNTS: 'Korisnički računi'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Korisnički račun je aktiviran, ali je na čekanju za provjeru'
+    USER_INVITATION_INVALID: 'Ova je pozivnica već iskorištena ili nikada nije postojala.'
+    USER_IS_REMOTE_ONLY: 'Ovaj se korisnik autentificirao putem udaljene usluge, stoga se profil ne može spremiti'
+    USER_PROFILE: 'Korisnički profil'
+    USER_REGISTRATION_DISABLED: 'Registracija korisnika je onemogućena'
+    USE_PARENT_ACL_HELP: 'Provjeri pravila pristupa nadređenih ako nema definiranih pravila'
+    USE_PARENT_ACL_LABEL: 'Koristi pravila pristupa nadređenih'
+    VERIFY_EMAIL_CHANGE: 'Potvrdi promjene e-pošte'
+    VERIFY_EMAIL_CHANGE_HELP: 'Kada netko promijeni svoju e-adresu na svom profilu, poveznica se šalje na novu adresu, a račun se prebacuje tek nakon što se ona otvori. Administratori koji uređuju račun nisu pogođeni ovime.'
+    WELCOME: Dobrodošli
+    WELCOME_EMAIL_BODY: '<h1>Račun je kreiran</h1><p>Pozdrav %1$s, </p><p>Vaš račun je uspješno kreiran na <b>%3$s</b>.</p><p><br/><a href="%2$s" class="btn-primary">Prijavite se sada</a><br/><br/></p><p>Alternativno, kopirajte sljedeću URL adresu u adresnu traku vašeg preglednika:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Srdačan pozdrav,<br/><br/>%4$s</p>'
+    WELCOME_EMAIL_SUBJECT: 'Dobrodošli na %s'
+    WELCOME_NOTICE_MSG: 'Pozdrav %s, vaš račun je uspješno kreiran'
