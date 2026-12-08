@@ -1,3 +1,9 @@
+# v3.13.12
+## 12/07/2026
+
+1. [](#improved)
+    * Translations for all 13 languages are now complete, including Italian, which had none, and Hungarian, Croatian and Norwegian, which were mostly English. They come from translations.getgrav.org
+
 # v3.13.11
 ## 12/03/2026
 
