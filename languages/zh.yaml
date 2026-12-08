@@ -1,133 +1,379 @@
 PLUGIN_LOGIN:
-  USERNAME: "用户名"
-  EMAIL: "邮箱"
-  USERNAME_EMAIL: "用户名/邮箱"
-  PASSWORD: "密码"
-  ACCESS_DENIED: "拒绝访问..."
-  LOGIN_FAILED: "登录失败..."
-  LOGIN_SUCCESSFUL: "您已经成功登入。"
-  BTN_LOGIN: "登录"
-  BTN_LOGOUT: "登出"
-  BTN_FORGOT: "忘记密码"
-  BTN_REGISTER: "注册"
-  BTN_RESET: "重置密码"
-  BTN_SEND_INSTRUCTIONS: "发送重置指引"
-  RESET_LINK_EXPIRED: "重置链接已过期，请重试"
-  RESET_PASSWORD_RESET: "密码已经重置"
-  RESET_INVALID_LINK: "重置链接已经使用，请重试"
-  FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "重置密码指引已经发送到您的邮箱。"
-  FORGOT_FAILED_TO_EMAIL: "发送指引邮件失败，请稍后重试。"
-  FORGOT_EMAIL_NOT_CONFIGURED: "无法重置密码，本站点尚未配置邮件系统。"
-  FORGOT_EMAIL_SUBJECT: "%s 的密码重置请求"
-  FORGOT_EMAIL_BODY: "<h1>密码充值</h1><p>尊敬的 %1$s,</p><p>我们收到一个重置您的 <b>%4$s</b> 密码的请求。</p><p><br /><a href=\"%2$s\" class=\"btn-primary\">点击这里进行重置密码</a><br /><br /></p><p>另外，您也可以复制下面的链接到浏览器地址栏中访问：</p> <p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p> <p><br />此致<br /><br />%3$s</p>"
-  SESSION: "&ldquo;记住登录&rdquo;-Session"
-  REMEMBER_ME: "记住登录"
-  REMEMBER_ME_HELP: "设置浏览器上的持久cookie以允许会话之间的持久登录身份验证。"
-  REMEMBER_ME_STOLEN_COOKIE: "其他人已经使用您的登录信息来访问这个页面！所有会话都已注销。请使用您的凭证登录并检查您的数据。"
-  BUILTIN_CSS: "使用内建的CSS"
-  BUILTIN_CSS_HELP: "包含管理面板提供的 CSS"
-  ROUTE: "登录路径"
-  ROUTE_HELP: "自定义路由到主题提供的自定义登录页"
-  ROUTE_REGISTER: "注册路径"
-  ROUTE_REGISTER_HELP: "到注册页面的路径。设置你要使用内建的注册页面。如果你有自定义的注册表单，此项请留空。"
-  USERNAME_NOT_VALID: "用户名应该在3到16个字符之间，包括大小写字母、数字、下划线和连字符。不允许使用大写字母、空格和特殊字符。"
-  USERNAME_NOT_AVAILABLE: "用户名 %s 已存在，请选择其他名字。"
-  EMAIL_NOT_AVAILABLE: "邮箱地址 %s 已存在，请选择其他的邮箱。"
-  PASSWORD_NOT_VALID: "密码必须包含至少一个数字、一个大写字母和一个小写字母，并且至少有8个字符。"
-  PASSWORDS_DO_NOT_MATCH: "密码不匹配，请检查两次密码输入是否相同。"
-  USER_NEEDS_EMAIL_FIELD: "用户需要填写邮箱字段。"
-  EMAIL_SENDING_FAILURE: "发送邮件时出错。"
-  ACTIVATION_EMAIL_SUBJECT: "激活您在 %s 上的账户"
-  ACTIVATION_EMAIL_BODY: "<h1>账户激活</h1><p>嗨，%1$s！ </p><p>您的 <b>%3$s</b> 账户已成功创建, 但是激活前尚不能登录。</p><p><br/><a href=\"%2$s\" class=\"btn-primary\">点击这里立刻激活您的账户</a><br/><br/></p><p>另外，您也可以复制下方链接到浏览器地址栏中访问：</p><p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p><p><br/>此致<br/><br/>%4$s</p>"
-  ACTIVATION_NOTICE_MSG: "嗨， %s！您的账户已经创建，请查收激活邮件。"
-  WELCOME_EMAIL_SUBJECT: "欢迎来到 %s"
-  WELCOME_EMAIL_BODY: "<h1>账户已创建</h1><p>嗨，%1$s！ </p><p>您的 <b>%3$s</b> 账户已经创建成功。</p><p><br/><a href=\"%2$s\" class=\"btn-primary\">点击这里立即登录</a><br/><br/></p><p>另外，您也只可以复制下方链接到浏览器地址栏中访问：</p><p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p><p><br/>此致<br/><br/>%4$s</p>"
-  WELCOME_NOTICE_MSG: "嗨，%s！您的账户已经成功创建。"
-  NOTIFICATION_EMAIL_SUBJECT: "%s 上的新用户"
-  NOTIFICATION_EMAIL_BODY: "<h1>新用户</h1><p>嗨，%1$s 上注册了一个新用户。</p><p><ul><li>用户名：<b>%2$s</b></li><li>邮箱：<b>%3$s</b></ul><p><p><br/><a href=\"%4$s\" class=\"btn-primary\">访问 %1$s</a><br/><br/></p>"
-  EMAIL_FOOTER: "GetGrav.org"
-  ACTIVATION_LINK_EXPIRED: "激活链接已过期"
-  USER_ACTIVATED_SUCCESSFULLY: "账户已经成功激活。"
-  USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: "账户已激活，但仍需一步审核。"
-  INVALID_REQUEST: "非法请求"
-  USER_REGISTRATION: "用户注册"
-  USER_REGISTRATION_ENABLED_HELP: "启用用户注册"
-  VALIDATE_PASSWORD1_AND_PASSWORD2: "验证两次密码输入"
-  VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: "验证和比较密码的两个不同字段“password1”和“password2”。如果注册表单中有两个密码字段，请启用此选项。"
-  SET_USER_DISABLED: "将用户设置为禁用"
-  SET_USER_DISABLED_HELP: "最好与“发送激活邮件”一起使用。将用户添加到Grav，但将其设置为禁用。"
-  LOGIN_AFTER_REGISTRATION: "用户注册后自动登录"
-  LOGIN_AFTER_REGISTRATION_HELP: "注册后立即登录用户。如果需要激活电子邮件，用户将在激活帐户后立即登录。"
-  SEND_ACTIVATION_EMAIL:  "发送激活邮件"
-  SEND_ACTIVATION_EMAIL_HELP: "发送电子邮件给用户激活他的帐户。启用“将用户设置为禁用”选项，这样用户将被设置为禁用，并将发送一封电子邮件来激活帐户。"
-  SEND_NOTIFICATION_EMAIL: "发送提醒邮件"
-  SEND_NOTIFICATION_EMAIL_HELP: "提醒站点管理员有一个新注册用户。邮件将发送 Email 插件配置中的收件人（To）。"
-  SEND_WELCOME_EMAIL: "发送欢迎邮件"
-  SEND_WELCOME_EMAIL_HELP: "向新注册用户发送欢迎邮件。"
-  DEFAULT_VALUES: "默认值"
-  DEFAULT_VALUES_HELP: "List of field names and values associated, that will be added to the user profile (yaml file) by default, without being configurable by the user. Separate multiple values with a comma, with no spaces between the values"
-  ADDITIONAL_PARAM_KEY: "参数"
-  ADDITIONAL_PARAM_VALUE: "值"
-  REGISTRATION_FIELDS: "注册字段"
-  REGISTRATION_FIELDS_HELP: "创建将会添加到用户 yaml 文件中的字段。注册表单中存在而此处未列出的字段，将不会保存。"
-  REGISTRATION_FIELD_KEY: "字段名"
-  REDIRECT_AFTER_LOGIN: "登录后跳转"
-  REDIRECT_AFTER_LOGIN_HELP: "自定义登录后的跳转路径"
-  REDIRECT_AFTER_LOGOUT: "登出后跳转"
-  REDIRECT_AFTER_LOGOUT_HELP: "自定义登出后的跳转路径。"
-  REDIRECT_AFTER_REGISTRATION: "注册后跳转"
-  REDIRECT_AFTER_REGISTRATION_HELP: "自定义注册后的跳转路径。"
-  OPTIONS: "选项"
-  EMAIL_VALIDATION_MESSAGE: "必须为合法邮箱"
-  PASSWORD_VALIDATION_MESSAGE: "密码必须包含至少1个数字、一个大写字母和一个小写字母。并且至少8个字符。"
-  TIMEOUT_HELP: "设置用户勾选启用记住登录的会话过期秒数。最小值为 604800，意味着一个星期过期。"
-  GROUPS_HELP: "新注册用户将加入的组的列表(如果有的话)"
-  SITE_ACCESS_HELP: "新注册用户将拥有的站点访问级别列表。例如:`login` -> `true` "
-  WELCOME: "欢迎"
-  REDIRECT_AFTER_ACTIVATION: "用户激活后跳转路径"
-  REDIRECT_AFTER_ACTIVATION_HELP: "当用户需要使用邮箱激活时有效。一旦激活，将展示此路径的内容。"
-  REGISTRATION_DISABLED: "注册已禁止"
-  USE_PARENT_ACL_LABEL: "使用父访问规则"
-  USE_PARENT_ACL_HELP: "如果没有定义规则，则检查父访问规则"
-  PROTECT_PROTECTED_PAGE_MEDIA_LABEL: "保护受登录保护的页面媒体"
-  PROTECT_PROTECTED_PAGE_MEDIA_HELP: "如果启用，受登录保护的页面的媒体也受登录保护，除非登录才能看到。"
-  SECURITY_TAB: "安全"
-  MAX_RESETS_COUNT: "密码重置最多次数"
-  MAX_RESETS_COUNT_HELP: "密码重置防讯设置(0 - 不限制)"
-  MAX_RESETS_INTERVAL: "密码重置最大间隔"
-  MAX_RESETS_INTERVAL_HELP: "达到重置密码最大次数的时间间隔"
-  FORGOT_CANNOT_RESET_IT_IS_BLOCKED: "无法重置 %s 的密码，密码重置功能暂时封锁，请稍后再试(最多需要 %s 分钟)"
-  MAX_LOGINS_COUNT: "最大登录次数"
-  MAX_LOGINS_COUNT_HELP: "防讯设定值(0 -不限制)"
-  MAX_LOGINS_INTERVAL: "最大登录间隔"
-  MAX_LOGINS_INTERVAL_HELP: "达到最大登录次数的时间间隔"
-  TOO_MANY_LOGIN_ATTEMPTS: "在配置的时间内尝试了太多失败的登录( %s 分钟)"
-  SECONDS: "秒"
-  MINUTES: "分"
-  RESETS: "重置"
-  ATTEMPTS: "尝试"
-  ROUTES: "路径"
-  ROUTE_FORGOT: "忘记密码路径"
-  ROUTE_RESET: "重置密码路径"
-  ROUTE_PROFILE: "用户资料路径"
-  ROUTE_ACTIVATE: "用户激活路径"
-  LOGGED_OUT: "您已成功登出…"
-  PAGE_RESTRICTED: "访问受限，请登录…"
-  DYNAMIC_VISIBILITY: "动态页面可见性"
-  DYNAMIC_VISIBILITY_HELP: "允许在登录时基于访问规则对页面可见性进行动态处理。在页面上，visibility_requires_access 设置为 true"
-  USER_IS_REMOTE_ONLY: "此用户已通过外部服务身份验证，因此无法保存配置文件"
-  2FA_TITLE: "双因素身份验证"
-  2FA_INSTRUCTIONS: "##### 双因素验证\n您已在此账户上启用了 **2FA** ，请使用您的 **2FA** app 来输入**6位数字** 来完成登录。"
-  2FA_REGEN_HINT: "重新生成秘密将需要你更新你的认证应用程序"
-  2FA_FAILED: "无效的验证码，请重试…"
-  2FA_ENABLED: "2FA 已启用"
-  2FA_ENABLED_HELP: "为所有用户启用双因素验证（2FA）"
-  2FA_CODE_INPUT: "000000"
-  2FA_SECRET: "2FA 密钥"
-  2FA_SECRET_HELP: "使用你的[Authenticator App](https://learn.getgrav.org/admin-panel/2fa#apps)扫描这个二维码。另外，在一个安全的地方备份密钥也是一个好主意，以防你需要重新安装你的应用程序。查看[Grav文档](https://learn.getgrav.org/admin-panel/2fa)以获得更多信息"
-  2FA_REGENERATE: "Regenerate"
-  BTN_CANCEL: "取消"
-  MANUALLY_ENABLE: "手动启用"
-  MANUALLY_ENABLE_HELP: "当使用“激活邮件”和“通知邮件”时，您可以确保用户可以自行激活，但需要手动启用用户登录。"
-  IPV6_SUBNET_SIZE: "IPv6子网大小"
-  IPV6_SUBNET_SIZE_HELP: "通常分配给一台机器的IPv6地址的数量"
+    USERNAME: 用户名
+    EMAIL: 邮箱
+    USERNAME_EMAIL: 用户名/邮箱
+    PASSWORD: 密码
+    ACCESS_DENIED: 拒绝访问...
+    LOGIN_FAILED: 登录失败...
+    LOGIN_SUCCESSFUL: 您已经成功登入。
+    BTN_LOGIN: 登录
+    BTN_LOGOUT: 登出
+    BTN_FORGOT: 忘记密码
+    BTN_REGISTER: 注册
+    BTN_RESET: 重置密码
+    BTN_SEND_INSTRUCTIONS: 发送重置指引
+    RESET_LINK_EXPIRED: 重置链接已过期，请重试
+    RESET_PASSWORD_RESET: 密码已经重置
+    RESET_INVALID_LINK: 重置链接已经使用，请重试
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 重置密码指引已经发送到您的邮箱。
+    FORGOT_FAILED_TO_EMAIL: 发送指引邮件失败，请稍后重试。
+    FORGOT_EMAIL_NOT_CONFIGURED: 无法重置密码，本站点尚未配置邮件系统。
+    FORGOT_EMAIL_SUBJECT: '%s 的密码重置请求'
+    FORGOT_EMAIL_BODY: '<h1>密码充值</h1><p>尊敬的 %1$s,</p><p>我们收到一个重置您的 <b>%4$s</b> 密码的请求。</p><p><br /><a href="%2$s" class="btn-primary">点击这里进行重置密码</a><br /><br /></p><p>另外，您也可以复制下面的链接到浏览器地址栏中访问：</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />此致<br /><br />%3$s</p>'
+    SESSION: '&ldquo;记住登录&rdquo;-Session'
+    REMEMBER_ME: 记住登录
+    REMEMBER_ME_HELP: 设置浏览器上的持久cookie以允许会话之间的持久登录身份验证。
+    REMEMBER_ME_STOLEN_COOKIE: 其他人已经使用您的登录信息来访问这个页面！所有会话都已注销。请使用您的凭证登录并检查您的数据。
+    BUILTIN_CSS: 使用内建的CSS
+    BUILTIN_CSS_HELP: '包含管理面板提供的 CSS'
+    ROUTE: 登录路径
+    ROUTE_HELP: 自定义路由到主题提供的自定义登录页
+    ROUTE_REGISTER: 注册路径
+    ROUTE_REGISTER_HELP: 到注册页面的路径。设置你要使用内建的注册页面。如果你有自定义的注册表单，此项请留空。
+    USERNAME_NOT_VALID: 用户名应该在3到16个字符之间，包括大小写字母、数字、下划线和连字符。不允许使用大写字母、空格和特殊字符。
+    USERNAME_NOT_AVAILABLE: '用户名 %s 已存在，请选择其他名字。'
+    EMAIL_NOT_AVAILABLE: '邮箱地址 %s 已存在，请选择其他的邮箱。'
+    PASSWORD_NOT_VALID: 密码必须包含至少一个数字、一个大写字母和一个小写字母，并且至少有8个字符。
+    PASSWORDS_DO_NOT_MATCH: 密码不匹配，请检查两次密码输入是否相同。
+    USER_NEEDS_EMAIL_FIELD: 用户需要填写邮箱字段。
+    EMAIL_SENDING_FAILURE: 发送邮件时出错。
+    ACTIVATION_EMAIL_SUBJECT: '激活您在 %s 上的账户'
+    ACTIVATION_EMAIL_BODY: '<h1>账户激活</h1><p>嗨，%1$s！ </p><p>您的 <b>%3$s</b> 账户已成功创建, 但是激活前尚不能登录。</p><p><br/><a href="%2$s" class="btn-primary">点击这里立刻激活您的账户</a><br/><br/></p><p>另外，您也可以复制下方链接到浏览器地址栏中访问：</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>此致<br/><br/>%4$s</p>'
+    ACTIVATION_NOTICE_MSG: '嗨， %s！您的账户已经创建，请查收激活邮件。'
+    WELCOME_EMAIL_SUBJECT: '欢迎来到 %s'
+    WELCOME_EMAIL_BODY: '<h1>账户已创建</h1><p>嗨，%1$s！ </p><p>您的 <b>%3$s</b> 账户已经创建成功。</p><p><br/><a href="%2$s" class="btn-primary">点击这里立即登录</a><br/><br/></p><p>另外，您也只可以复制下方链接到浏览器地址栏中访问：</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>此致<br/><br/>%4$s</p>'
+    WELCOME_NOTICE_MSG: 嗨，%s！您的账户已经成功创建。
+    NOTIFICATION_EMAIL_SUBJECT: '%s 上的新用户'
+    NOTIFICATION_EMAIL_BODY: '<h1>新用户</h1><p>嗨，%1$s 上注册了一个新用户。</p><p><ul><li>用户名：<b>%2$s</b></li><li>邮箱：<b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">访问 %1$s</a><br/><br/></p>'
+    EMAIL_FOOTER: GetGrav.org
+    ACTIVATION_LINK_EXPIRED: 激活链接已过期
+    USER_ACTIVATED_SUCCESSFULLY: 账户已经成功激活。
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 账户已激活，但仍需一步审核。
+    INVALID_REQUEST: 非法请求
+    USER_REGISTRATION: 用户注册
+    USER_REGISTRATION_ENABLED_HELP: 启用用户注册
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 验证两次密码输入
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 验证和比较密码的两个不同字段“password1”和“password2”。如果注册表单中有两个密码字段，请启用此选项。
+    SET_USER_DISABLED: 将用户设置为禁用
+    SET_USER_DISABLED_HELP: 最好与“发送激活邮件”一起使用。将用户添加到Grav，但将其设置为禁用。
+    LOGIN_AFTER_REGISTRATION: 用户注册后自动登录
+    LOGIN_AFTER_REGISTRATION_HELP: 注册后立即登录用户。如果需要激活电子邮件，用户将在激活帐户后立即登录。
+    SEND_ACTIVATION_EMAIL: 发送激活邮件
+    SEND_ACTIVATION_EMAIL_HELP: 发送电子邮件给用户激活他的帐户。启用“将用户设置为禁用”选项，这样用户将被设置为禁用，并将发送一封电子邮件来激活帐户。
+    SEND_NOTIFICATION_EMAIL: 发送提醒邮件
+    SEND_NOTIFICATION_EMAIL_HELP: '提醒站点管理员有一个新注册用户。邮件将发送 Email 插件配置中的收件人（To）。'
+    SEND_WELCOME_EMAIL: 发送欢迎邮件
+    SEND_WELCOME_EMAIL_HELP: 向新注册用户发送欢迎邮件。
+    DEFAULT_VALUES: 默认值
+    DEFAULT_VALUES_HELP: 'List of field names and values associated, that will be added to the user profile (yaml file) by default, without being configurable by the user. Separate multiple values with a comma, with no spaces between the values'
+    ADDITIONAL_PARAM_KEY: 参数
+    ADDITIONAL_PARAM_VALUE: 值
+    REGISTRATION_FIELDS: 注册字段
+    REGISTRATION_FIELDS_HELP: '创建将会添加到用户 yaml 文件中的字段。注册表单中存在而此处未列出的字段，将不会保存。'
+    REGISTRATION_FIELD_KEY: 字段名
+    REDIRECT_AFTER_LOGIN: 登录后跳转
+    REDIRECT_AFTER_LOGIN_HELP: 自定义登录后的跳转路径
+    REDIRECT_AFTER_LOGOUT: 登出后跳转
+    REDIRECT_AFTER_LOGOUT_HELP: 自定义登出后的跳转路径。
+    REDIRECT_AFTER_REGISTRATION: 注册后跳转
+    REDIRECT_AFTER_REGISTRATION_HELP: 自定义注册后的跳转路径。
+    OPTIONS: 选项
+    EMAIL_VALIDATION_MESSAGE: 必须为合法邮箱
+    PASSWORD_VALIDATION_MESSAGE: 密码必须包含至少1个数字、一个大写字母和一个小写字母。并且至少8个字符。
+    TIMEOUT_HELP: '设置用户勾选启用记住登录的会话过期秒数。最小值为 604800，意味着一个星期过期。'
+    GROUPS_HELP: 新注册用户将加入的组的列表(如果有的话)
+    SITE_ACCESS_HELP: '新注册用户将拥有的站点访问级别列表。例如:`login` -> `true` '
+    WELCOME: 欢迎
+    REDIRECT_AFTER_ACTIVATION: 用户激活后跳转路径
+    REDIRECT_AFTER_ACTIVATION_HELP: 当用户需要使用邮箱激活时有效。一旦激活，将展示此路径的内容。
+    REGISTRATION_DISABLED: 注册已禁止
+    USE_PARENT_ACL_LABEL: 使用父访问规则
+    USE_PARENT_ACL_HELP: 如果没有定义规则，则检查父访问规则
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 保护受登录保护的页面媒体
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 如果启用，受登录保护的页面的媒体也受登录保护，除非登录才能看到。
+    SECURITY_TAB: 安全
+    MAX_RESETS_COUNT: 密码重置最多次数
+    MAX_RESETS_COUNT_HELP: '密码重置防讯设置(0 - 不限制)'
+    MAX_RESETS_INTERVAL: 密码重置最大间隔
+    MAX_RESETS_INTERVAL_HELP: 达到重置密码最大次数的时间间隔
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: '无法重置 %s 的密码，密码重置功能暂时封锁，请稍后再试(最多需要 %s 分钟)'
+    MAX_LOGINS_COUNT: 最大登录次数
+    MAX_LOGINS_COUNT_HELP: '防讯设定值(0 -不限制)'
+    MAX_LOGINS_INTERVAL: 最大登录间隔
+    MAX_LOGINS_INTERVAL_HELP: 达到最大登录次数的时间间隔
+    TOO_MANY_LOGIN_ATTEMPTS: '在配置的时间内尝试了太多失败的登录( %s 分钟)'
+    SECONDS: 秒
+    MINUTES: 分
+    RESETS: 重置
+    ATTEMPTS: 尝试
+    ROUTES: 路径
+    ROUTE_FORGOT: 忘记密码路径
+    ROUTE_RESET: 重置密码路径
+    ROUTE_PROFILE: 用户资料路径
+    ROUTE_ACTIVATE: 用户激活路径
+    LOGGED_OUT: 您已成功登出…
+    PAGE_RESTRICTED: 访问受限，请登录…
+    DYNAMIC_VISIBILITY: 动态页面可见性
+    DYNAMIC_VISIBILITY_HELP: '允许在登录时基于访问规则对页面可见性进行动态处理。在页面上，visibility_requires_access 设置为 true'
+    USER_IS_REMOTE_ONLY: 此用户已通过外部服务身份验证，因此无法保存配置文件
+    2FA_TITLE: 双因素身份验证
+    2FA_INSTRUCTIONS: |-
+        ##### 双因素验证
+        您已在此账户上启用了 **2FA** ，请使用您的 **2FA** app 来输入**6位数字** 来完成登录。
+    2FA_REGEN_HINT: 重新生成秘密将需要你更新你的认证应用程序
+    2FA_FAILED: 无效的验证码，请重试…
+    2FA_ENABLED: '2FA 已启用'
+    2FA_ENABLED_HELP: 为所有用户启用双因素验证（2FA）
+    2FA_CODE_INPUT: '000000'
+    2FA_SECRET: '2FA 密钥'
+    2FA_SECRET_HELP: '使用你的[Authenticator App](https://learn.getgrav.org/admin-panel/2fa#apps)扫描这个二维码。另外，在一个安全的地方备份密钥也是一个好主意，以防你需要重新安装你的应用程序。查看[Grav文档](https://learn.getgrav.org/admin-panel/2fa)以获得更多信息'
+    2FA_REGENERATE: Regenerate
+    BTN_CANCEL: 取消
+    MANUALLY_ENABLE: 手动启用
+    MANUALLY_ENABLE_HELP: 当使用“激活邮件”和“通知邮件”时，您可以确保用户可以自行激活，但需要手动启用用户登录。
+    IPV6_SUBNET_SIZE: IPv6子网大小
+    IPV6_SUBNET_SIZE_HELP: 通常分配给一台机器的IPv6地址的数量
+    2FA_CANCEL: 取消
+    2FA_CODE_REQUIRED: 输入身份验证器应用中的代码以关闭双重身份验证或重新生成密钥。
+    2FA_CODE_TOO_MANY: '输入错误次数过多。请在 %s 分钟后再试。'
+    2FA_CODE_WRONG: 该双重身份验证代码不正确。
+    2FA_CONFIRM_DISABLE: 确认禁用
+    2FA_CURRENT_CODE: '当前 2FA 代码'
+    2FA_CURRENT_CODE_HELP: 仅在关闭双重身份验证或重新生成密钥时需要：请输入身份验证器应用当前显示的代码。
+    2FA_DISABLE: 禁用
+    2FA_DISABLE_PROMPT: 输入身份验证器应用当前显示的代码以关闭双重身份验证。
+    2FA_ENABLE: '启用 2FA'
+    2FA_ENTER_CODE: '输入来自身份验证器应用的 6 位数代码。'
+    2FA_FINISH_TEXT: '使用身份验证器应用扫描二维码，然后输入其显示的 6 位数代码。在代码验证通过前，2FA 保持关闭状态。'
+    2FA_FINISH_TITLE: '完成启用 2FA'
+    2FA_OFF_TEXT: '为登录添加第二步验证：来自手机身份验证器应用的 6 位数代码。'
+    2FA_OFF_TITLE: 双重身份验证已关闭
+    2FA_ON_TEXT: 使用密码登录时需要输入来自身份验证器应用的代码。
+    2FA_ON_TITLE: 双重身份验证已开启
+    2FA_QR_ALT: 用于身份验证器应用的二维码
+    2FA_REGENERATE_PROMPT: '输入身份验证器应用当前显示的代码以替换密钥。在验证新二维码生成的代码之前，2FA 保持关闭状态。'
+    2FA_REQUEST_FAILED: 操作未成功。请刷新页面后重试。
+    2FA_SECRET_MANUAL: 密钥（用于手动输入）
+    2FA_SECRET_NOT_SAVED: '没有可用于核对该代码的二维码。请点击「启用 2FA」获取。'
+    2FA_SETUP_CODE_REQUIRED: 输入身份验证器应用针对该二维码显示的代码，以开启双重身份验证。
+    2FA_SETUP_CODE_WRONG: 该代码与此页面的二维码不匹配。请重新将其扫描到身份验证器应用中，并输入其显示的代码。
+    2FA_TURNED_OFF: 双重身份验证现已关闭。登录时不再要求输入代码。
+    2FA_TURNED_ON: 双因素身份验证现已开启。每次使用密码登录时，您都将被要求输入来自身份验证器应用程序的代码。
+    2FA_VERIFICATION_CODE: 验证码
+    2FA_VERIFY_ENABLE: 验证并启用
+    ACCOUNT_ACTIVATION: 账户激活
+    ACCOUNT_MENU_BUTTON: 账户菜单按钮
+    ACCOUNT_MENU_BUTTON_HELP: 在站点页眉中显示已登录账户菜单的内容。使用图标时，账户名称将移至菜单顶部。
+    ACCOUNT_MENU_BUTTON_ICON: 用户图标
+    ACCOUNT_MENU_BUTTON_NAME: 账户名称
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>注册尝试</h1><p>你好，</p><p>有人刚刚尝试使用此电子邮件地址在 <b>%1$s</b> 上注册新帐户。您已经拥有此处的帐户，因此没有任何改变。</p><p>如果那是您本人，并且您忘记了密码，您可以重置它：</p><p><br/><a href="%2$s" class="btn-primary">重置您的密码</a><br/><br/></p><p>或者，将以下网址复制到您浏览器的地址栏中：</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>如果这不是您本人，您可以放心忽略此消息。</p><p><br/>顺颂商祺，<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: '%s 注册尝试'
+    APPEARANCE: 外观
+    BTN_MAGIC_LINK: 通过链接登录
+    BTN_MAGIC_SEND_LINK: 发送登录链接
+    BTN_PASSKEY: '使用通行密钥 (Passkey) 登录'
+    BTN_RESET_PASSWORD: 重置密码
+    BTN_SUBMIT: 提交
+    BTN_SUBMIT_PROFILE: 提交
+    CONFIRM_NEW_PASSWORD: 确认新密码
+    CURRENT_PASSWORD: 当前密码
+    CURRENT_PASSWORD_REQUIRED: 请输入您的当前密码以设置新密码。
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 请输入您的当前密码以更改您的电子邮件地址。
+    CURRENT_PASSWORD_TOO_MANY: '密码输入错误次数过多。请在 %s 分钟后重试。'
+    CURRENT_PASSWORD_WRONG: 您的当前密码不正确。
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>电子邮件地址已更改</h1><p>你好 %1$s，</p><p>您 <b>%2$s</b> 账户的电子邮件地址现已更改为 <b>%3$s</b>，因此该站点的电子邮件从此将发送至此地址。</p><p>如果您进行了此更改，则无需进行其他操作。如果您未进行此更改，请立即联系网站所有者。</p><p><br/>顺颂商祺，<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: '您在 %s 上的电子邮件地址已更改'
+    EMAIL_CHANGE_CANCEL: 取消更改
+    EMAIL_CHANGE_CANCELLED: '电子邮件更改已取消。您的帐户继续使用 %s。'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: '电子邮件更改已取消，您的帐户继续使用 %s。如果您并未请求此更改，则说明他人可能能够登录您的帐户，请更改您的密码或联系网站所有者。'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 此链接已失效。该更改可能已被取消或确认，或者已被新的更改请求所取代。
+    EMAIL_CHANGE_CONFIRMED: '您的电子邮件地址现已更改为 %s。'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>确认您的电子邮件地址</h1><p>你好 %1$s，</p><p>你申请将 <b>%3$s</b> 账户的电子邮件地址修改为此地址。请点击下方的按钮进行确认。在此之前，您的账户将继续使用当前的地址。</p><p><br/><a href="%2$s" class="btn-primary">确认您的电子邮件地址</a><br/><br/></p><p>或者将此链接粘贴到您的浏览器中：</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>该链接 24 小时内有效。如果您并未申请此更改，请忽略此邮件，您的账户将不会有任何变动。</p><p><br/>顺颂商祺，<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: '确认您在 %s 上的新电子邮件地址'
+    EMAIL_CHANGE_LINK_EXPIRED: 此链接已过期。请登录并从您的个人资料页面重新发送。
+    EMAIL_CHANGE_LINK_INVALID: 此链接已失效。它可能已经被使用过，或者被更新的链接所替换。
+    EMAIL_CHANGE_NOTHING_WAITING: 当前没有等待处理的电子邮件更改申请。
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>已申请更改电子邮件</h1><p>你好 %1$s，</p><p>有人申请将 <b>%2$s</b> 账户的电子邮件地址更改为 <b>%3$s</b>。在打开发送到该地址的链接之前，任何更改都不会生效。</p><p>如果这是您的操作，则无需进行任何处理。如果并非您本人操作，请立即取消此更改：</p><p><br/><a href="%4$s" class="btn-primary">取消更改</a><br/><br/></p><p>或者将此链接粘贴到您的浏览器中：</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>然后请更改您的密码，或与网站所有者联系，因为可能有人正在尝试登录您的账户。</p><p><br/>顺颂商祺，<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: '有人申请更改您在 %s 上的电子邮件地址'
+    EMAIL_CHANGE_RESEND: 再次发送链接
+    EMAIL_CHANGE_SENT: '我们已将确认链接发送至 %s。打开链接后，您的电子邮件地址即会更改。'
+    EMAIL_CHANGE_TOO_MANY: '电子邮件更改请求过于频繁。请在 %s 分钟后重试。'
+    EMAIL_CHANGE_WAITING: '您更改为 <strong>%1$s</strong> 的申请正在等待确认。请打开发送至该地址的链接进行确认。在此之前，您的账户将继续使用 <strong>%2$s</strong>。'
+    EMAIL_LINKS: 电子邮件链接
+    ENTER_EMAIL: 输入您的电子邮件
+    ENTER_NEW_PASSWORD: 输入新密码
+    ENTER_PASSWORD: 输入密码
+    ENTER_PASSWORD_AGAIN: 再次输入密码
+    FAILED_TO_SEND_EMAILS: 发送邮件失败，目标地址：%s
+    FORGOT_PAGE_DESC: 输入您的电子邮件以找回密码
+    FORGOT_PAGE_HEADING: 找回密码
+    FORGOT_PAGE_TITLE: 忘记密码
+    FORGOT_TEMPORARILY_UNAVAILABLE: 密码重置功能暂时不可用。请联系网站管理员。
+    FULL_NAME: 全名
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">注意：如果您并未发起此邮件申请，或您不认识发件网站：<strong>「%s」</strong>，请忽略或删除此邮件。</div>'
+    INVALID_FORM: '<strong>错误：</strong>表单无效'
+    INVALID_INVITE_EMAILS: '<strong>错误：</strong>提供的电子邮件列表无效'
+    INVITATION_EMAIL_BODY: '<h1>账户邀请</h1><p>您好，</p><p>您已受邀加入 <b>%1$s</b>。</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">立即创建您的账户</a><br/><br/></p><p>或者，将以下链接复制到您的浏览器地址栏中：</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>顺颂商祺，<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 欢迎您注册本站账户。
+    INVITATION_EMAIL_SUBJECT: '您已受邀加入 %s'
+    LOCKOUT_COLUMN_LABEL: 锁定
+    LOCKOUT_COLUMN_VALUE: '已锁定（%s 次尝试）'
+    LOCKOUT_NOT_LOCKED: 「%s」未被锁定
+    LOCKOUT_UNLOCKED: 已清除「%s」的登录锁定
+    LOCKOUT_UNLOCK_LABEL: 清除登录锁定
+    LOGIN_METHODS: 登录方式
+    LOGIN_PAGE_HEADING: 用户登录
+    LOGIN_PAGE_TITLE: 登录
+    LOGIN_SECTION: 登录
+    LOGOUT_SECTION: 注销
+    MAGIC_LINK: 魔力链接
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 无法发送登录链接。本站未配置邮件发送功能。
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 该邮箱对应多个账户。通过链接登录功能暂时不可用。请联系管理员。
+    MAGIC_LINK_ENABLED: 启用魔力链接登录
+    MAGIC_LINK_ENABLED_HELP: 允许用户通过电子邮件请求一次性登录链接
+    MAGIC_LINK_EXPIRED: 登录链接已过期，请重新请求
+    MAGIC_LINK_INVALID: 使用了无效的登录链接，请重试
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 魔力链接最大请求次数
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: '魔力链接防滥用设置（0 为不限制）'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 魔力链接最大请求间隔
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 魔力链接最大请求次数的时间间隔
+    MAGIC_LINK_RATE_LIMITED: '请求过于频繁。请等待 %s 分钟后再试。'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 魔法登录链接请求后的路径
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 请求魔法登录链接后跳转的路径
+    MAGIC_LINK_SENT: 如果账号存在，登录链接已通过电子邮件发送
+    MAGIC_LINK_TTL: 魔法链接有效期
+    MAGIC_LINK_TTL_HELP: 登录链接的有效时长（分钟）
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>登录链接</h1><p>你好，</p><p>你已为 <b>%1$s</b> 请求了一次性登录链接。</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">登录</a><br/><br/></p><p>或者，将以下网址复制到浏览器的地址栏中：</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>顺颂商祺，<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 使用下方的一次性链接进行登录。
+    MAGIC_LOGIN_EMAIL_SUBJECT: '%s 登录链接'
+    MAGIC_PAGE_DESC: 请输入您的电子邮箱地址以获取一次性登录链接。
+    MAGIC_PAGE_TITLE: 通过电子邮件链接登录
+    MAX_2FA_COUNT: '最大双重验证 (2FA) 尝试次数'
+    MAX_2FA_COUNT_HELP: '在拒绝进一步尝试之前，单个账户允许提交错误双重验证码的次数（0 表示无限制）'
+    MAX_2FA_INTERVAL: '最大双重验证 (2FA) 尝试间隔'
+    MAX_2FA_INTERVAL_HELP: 用于统计最大双重验证尝试次数的时间间隔
+    MAX_REGISTRATIONS_COUNT: 最大注册尝试次数
+    MAX_REGISTRATIONS_COUNT_HELP: '在下方指定的时间段内，单个地址允许进行的注册尝试次数（0 表示无限制）'
+    MAX_REGISTRATIONS_INTERVAL: 最大注册尝试间隔
+    MAX_REGISTRATIONS_INTERVAL_HELP: 用于统计最大注册尝试次数的时间间隔
+    MAX_TOKEN_ATTEMPTS_COUNT: 最大令牌尝试次数
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: '在拒绝进一步尝试之前，单个账户允许提交失败的密码重置或账户激活链接的次数（0 表示无限制）'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 最大令牌尝试间隔
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 用于统计最大令牌尝试次数的时间间隔
+    PAGE_ACCESS: 页面访问权限
+    PASSKEYS: '通行密钥 (Passkeys)'
+    PASSKEYS_ENABLED: '通行密钥 (Passkeys)'
+    PASSKEYS_ENABLED_HELP: '允许账户在个人资料中添加通行密钥（passkey），并无需密码即可登录网站和后台。通行密钥还可替代双重身份验证（2FA）代码。需要 Grav 2 和 HTTPS。'
+    PASSKEYS_HELP: '通行密钥可以通过您的指纹、面部识别或设备 PIN 码登录，亦可使用 1Password、iCloud 钥匙串或 Google 密码管理器等密码管理工具，或是安全密钥。它适用于本站及后台。'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 通行密钥失败尝试次数
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 同一地址在需要等待前允许的通行密钥失败次数
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 通行密钥失败尝试的时间窗口
+    PASSKEYS_ORIGIN: 通行密钥来源
+    PASSKEYS_ORIGIN_HELP: '使用通行密钥时浏览器报告的地址，例如 https://example.com。留空则使用 system.custom_base_url，否则使用请求的地址。如果站点位于更改了方案或端口的代理之后，请设置此项。'
+    PASSKEYS_RP_ID: 通行密钥域名
+    PASSKEYS_RP_ID_HELP: '通行密钥所属的主机。留空则使用本站主机。父域名（如 example.com 对应 www.example.com）可让通行密钥在其子域名间通用。'
+    PASSKEY_ADD: 添加通行密钥
+    PASSKEY_ADDED: '已添加通行密钥 (%s)。从现在起，它可独立完成登录。'
+    PASSKEY_ADDED_ON: '已添加 %s'
+    PASSKEY_ALREADY_SAVED: 该密码管理器或设备已为此账户保存了一个通行密钥。
+    PASSKEY_CANCEL: 取消
+    PASSKEY_CANCELLED: 未使用通行密钥。准备好后请重试，或使用密码登录。
+    PASSKEY_CONFIRM_CODE: '当前 2FA 代码'
+    PASSKEY_CONFIRM_PASSWORD: 当前密码
+    PASSKEY_EXPIRED: 操作超时。请重试。
+    PASSKEY_FAILED: 出错了。请重试。
+    PASSKEY_IN_USE: 该通行密钥已被占用。
+    PASSKEY_LAST_USED: '最后使用于 %s'
+    PASSKEY_NEVER_USED: 尚未被使用
+    PASSKEY_NONE: 暂无通行密钥。
+    PASSKEY_NOT_CHECKED: 无法验证该通行密钥。请重试，或使用其他密码管理器或设备。
+    PASSKEY_NOT_FOUND: 该通行密钥不属于此账户。
+    PASSKEY_NOT_THIS_ACCOUNT: 该通行密钥不属于此账户。请尝试其他密钥，或输入您的代码。
+    PASSKEY_OR: 或
+    PASSKEY_PROOF_NONE: 请先为您的账户设置密码或双因素身份验证。通行密钥无法仅通过已登录的浏览器进行添加或移除。
+    PASSKEY_PROOF_PASSWORD: 输入您当前的密码以更改您的通行密钥。
+    PASSKEY_PROOF_WAIT: '密码错误次数过多。请在 %s 分钟后再试。'
+    PASSKEY_REMOVE: 移除
+    PASSKEY_REMOVED: '通行密钥已移除 (%s)。'
+    PASSKEY_REMOVE_CONFIRM: 移除此通行密钥？它将无法再用于登录。
+    PASSKEY_RENAME: 重命名
+    PASSKEY_SAVE: 保存
+    PASSKEY_SIGN_IN_FAILED: 该通行密钥未能登录。如果您已将其从账户中移除，请使用密码登录。
+    PASSKEY_SYNCED: 已同步
+    PASSKEY_TOO_MANY: 该账户已达到通行密钥上限。请先移除一个不再使用的密钥。
+    PASSKEY_TOO_MANY_TRIES: 通行密钥尝试次数过多。请等待几分钟后再试。
+    PASSKEY_UNREADABLE: 浏览器发送的应答无法读取。请重试。
+    PASSKEY_UNSUPPORTED: 此浏览器无法在此处使用通行密钥。
+    PASSKEY_USE_INSTEAD: 改用您的通行密钥
+    PASSKEY_WAITING: 正在等待您的通行密钥…
+    PASSWORD_CHANGED: 您的密码已更改。所有其他已登录此账户的浏览器均已登出。
+    PASSWORD_RESET: 密码重置
+    PLUGIN_LOGIN_DISABLED: 'Login 插件已被禁用'
+    PROFILE_NOT_UPDATED: 您的个人资料无法更新
+    PROFILE_PAGE_TITLE: 个人资料
+    PROFILE_UPDATED: 您的个人资料已更新
+    RATE_LIMITS: 速率限制
+    REDIRECT_TO_LOGIN: 重定向至登录
+    REDIRECT_TO_LOGIN_HELP: 用户应被重定向到登录页面，还是在当前路由显示登录表单？
+    REGISTER_PAGE_DESC: 通过填写以下所有必填字段来创建一个新的用户账户：
+    REGISTER_PAGE_HEADING: 注册
+    REGISTER_PAGE_TITLE: 注册用户
+    REGISTRATION_EMAILS: 电子邮件
+    REGISTRATION_SECTION: 注册
+    REGISTRATION_THANK_YOU: 感谢您的注册。
+    REMEMBER_ME_ALWAYS: 记住每次登录
+    REMEMBER_ME_ALWAYS_HELP: 在用户通过密码、通行密钥、魔法链接或登录服务登录网站后，始终保持其登录状态，无需确认。登录表单中的“记住我”复选框将被隐藏。管理员登录不受影响。
+    REQUIRE_TRUSTED_HOST: 要求受信任的主机
+    REQUIRE_TRUSTED_HOST_HELP: '启用后，除非配置了站点主机（或核心自定义基础 URL），否则不会发送密码重置、激活、魔法登录和邀请邮件，而不是回退到请求主机。这可以防止这些链接指向被伪造的主机。'
+    RESET_PAGE_HEADING: 密码重置
+    RESET_PAGE_TITLE: 重置密码
+    ROUTE_AFTER_LOGIN: 登录后路由
+    ROUTE_AFTER_LOGIN_HELP: 登录后重定向的自定义路由
+    ROUTE_AFTER_LOGOUT: 登出后路由
+    ROUTE_AFTER_LOGOUT_HELP: 登出后重定向的自定义路由
+    ROUTE_CONFIRM_EMAIL: 邮件更改确认路由
+    ROUTE_MAGIC: 魔法链接请求路由
+    ROUTE_MAGIC_LOGIN: 魔法链接登录路由
+    SESSIONS: 会话
+    SESSION_USER_SYNC: 同步会话中的用户
+    SESSION_USER_SYNC_HELP: '如果启用，会话中的用户将与存储的用户文件保持同步。警告：此功能可能会破坏某些在会话中更新用户对象但不使用 `$user->save()` 方法将其保存到文件系统的现有插件。'
+    SHOW_PASSWORD_FORM: 显示密码表单
+    SHOW_PASSWORD_FORM_HELP: '在网站登录页面显示用户名和密码表单；管理后台登录界面不受影响（Admin2 在 API 插件中有自己的设置）。关闭此项以仅提供其他登录方式，例如单点登录按钮或链接登录；如果没有其他方式，表单仍会显示。隐藏它并不会阻止密码登录。其他插件可以覆盖此设置。'
+    SIGNED_OUT: 您已退出登录。请重新登录。
+    SIGNED_OUT_PASSWORD_CHANGED: 您的账户密码已更改，因此您已被注销。请重新登录。
+    SIGN_OUT_ALL_CLASSIC: '注销所有用户可在 Admin2 或通过服务器上的以下命令完成：'
+    SIGN_OUT_ALL_CONFIRM: '立即注销所有账户（包括您自己）？所有人都必须重新登录，Admin2 也会要求您重新登录。'
+    SIGN_OUT_ALL_DONE: '已在所有地方注销 %d 个账户；它们的 API 密钥继续有效。'
+    SIGN_OUT_ALL_DONE_NONE: 没有账户在所有地方被注销。
+    SIGN_OUT_ALL_DONE_ONE: '已在所有地方注销 1 个账户；其 API 密钥继续有效。'
+    SIGN_OUT_ALL_FAILED: '无法注销：%s（请查看 Grav 日志）。'
+    SIGN_OUT_ALL_HELP: '结束所有账户（包括您自己）的浏览器会话、“记住我” Cookie 和 Admin2 登录状态，以及没有账户文件的用户的会话（例如未保存的 OAuth2 登录）。所有人必须重新登录，包括您在 Admin2 中的登录状态；只有您在此浏览器中的前端登录状态会保留。账户、密码和 API 密钥保持不变。针对单个账户：请在用户页面或 Admin2 的用户列表中使用「在所有地方注销」。在服务器上，针对单个账户或所有人：使用 `bin/plugin login sign-out`。'
+    SIGN_OUT_ALL_LABEL: 注销所有用户
+    SIGN_OUT_ALL_SESSIONS: 在此之前登录的每个会话也已结束，包括那些没有账户文件的用户的会话。
+    SIGN_OUT_ALL_SESSIONS_FAILED: '无法结束没有账户文件的用户的会话：无法写入 user/data/login/sign-out-all.yaml（请查看 Grav 日志）。'
+    SIGN_OUT_ALL_SUPER_ONLY: 只有超级管理员才能注销所有用户。
+    SIGN_OUT_CONFIRM: '将此账户从所有浏览器和 Admin2 中注销？其“记住我” Cookie 也将停止工作。账户、密码和 API 密钥保持不变。'
+    SIGN_OUT_DONE: 已在所有地方注销「%s」。
+    SIGN_OUT_LABEL: 在所有地方注销
+    SIGN_OUT_NO_ACCOUNT: 用户「%s」不存在。
+    SIGN_OUT_RELOGIN: 'Admin2 将要求您重新登录。'
+    SIGN_OUT_SUPER_ONLY: 只有超级管理员才能注销超级管理员账户。
+    SITE_HOST: 站点主机
+    SITE_HOST_HELP: '为了增强安全性，强制在所有密码重置、激活、魔术登录和邀请邮件中使用此 URL。留空则使用默认站点 URL。'
+    TITLE: 头衔
+    TOO_MANY_2FA_ATTEMPTS: '在配置的时间内（%s 分钟）输入的双因素验证码错误次数过多'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: '登录失败次数过多。请在 %s 分钟后重试'
+    TOO_MANY_REGISTRATION_ATTEMPTS: '在配置的时间内（%s 分钟）注册尝试次数过多'
+    TRUSTED_HOST_OPEN_SETTINGS: 登录设置
+    TRUSTED_HOST_SAVED: '电子邮件链接现在使用 {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: '使用 {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 您无法访问此页面……
+    UNAUTHORIZED_PAGE_TITLE: 未授权
+    UNTRUSTED_HOST_NOTICE: '电子邮件链接尚未固定到受信任的主机，因此密码重置、激活、魔力登录和邀请电子邮件将回退到请求主机。 <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">如何修复此问题</a>'
+    USER_ACCOUNTS: 用户账户
+    USER_ACCOUNT_DISABLED: 您的用户账户已被禁用或尚未激活。
+    USER_INVITATION_INVALID: 此邀请已被使用或不存在。
+    USER_PROFILE: 用户资料
+    USER_REGISTRATION_DISABLED: 用户注册功能已被禁用
+    VERIFY_EMAIL_CHANGE: 确认电子邮件更改
+    VERIFY_EMAIL_CHANGE_HELP: 当某人在其资料中更改电子邮件时，系统会向新地址发送一个链接，只有在打开链接后，账户才会切换到新邮箱。管理员编辑账户时不受此影响。

@@ -1,151 +1,379 @@
 PLUGIN_LOGIN:
-  USERNAME: "Vartotojo vardas"
-  EMAIL: "El. paštas"
-  USERNAME_EMAIL: "Vartotojo vardas/El. paštas"
-  PASSWORD: "Slaptažodis"
-  ACCESS_DENIED: "Priįjimo nėra..."
-  LOGIN_FAILED: "Prisijungimas nepavyko..."
-  LOGIN_SUCCESSFUL: "Sėkmingai prisijungėte."
-  BTN_LOGIN: "Prisijungti"
-  BTN_LOGOUT: "Atsijungti"
-  BTN_FORGOT: "Pamiršau"
-  BTN_REGISTER: "Registruotis"
-  BTN_SUBMIT_PROFILE: "Siųsti"
-  BTN_RESET: "Atstatyti"
-  BTN_RESET_PASSWORD: "Atstatyti slpatažodį"
-  BTN_SEND_INSTRUCTIONS: "Siųsti atstatymo instrukcijas"
-  BTN_SUBMIT: "Siųsti"
-  RESET_LINK_EXPIRED: "Atstatymo nuoroda nebegalioja, bandykite dar kartą"
-  RESET_PASSWORD_RESET: "Slaptažodis atstatytas"
-  RESET_INVALID_LINK: "Panaudota neteisinga atstatymo nuoroda, bandykite dar kartą"
-  FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "Jeigu vartotojo paskyra egzistuoja, slaptažodžio atstatymo instrukcijos buvo išsiųstos el. paštu"
-  FORGOT_FAILED_TO_EMAIL: "Instrukcijų išsiuntimas nepavyko, bandykite dar kartą"
-  FORGOT_EMAIL_NOT_CONFIGURED: "Negalima atstatyti slaptažodžio. Ši svetainė nenustatyta siųsti el. laiškus"
-  FORGOT_EMAIL_SUBJECT: "%s slaptažodžio atstatymo užklausa"
-  FORGOT_EMAIL_BODY: "<h1>Slaptažodis atstatytas</h1><p>Miela(s) %1$s,</p><p><b>%4$s</b> buvo gauta užklausa jūsų slaptažodžio atstatymui.</p><p><br /><a href=\"%2$s\" class=\"btn-primary\">Paspauskite čia norėdami atstatyti slaptažodį</a><br /><br /></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p> <p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p> <p><br />Linkėjimai,<br /><br />%3$s</p>"
-  SESSION: "&ldquo;Prisiminti mane&rdquo;-sesija"
-  REMEMBER_ME: "Prisiminti"
-  REMEMBER_ME_HELP: "Nustato sausainiuką (Cookie) jūsų naršyklėje, kad būtų palaikomas pastovus prisijungimas tarp sesijų."
-  REMEMBER_ME_STOLEN_COOKIE: "Kažkas pasinaudojo jūsų prisijungimo informacija šioje svetainėje! Visos sesijos buvo atjungtos. Prašome prisijungti su savo prisijungimais ir patikrinti duomenis."
-  BUILTIN_CSS: "Naudoti įdiegtą CSS"
-  BUILTIN_CSS_HELP: "Naudoti CSS, pateiktą su Admin įskiepiu"
-  ROUTE: "Prisijungimo kelias"
-  ROUTE_HELP: "Suasmenintas kelias (route) į suasmenintą prisijungimo puslapį, kurį pateikia esama tema"
-  ROUTE_REGISTER: "Registracijos kelias"
-  ROUTE_REGISTER_HELP: "Kelias (route) į registracijos puslapį. Nurodykite, jei norite naudoti įdiegtą registracijos puslapį. Palikite tuščią, jei naudojate savo registracijos formą"
-  USERNAME_NOT_VALID: "Vartotojo vardas turi būti nuo 3-jų iki 16-os simbolių, įskaitant mažąsias raides, numerius, brūkšnius bei pabraukimus. Didžiosios raidės, tarpai ir specialūs simboliai neleidžiami"
-  USERNAME_NOT_AVAILABLE: "%s vartotojas jau egzistuoja, pasirinkite kitą vartotojo vardą"
-  EMAIL_NOT_AVAILABLE: "%s el. paštas jau egzistuoja, pasirinkite kitą el. pašto adresą"
-  PASSWORD_NOT_VALID: "Slaptažodyje turi būti bent vienas skaičius ir bent po vieną didžiąją bei bažąją raidę. Taip pat turi būti 8 ar daugiau simbolių"
-  PASSWORDS_DO_NOT_MATCH: "Slaptažodžiai nesutampa. Patikrinkite dar kartą ar įvedėte tą patį slaptažodį abu kartus"
-  USER_NEEDS_EMAIL_FIELD: "Vartotojui reikalingas el. pašto laukas"
-  EMAIL_SENDING_FAILURE: "Įvyko klaida siunčiant laišką"
-  ACTIVATION_EMAIL_SUBJECT: "Aktyvuokite savo paskyrą %s"
-  ACTIVATION_EMAIL_BODY: "<h1>Paskyros aktyvacija</h1><p>Labas %1$s, </p><p>Jūsų paskyra sėkmingai sukurta <b>%3$s</b>, bet negalėsite prisijungti kol ji nebus aktyvuota.</p><p><br/><a href=\"%2$s\" class=\"btn-primary\">Aktyvuokite paskyrą dabar</a><br/><br/></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p><p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p><p><br/>Linkėjimai,<br/><br/>%4$s</p>"
-  ACTIVATION_NOTICE_MSG: "Labas %s, jūsų paskyra sukurta, patikrinkite savo el. paštą, kad pilnai aktyvuotumėt"
-  WELCOME_EMAIL_SUBJECT: "Sveiki atvykę į %s"
-  WELCOME_EMAIL_BODY: "<h1>Paskyra sukurta</h1><p>Labas %1$s, </p><p>Jūsų paskyra sėkmingai sukurta <b>%3$s</b>.</p><p><br/><a href=\"%2$s\" class=\"btn-primary\">Prisijunkite dabar</a><br/><br/></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p><p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p><p><br/>Linkėjimai,<br/><br/>%4$s</p>"
-  WELCOME_NOTICE_MSG: "Labas %s, jūsų paskyra sėkmingai sukurta"
-  NOTIFICATION_EMAIL_SUBJECT: "Naujas vartotojas %s"
-  NOTIFICATION_EMAIL_BODY: "<h1>Naujas vartotojas</h1><p>Labas, naujas vartotojas užsiregistravo %1$s.</p><p><ul><li>Vartotojo vardas: <b>%2$s</b></li><li>El. paštas: <b>%3$s</b></ul><p><p><br/><a href=\"%4$s\" class=\"btn-primary\">Aplankykite %1$s</a><br/><br/></p>"
-  EMAIL_FOOTER: "GetGrav.org"
-  ACTIVATION_LINK_EXPIRED: "Aktyvacijos nuoroda nebegalioja"
-  USER_ACTIVATED_SUCCESSFULLY: "Vartotojo paskyra sėkmingai aktyvuota"
-  USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: "Vartotojo paskyra aktyvuota, tačiau ji yra peržiūrima"
-  INVALID_REQUEST: "Bloga užklausa"
-  USER_REGISTRATION: "Vartotojo registracija"
-  USER_REGISTRATION_ENABLED_HELP: "Įjungti vartotojų registraciją"
-  VALIDATE_PASSWORD1_AND_PASSWORD2: "Tikrinti dukart įvestą slaptažodį"
-  VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: "Patikrinti ir palyginti du skirtingus slaptažodžių laukus pavadinimais `password1` ir `password2`. Įjunkite, jei registracijos formoje turite du slaptažodžių laukus"
-  SET_USER_DISABLED: "Nustatyti vartotoją kaip išjungtą"
-  SET_USER_DISABLED_HELP: "Geriausia naudoti kartu su `Siųsti aktyvacijos laišką` el. laišku. Prideda vartotoją prie Grav, bet nustato kaip išjungtą"
-  LOGIN_AFTER_REGISTRATION: "Po registracijos vartotoją prijungti"
-  LOGIN_AFTER_REGISTRATION_HELP: "Po registracijos iš karto prijungti vartotoją. Jei reikalaujama el. pašto aktyvacija, vartotojas bus prijungtas iš karto aktyvavus paskyrą"
-  SEND_ACTIVATION_EMAIL:  "Siųsti aktyvacijos laišką"
-  SEND_ACTIVATION_EMAIL_HELP: "Siunčia vartotojui laišką aktyvuoti paskyrą. Naudojant šį nustatymą, įjunkite `Nustatyti vartotoją kaip išjungtą` nuostatą, kad vartotojas būtų išjungtas ir išsiųstas paskyros aktyvacijos laiškas"
-  SEND_NOTIFICATION_EMAIL: "Siųsti pranešimo laišką"
-  SEND_NOTIFICATION_EMAIL_HELP: "Pranša puslapio administratoriui, kad užsiregistravo naujas vartotojas. Laiškas bus išsiųstas `Kam` lauke nurodytu adresu El. Pašto įskiepio nustatymuose"
-  SEND_WELCOME_EMAIL: "Siųsti pasveikinimo laišką"
-  SEND_WELCOME_EMAIL_HELP: "Siųs laišką naujai užsiregistravusiam vartotojui"
-  DEFAULT_VALUES: "Reikšmės pagal nutylėjimą"
-  DEFAULT_VALUES_HELP: "Susijusių laukų pavadinimų ir reikšmių sąrašas, kuris bus pridėtas prie vartotojo profilio (yaml byloje) pagal nutylėjimą, be vartotojo rankinio konfigūravimo. Atskirkite kelias reikšmes kableliu be tarpų tarp reikšmių"
-  ADDITIONAL_PARAM_KEY: "Parametras"
-  ADDITIONAL_PARAM_VALUE: "Reikšmė"
-  REGISTRATION_FIELDS: "Registracijos laukai"
-  REGISTRATION_FIELDS_HELP: "Pridėkite laukus, kurie bus pridėti prie vartotojo Yaml bylos. Čia nenurodyti laukai nebus pridėti, net jei jie bus įvesti registracijos formoje"
-  REGISTRATION_FIELD_KEY: "Lauko pavadinimas"
-  REDIRECT_TO_LOGIN: "Nukreipti į prisijungimą"
-  REDIRECT_TO_LOGIN_HELP: "Ar vartotojas turėtų būti nukreiptas į prisijungimo langą, ar rodyti prisijungimą tame pačiame kelyje?"
-  REDIRECT_AFTER_LOGIN: "Nukreipti po prisijungimo"
-  REDIRECT_AFTER_LOGIN_HELP: "Ar vartotojas turėtų būti nukreiptas į tam tikrą kelią po prisijungimo?"
-  ROUTE_AFTER_LOGIN: "Kelias po prisijungimo"
-  ROUTE_AFTER_LOGIN_HELP: "Kelias (route) į kurį nukreipti po prisijungimo"
-  REDIRECT_AFTER_LOGOUT: "Nukreipti po atsijungimo"
-  REDIRECT_AFTER_LOGOUT_HELP: "Ar vartotojas turėtų būti nukreiptas į tam tikrą kelią po atsijungimo?"
-  ROUTE_AFTER_LOGOUT: "Kelias po atsijungimo"
-  ROUTE_AFTER_LOGOUT_HELP: "Kelias (route) į kurį nukreipti po atsijungimo"
-  REDIRECT_AFTER_REGISTRATION: "Kelias po registracijos"
-  REDIRECT_AFTER_REGISTRATION_HELP: "Kelias (route) į kurį nukreipti po registracijos"
-  OPTIONS: "Parinktys"
-  EMAIL_VALIDATION_MESSAGE: "Turi būti teisingas el. pašto adresas"
-  PASSWORD_VALIDATION_MESSAGE: "Slaptažodyje turi būti bent vienas skaičius ir bent po vieną didžiąją bei bažąją raidę. Taip pat turi būti 8 ar daugiau simbolių"
-  TIMEOUT_HELP: "Nustato sesijos galiojimo trukmę, kai `Pisiminti` įjungta ir vartotojo pažymėta. Mažiausiai yra 604800, t. y. viena savaitė"
-  GROUPS_HELP: "Grupių, kurioms priklausys naujai užsiregistravęs vartotojas, sąrašas, jei nurodyta"
-  SITE_ACCESS_HELP: "Puslapio priėjimo lygių, kuriems priklausys naujai užsiregistravęs vartotojas, sąrašas. Pvz.: `login` -> `true` "
-  WELCOME: "Sveiki atvykę"
-  REDIRECT_AFTER_ACTIVATION: "Kelias po vartotojo aktyvacijos"
-  REDIRECT_AFTER_ACTIVATION_HELP: "Naudojama, jei vartotojo reikalaujama paštu aktyvuoti paskyrą. Jei aktyvuota, bus rodomas šis kelias (route)"
-  REGISTRATION_DISABLED: "Registracija išjungta"
-  USE_PARENT_ACL_LABEL: "Naudoti tėvinius leidimus"
-  USE_PARENT_ACL_HELP: "Jei nenurodytos taisyklės, tikrinti tėvinius leidimus"
-  PROTECT_PROTECTED_PAGE_MEDIA_LABEL: "Saugoti prisijungimu apsaugotų puslapių mediją"
-  PROTECT_PROTECTED_PAGE_MEDIA_HELP: "Jei įjungta, prisijungimu apsaugotų puslapių medija bus taip pat apsaugota prisijungimu ir negalės būti peržiūrėta neprisijungus"
-  SECURITY_TAB: "Apsauga"
-  MAX_RESETS_COUNT: "Maks. slaptažodžio atstatymų skaičius"
-  MAX_RESETS_COUNT_HELP: "Slaptažodžio atstatymo srauto apsaugos nustatymas (0 - neribojama)"
-  MAX_RESETS_INTERVAL: "Maks. slaptažodžio atstatymų intervalas"
-  MAX_RESETS_INTERVAL_HELP: "Laiko intervalas tarp maks. slaptažodžio atstatymų skaičiaus"
-  FORGOT_CANNOT_RESET_IT_IS_BLOCKED: "Negalima atstatyti %s slaptažodžio, atstatymo fukcija laikinai užblokuota, pabandykite vėliau (daugiausia už %s minučių)"
-  MAX_LOGINS_COUNT: "Maks. prisijungimų skaičius"
-  MAX_LOGINS_COUNT_HELP: "Srauto apsaugos nustatymas (0 - neribojama)"
-  MAX_LOGINS_INTERVAL: "Maks. prisijungimų intervalas"
-  MAX_LOGINS_INTERVAL_HELP: "Laiko intervalas tarp maks. prisijungimų skaičiaus"
-  TOO_MANY_LOGIN_ATTEMPTS: "Viršytas klaidingų prisijungimų bandymų skaičius per nustatytą laiką (%s minučių)"
-  SECONDS: "sekundės"
-  MINUTES: "minutės"
-  RESETS: "atstatymai"
-  ATTEMPTS: "bandymai"
-  ROUTES: "Keliai"
-  ROUTE_FORGOT: "Pamiršto slaptažodžio kelias"
-  ROUTE_RESET: "Slaptažodžio atstatymo kelias"
-  ROUTE_PROFILE: "Vartotojo profilio kelias"
-  ROUTE_ACTIVATE: "Vartotojo aktyvacijos kelias"
-  LOGGED_OUT: "Jūs buvote sėkmingai atjungtas..."
-  PAGE_RESTRICTED: "Priėjimas ribojamas, prisijunkite..."
-  DYNAMIC_VISIBILITY: "Dinaminis puslapio matomumas"
-  DYNAMIC_VISIBILITY_HELP: "Leidžia dinamiškai apdoroti puslapio matomumą, paremtą leidimai, jei `login.visibility_requires_access` yra nustatyta `true` reikšmė puslapyje"
-  USER_IS_REMOTE_ONLY: "Šis vartotojas autorizavosi nuotoliniu servisu, todėl profilis negali būti išsaugotas"
-  2FA_TITLE: "2-jų lygių autorizacija"
-  2FA_INSTRUCTIONS: "##### 2-jų lygių autorizacija\nJūsų paskyrai yra įjungta **2FA**. Norėdami prisijungti, įveskite **6-ių skaitmenų kodą** naudodami **2FA** programėlę."
-  2FA_REGEN_HINT: "Slapto kodo pergeneravimas pareikalaus atnaujinti ir autorizacijos programėlę"
-  2FA_FAILED: "Neteisingas 2-jų lygių autorizacijos kodas, bandykite dar kartą..."
-  2FA_ENABLED: "2FA įjungta"
-  2FA_ENABLED_HELP: "Įjungia 2-jų lygių autorizaciją visiems vartotojams"
-  2FA_CODE_INPUT: "000000"
-  2FA_SECRET: "2FA slaptas kodas"
-  2FA_SECRET_HELP: "Nuskenuokite šį QR kodą savo [autorizacijos programėlėje](https://learn.getgrav.org/admin-panel/2fa#apps). Taip pat patartina išsisaugoti slaptą kodą patikimoje vietoje, jei tektų iš naujo įdiegti programėlę. Daugiau informacijos rasite [Grav dokumentacijoje](https://learn.getgrav.org/admin-panel/2fa) "
-  2FA_REGENERATE: "Pergeneruoti"
-  BTN_CANCEL: "Atšaukti"
-  MANUALLY_ENABLE: "Įjungti rankiniu būdu"
-  MANUALLY_ENABLE_HELP: "Kai naudojami aktyvacijos ir pranešimų laiškai, galite užtikrinti, kad vartotojai patys aktyvuotųsi, bet reikalautų rankinės aktyvacijos prisijungimui"
-  IPV6_SUBNET_SIZE: "IPv6 potinklio dydis"
-  IPV6_SUBNET_SIZE_HELP: "IPv6 adresų kiekis paprastai priskirtų mašinai"
-  PROFILE_UPDATED: "Jūsų profilis atnaujintas"
-  ENTER_EMAIL: "Įveskite savo el. paštą"
-  ENTER_NEW_PASSWORD: "Įveskite naują slaptažodį"
-  ENTER_PASSWORD: "Įveskite slaptažodį"
-  ENTER_PASSWORD_AGAIN: "Pakartokite slaptažodį"
-  REGISTRATION_THANK_YOU: "Ačiū, kad užsiregistravote."
-  USER_ACCOUNT_DISABLED: "Jūsų vartotojo paskyra išjungta arba dar nebuvo aktyvuota."
-  SESSION_USER_SYNC: "Sinchronizuoti vartotoją sesijoje"
-  SESSION_USER_SYNC_HELP: "Jei įjungta, sesijos vartotojas sinchronizuojamas su saugoma vartotojo byla. ĮSPĖJIMAS: Ši funkcija gali sugadinti kai kuriuos esančius įskiepius, kurie atnaujina vartotojo objektą sesijoje neišsaugant jo failų sistemoje naudojant `$user->save()` metodą."
+    USERNAME: 'Vartotojo vardas'
+    EMAIL: 'El. paštas'
+    USERNAME_EMAIL: 'Vartotojo vardas/El. paštas'
+    PASSWORD: Slaptažodis
+    ACCESS_DENIED: 'Priįjimo nėra...'
+    LOGIN_FAILED: 'Prisijungimas nepavyko...'
+    LOGIN_SUCCESSFUL: 'Sėkmingai prisijungėte.'
+    BTN_LOGIN: Prisijungti
+    BTN_LOGOUT: Atsijungti
+    BTN_FORGOT: Pamiršau
+    BTN_REGISTER: Registruotis
+    BTN_SUBMIT_PROFILE: Siųsti
+    BTN_RESET: Atstatyti
+    BTN_RESET_PASSWORD: 'Atstatyti slpatažodį'
+    BTN_SEND_INSTRUCTIONS: 'Siųsti atstatymo instrukcijas'
+    BTN_SUBMIT: Siųsti
+    RESET_LINK_EXPIRED: 'Atstatymo nuoroda nebegalioja, bandykite dar kartą'
+    RESET_PASSWORD_RESET: 'Slaptažodis atstatytas'
+    RESET_INVALID_LINK: 'Panaudota neteisinga atstatymo nuoroda, bandykite dar kartą'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'Jeigu vartotojo paskyra egzistuoja, slaptažodžio atstatymo instrukcijos buvo išsiųstos el. paštu'
+    FORGOT_FAILED_TO_EMAIL: 'Instrukcijų išsiuntimas nepavyko, bandykite dar kartą'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'Negalima atstatyti slaptažodžio. Ši svetainė nenustatyta siųsti el. laiškus'
+    FORGOT_EMAIL_SUBJECT: '%s slaptažodžio atstatymo užklausa'
+    FORGOT_EMAIL_BODY: '<h1>Slaptažodis atstatytas</h1><p>Miela(s) %1$s,</p><p><b>%4$s</b> buvo gauta užklausa jūsų slaptažodžio atstatymui.</p><p><br /><a href="%2$s" class="btn-primary">Paspauskite čia norėdami atstatyti slaptažodį</a><br /><br /></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Linkėjimai,<br /><br />%3$s</p>'
+    SESSION: '&ldquo;Prisiminti mane&rdquo;-sesija'
+    REMEMBER_ME: Prisiminti
+    REMEMBER_ME_HELP: 'Nustato sausainiuką (Cookie) jūsų naršyklėje, kad būtų palaikomas pastovus prisijungimas tarp sesijų.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Kažkas pasinaudojo jūsų prisijungimo informacija šioje svetainėje! Visos sesijos buvo atjungtos. Prašome prisijungti su savo prisijungimais ir patikrinti duomenis.'
+    BUILTIN_CSS: 'Naudoti įdiegtą CSS'
+    BUILTIN_CSS_HELP: 'Naudoti CSS, pateiktą su Admin įskiepiu'
+    ROUTE: 'Prisijungimo kelias'
+    ROUTE_HELP: 'Suasmenintas kelias (route) į suasmenintą prisijungimo puslapį, kurį pateikia esama tema'
+    ROUTE_REGISTER: 'Registracijos kelias'
+    ROUTE_REGISTER_HELP: 'Kelias (route) į registracijos puslapį. Nurodykite, jei norite naudoti įdiegtą registracijos puslapį. Palikite tuščią, jei naudojate savo registracijos formą'
+    USERNAME_NOT_VALID: 'Vartotojo vardas turi būti nuo 3-jų iki 16-os simbolių, įskaitant mažąsias raides, numerius, brūkšnius bei pabraukimus. Didžiosios raidės, tarpai ir specialūs simboliai neleidžiami'
+    USERNAME_NOT_AVAILABLE: '%s vartotojas jau egzistuoja, pasirinkite kitą vartotojo vardą'
+    EMAIL_NOT_AVAILABLE: '%s el. paštas jau egzistuoja, pasirinkite kitą el. pašto adresą'
+    PASSWORD_NOT_VALID: 'Slaptažodyje turi būti bent vienas skaičius ir bent po vieną didžiąją bei bažąją raidę. Taip pat turi būti 8 ar daugiau simbolių'
+    PASSWORDS_DO_NOT_MATCH: 'Slaptažodžiai nesutampa. Patikrinkite dar kartą ar įvedėte tą patį slaptažodį abu kartus'
+    USER_NEEDS_EMAIL_FIELD: 'Vartotojui reikalingas el. pašto laukas'
+    EMAIL_SENDING_FAILURE: 'Įvyko klaida siunčiant laišką'
+    ACTIVATION_EMAIL_SUBJECT: 'Aktyvuokite savo paskyrą %s'
+    ACTIVATION_EMAIL_BODY: '<h1>Paskyros aktyvacija</h1><p>Labas %1$s, </p><p>Jūsų paskyra sėkmingai sukurta <b>%3$s</b>, bet negalėsite prisijungti kol ji nebus aktyvuota.</p><p><br/><a href="%2$s" class="btn-primary">Aktyvuokite paskyrą dabar</a><br/><br/></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Linkėjimai,<br/><br/>%4$s</p>'
+    ACTIVATION_NOTICE_MSG: 'Labas %s, jūsų paskyra sukurta, patikrinkite savo el. paštą, kad pilnai aktyvuotumėt'
+    WELCOME_EMAIL_SUBJECT: 'Sveiki atvykę į %s'
+    WELCOME_EMAIL_BODY: '<h1>Paskyra sukurta</h1><p>Labas %1$s, </p><p>Jūsų paskyra sėkmingai sukurta <b>%3$s</b>.</p><p><br/><a href="%2$s" class="btn-primary">Prisijunkite dabar</a><br/><br/></p><p>Taip pat galite nukopijuoti sekančią nuorodą į savo naršyklės adreso juostą:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Linkėjimai,<br/><br/>%4$s</p>'
+    WELCOME_NOTICE_MSG: 'Labas %s, jūsų paskyra sėkmingai sukurta'
+    NOTIFICATION_EMAIL_SUBJECT: 'Naujas vartotojas %s'
+    NOTIFICATION_EMAIL_BODY: '<h1>Naujas vartotojas</h1><p>Labas, naujas vartotojas užsiregistravo %1$s.</p><p><ul><li>Vartotojo vardas: <b>%2$s</b></li><li>El. paštas: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Aplankykite %1$s</a><br/><br/></p>'
+    EMAIL_FOOTER: GetGrav.org
+    ACTIVATION_LINK_EXPIRED: 'Aktyvacijos nuoroda nebegalioja'
+    USER_ACTIVATED_SUCCESSFULLY: 'Vartotojo paskyra sėkmingai aktyvuota'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Vartotojo paskyra aktyvuota, tačiau ji yra peržiūrima'
+    INVALID_REQUEST: 'Bloga užklausa'
+    USER_REGISTRATION: 'Vartotojo registracija'
+    USER_REGISTRATION_ENABLED_HELP: 'Įjungti vartotojų registraciją'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Tikrinti dukart įvestą slaptažodį'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Patikrinti ir palyginti du skirtingus slaptažodžių laukus pavadinimais `password1` ir `password2`. Įjunkite, jei registracijos formoje turite du slaptažodžių laukus'
+    SET_USER_DISABLED: 'Nustatyti vartotoją kaip išjungtą'
+    SET_USER_DISABLED_HELP: 'Geriausia naudoti kartu su `Siųsti aktyvacijos laišką` el. laišku. Prideda vartotoją prie Grav, bet nustato kaip išjungtą'
+    LOGIN_AFTER_REGISTRATION: 'Po registracijos vartotoją prijungti'
+    LOGIN_AFTER_REGISTRATION_HELP: 'Po registracijos iš karto prijungti vartotoją. Jei reikalaujama el. pašto aktyvacija, vartotojas bus prijungtas iš karto aktyvavus paskyrą'
+    SEND_ACTIVATION_EMAIL: 'Siųsti aktyvacijos laišką'
+    SEND_ACTIVATION_EMAIL_HELP: 'Siunčia vartotojui laišką aktyvuoti paskyrą. Naudojant šį nustatymą, įjunkite `Nustatyti vartotoją kaip išjungtą` nuostatą, kad vartotojas būtų išjungtas ir išsiųstas paskyros aktyvacijos laiškas'
+    SEND_NOTIFICATION_EMAIL: 'Siųsti pranešimo laišką'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Pranša puslapio administratoriui, kad užsiregistravo naujas vartotojas. Laiškas bus išsiųstas `Kam` lauke nurodytu adresu El. Pašto įskiepio nustatymuose'
+    SEND_WELCOME_EMAIL: 'Siųsti pasveikinimo laišką'
+    SEND_WELCOME_EMAIL_HELP: 'Siųs laišką naujai užsiregistravusiam vartotojui'
+    DEFAULT_VALUES: 'Reikšmės pagal nutylėjimą'
+    DEFAULT_VALUES_HELP: 'Susijusių laukų pavadinimų ir reikšmių sąrašas, kuris bus pridėtas prie vartotojo profilio (yaml byloje) pagal nutylėjimą, be vartotojo rankinio konfigūravimo. Atskirkite kelias reikšmes kableliu be tarpų tarp reikšmių'
+    ADDITIONAL_PARAM_KEY: Parametras
+    ADDITIONAL_PARAM_VALUE: Reikšmė
+    REGISTRATION_FIELDS: 'Registracijos laukai'
+    REGISTRATION_FIELDS_HELP: 'Pridėkite laukus, kurie bus pridėti prie vartotojo Yaml bylos. Čia nenurodyti laukai nebus pridėti, net jei jie bus įvesti registracijos formoje'
+    REGISTRATION_FIELD_KEY: 'Lauko pavadinimas'
+    REDIRECT_TO_LOGIN: 'Nukreipti į prisijungimą'
+    REDIRECT_TO_LOGIN_HELP: 'Ar vartotojas turėtų būti nukreiptas į prisijungimo langą, ar rodyti prisijungimą tame pačiame kelyje?'
+    REDIRECT_AFTER_LOGIN: 'Nukreipti po prisijungimo'
+    REDIRECT_AFTER_LOGIN_HELP: 'Ar vartotojas turėtų būti nukreiptas į tam tikrą kelią po prisijungimo?'
+    ROUTE_AFTER_LOGIN: 'Kelias po prisijungimo'
+    ROUTE_AFTER_LOGIN_HELP: 'Kelias (route) į kurį nukreipti po prisijungimo'
+    REDIRECT_AFTER_LOGOUT: 'Nukreipti po atsijungimo'
+    REDIRECT_AFTER_LOGOUT_HELP: 'Ar vartotojas turėtų būti nukreiptas į tam tikrą kelią po atsijungimo?'
+    ROUTE_AFTER_LOGOUT: 'Kelias po atsijungimo'
+    ROUTE_AFTER_LOGOUT_HELP: 'Kelias (route) į kurį nukreipti po atsijungimo'
+    REDIRECT_AFTER_REGISTRATION: 'Kelias po registracijos'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Kelias (route) į kurį nukreipti po registracijos'
+    OPTIONS: Parinktys
+    EMAIL_VALIDATION_MESSAGE: 'Turi būti teisingas el. pašto adresas'
+    PASSWORD_VALIDATION_MESSAGE: 'Slaptažodyje turi būti bent vienas skaičius ir bent po vieną didžiąją bei bažąją raidę. Taip pat turi būti 8 ar daugiau simbolių'
+    TIMEOUT_HELP: 'Nustato sesijos galiojimo trukmę, kai `Pisiminti` įjungta ir vartotojo pažymėta. Mažiausiai yra 604800, t. y. viena savaitė'
+    GROUPS_HELP: 'Grupių, kurioms priklausys naujai užsiregistravęs vartotojas, sąrašas, jei nurodyta'
+    SITE_ACCESS_HELP: 'Puslapio priėjimo lygių, kuriems priklausys naujai užsiregistravęs vartotojas, sąrašas. Pvz.: `login` -> `true` '
+    WELCOME: 'Sveiki atvykę'
+    REDIRECT_AFTER_ACTIVATION: 'Kelias po vartotojo aktyvacijos'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Naudojama, jei vartotojo reikalaujama paštu aktyvuoti paskyrą. Jei aktyvuota, bus rodomas šis kelias (route)'
+    REGISTRATION_DISABLED: 'Registracija išjungta'
+    USE_PARENT_ACL_LABEL: 'Naudoti tėvinius leidimus'
+    USE_PARENT_ACL_HELP: 'Jei nenurodytos taisyklės, tikrinti tėvinius leidimus'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Saugoti prisijungimu apsaugotų puslapių mediją'
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Jei įjungta, prisijungimu apsaugotų puslapių medija bus taip pat apsaugota prisijungimu ir negalės būti peržiūrėta neprisijungus'
+    SECURITY_TAB: Apsauga
+    MAX_RESETS_COUNT: 'Maks. slaptažodžio atstatymų skaičius'
+    MAX_RESETS_COUNT_HELP: 'Slaptažodžio atstatymo srauto apsaugos nustatymas (0 - neribojama)'
+    MAX_RESETS_INTERVAL: 'Maks. slaptažodžio atstatymų intervalas'
+    MAX_RESETS_INTERVAL_HELP: 'Laiko intervalas tarp maks. slaptažodžio atstatymų skaičiaus'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Negalima atstatyti %s slaptažodžio, atstatymo fukcija laikinai užblokuota, pabandykite vėliau (daugiausia už %s minučių)'
+    MAX_LOGINS_COUNT: 'Maks. prisijungimų skaičius'
+    MAX_LOGINS_COUNT_HELP: 'Srauto apsaugos nustatymas (0 - neribojama)'
+    MAX_LOGINS_INTERVAL: 'Maks. prisijungimų intervalas'
+    MAX_LOGINS_INTERVAL_HELP: 'Laiko intervalas tarp maks. prisijungimų skaičiaus'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Viršytas klaidingų prisijungimų bandymų skaičius per nustatytą laiką (%s minučių)'
+    SECONDS: sekundės
+    MINUTES: minutės
+    RESETS: atstatymai
+    ATTEMPTS: bandymai
+    ROUTES: Keliai
+    ROUTE_FORGOT: 'Pamiršto slaptažodžio kelias'
+    ROUTE_RESET: 'Slaptažodžio atstatymo kelias'
+    ROUTE_PROFILE: 'Vartotojo profilio kelias'
+    ROUTE_ACTIVATE: 'Vartotojo aktyvacijos kelias'
+    LOGGED_OUT: 'Jūs buvote sėkmingai atjungtas...'
+    PAGE_RESTRICTED: 'Priėjimas ribojamas, prisijunkite...'
+    DYNAMIC_VISIBILITY: 'Dinaminis puslapio matomumas'
+    DYNAMIC_VISIBILITY_HELP: 'Leidžia dinamiškai apdoroti puslapio matomumą, paremtą leidimai, jei `login.visibility_requires_access` yra nustatyta `true` reikšmė puslapyje'
+    USER_IS_REMOTE_ONLY: 'Šis vartotojas autorizavosi nuotoliniu servisu, todėl profilis negali būti išsaugotas'
+    2FA_TITLE: '2-jų lygių autorizacija'
+    2FA_INSTRUCTIONS: |-
+        ##### 2-jų lygių autorizacija
+        Jūsų paskyrai yra įjungta **2FA**. Norėdami prisijungti, įveskite **6-ių skaitmenų kodą** naudodami **2FA** programėlę.
+    2FA_REGEN_HINT: 'Slapto kodo pergeneravimas pareikalaus atnaujinti ir autorizacijos programėlę'
+    2FA_FAILED: 'Neteisingas 2-jų lygių autorizacijos kodas, bandykite dar kartą...'
+    2FA_ENABLED: '2FA įjungta'
+    2FA_ENABLED_HELP: 'Įjungia 2-jų lygių autorizaciją visiems vartotojams'
+    2FA_CODE_INPUT: '000000'
+    2FA_SECRET: '2FA slaptas kodas'
+    2FA_SECRET_HELP: 'Nuskenuokite šį QR kodą savo [autorizacijos programėlėje](https://learn.getgrav.org/admin-panel/2fa#apps). Taip pat patartina išsisaugoti slaptą kodą patikimoje vietoje, jei tektų iš naujo įdiegti programėlę. Daugiau informacijos rasite [Grav dokumentacijoje](https://learn.getgrav.org/admin-panel/2fa) '
+    2FA_REGENERATE: Pergeneruoti
+    BTN_CANCEL: Atšaukti
+    MANUALLY_ENABLE: 'Įjungti rankiniu būdu'
+    MANUALLY_ENABLE_HELP: 'Kai naudojami aktyvacijos ir pranešimų laiškai, galite užtikrinti, kad vartotojai patys aktyvuotųsi, bet reikalautų rankinės aktyvacijos prisijungimui'
+    IPV6_SUBNET_SIZE: 'IPv6 potinklio dydis'
+    IPV6_SUBNET_SIZE_HELP: 'IPv6 adresų kiekis paprastai priskirtų mašinai'
+    PROFILE_UPDATED: 'Jūsų profilis atnaujintas'
+    ENTER_EMAIL: 'Įveskite savo el. paštą'
+    ENTER_NEW_PASSWORD: 'Įveskite naują slaptažodį'
+    ENTER_PASSWORD: 'Įveskite slaptažodį'
+    ENTER_PASSWORD_AGAIN: 'Pakartokite slaptažodį'
+    REGISTRATION_THANK_YOU: 'Ačiū, kad užsiregistravote.'
+    USER_ACCOUNT_DISABLED: 'Jūsų vartotojo paskyra išjungta arba dar nebuvo aktyvuota.'
+    SESSION_USER_SYNC: 'Sinchronizuoti vartotoją sesijoje'
+    SESSION_USER_SYNC_HELP: 'Jei įjungta, sesijos vartotojas sinchronizuojamas su saugoma vartotojo byla. ĮSPĖJIMAS: Ši funkcija gali sugadinti kai kuriuos esančius įskiepius, kurie atnaujina vartotojo objektą sesijoje neišsaugant jo failų sistemoje naudojant `$user->save()` metodą.'
+    2FA_CANCEL: Atšaukti
+    2FA_CODE_REQUIRED: 'Įveskite kodą iš savo autentifikavimo programėlės, kad išjungtumėte dviejų veiksnių autentifikavimą arba sugeneruotumėte paslaptį iš naujo.'
+    2FA_CODE_TOO_MANY: 'Per daug neteisingų kodų. Bandykite dar kartą po %s minučių.'
+    2FA_CODE_WRONG: 'Šis dviejų veiksnių autentifikavimo kodas yra neteisingas.'
+    2FA_CONFIRM_DISABLE: 'Patvirtinti išjungimą'
+    2FA_CURRENT_CODE: 'Dabartinis 2FA kodas'
+    2FA_CURRENT_CODE_HELP: 'Reikalingas tik norint išjungti dviejų veiksnių autentifikavimą arba sugeneruoti paslaptį iš naujo: įveskite kodą, kurį dabar rodo jūsų autentifikavimo programėlė.'
+    2FA_DISABLE: Išjungti
+    2FA_DISABLE_PROMPT: 'Įveskite kodą, kurį dabar rodo jūsų autentifikavimo programėlė, kad išjungtumėte dviejų veiksnių autentifikavimą.'
+    2FA_ENABLE: 'Įjungti 2FA'
+    2FA_ENTER_CODE: 'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės.'
+    2FA_FINISH_TEXT: 'Nuskaitykite QR kodą su savo autentifikavimo programėle, tada įveskite 6 skaitmenų kodą, kurį ji rodo. 2FA išlieka išjungtas, kol kodas nėra patikrintas.'
+    2FA_FINISH_TITLE: 'Užbaigti 2FA įjungimą'
+    2FA_OFF_TEXT: 'Pridėkite antrą žingsnį prisijungiant: 6 skaitmenų kodą iš autentifikavimo programėlės jūsų telefone.'
+    2FA_OFF_TITLE: 'Dviejų veiksnių autentifikavimas išjungtas'
+    2FA_ON_TEXT: 'Prisijungiant su slaptažodžiu bus paprašyta kodo iš jūsų autentifikavimo programėlės.'
+    2FA_ON_TITLE: 'Dviejų veiksnių autentifikavimas įjungtas'
+    2FA_QR_ALT: 'QR kodas jūsų autentifikavimo programėlei'
+    2FA_REGENERATE_PROMPT: 'Įveskite kodą, kurį dabar rodo jūsų autentifikavimo programėlė, kad pakeistumėte paslaptį. 2FA išjungtas, kol nepatvirtinsite kodo iš naujojo QR kodo.'
+    2FA_REQUEST_FAILED: 'Nepavyko. Įkelkite puslapį iš naujo ir bandykite dar kartą.'
+    2FA_SECRET_MANUAL: 'Paslaptis (rankiniam įvedimui)'
+    2FA_SECRET_NOT_SAVED: 'Nėra QR kodo, pagal kurį būtų galima patikrinti šį kodą. Paspauskite „Įjungti 2FA“, kad jį gautumėte.'
+    2FA_SETUP_CODE_REQUIRED: 'Įveskite kodą, kurį jūsų autentifikavimo programėlė rodo QR kodui, kad įjungtumėte dviejų veiksnių autentifikavimą.'
+    2FA_SETUP_CODE_WRONG: 'Šis kodas neatitinka šiame puslapyje esančio QR kodo. Nuskaitykite jį į savo autentifikavimo programėlę dar kartą ir įveskite kodą, kurį ji rodo.'
+    2FA_TURNED_OFF: 'Dviejų veiksnių autentifikavimas dabar išjungtas. Prisijungiant daugiau nebus prašoma kodo.'
+    2FA_TURNED_ON: 'Dviejų veiksnių autentifikavimas dabar įjungtas. Kiekvieną kartą prisijungdami su savo slaptažodžiu, būsite paprašyti įvesti kodą iš savo autentifikavimo programėlės.'
+    2FA_VERIFICATION_CODE: 'Patvirtinimo kodas'
+    2FA_VERIFY_ENABLE: 'Patvirtinti ir įjungti'
+    ACCOUNT_ACTIVATION: 'Paskyros aktyvavimas'
+    ACCOUNT_MENU_BUTTON: 'Paskyros meniu mygtukas'
+    ACCOUNT_MENU_BUTTON_HELP: 'Ką rodo prisijungusio vartotojo paskyros meniu svetainės antraštėje. Naudojant piktogramą, paskyros vardas perkeliamas į meniu viršų'
+    ACCOUNT_MENU_BUTTON_ICON: 'Vartotojo piktograma'
+    ACCOUNT_MENU_BUTTON_NAME: 'Paskyros vardas'
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Bandymas užsiregistruoti</h1><p>Sveiki,</p><p>Kažkas ką tik bandė užregistruoti naują paskyrą svetainėje <b>%1$s</b> naudodamas šį el. pašto adresą. Jūs jau turite paskyrą čia, tad niekas nepasikeitė.</p><p>Jei tai buvote jūs ir neprisimenate savo slaptažodžio, galite jį iš naujo nustatyti:</p><p><br/><a href="%2$s" class="btn-primary">Iš naujo nustatyti slaptažodį</a><br/><br/></p><p>Arba nukopijuokite šį URL į savo naršyklės adreso juostą:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Jei tai nebuvote jūs, galite drąsiai ignoruoti šį pranešimą.</p><p><br/>Pagarbiai,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: '%s bandymas užsiregistruoti'
+    APPEARANCE: Išvaizda
+    BTN_MAGIC_LINK: 'Prisijungimas nuoroda'
+    BTN_MAGIC_SEND_LINK: 'Siųsti prisijungimo nuorodą'
+    BTN_PASSKEY: 'Prisijungti naudojant „passkey“'
+    CONFIRM_NEW_PASSWORD: 'Patvirtinti naują slaptažodį'
+    CURRENT_PASSWORD: 'Dabartinis slaptažodis'
+    CURRENT_PASSWORD_REQUIRED: 'Įveskite savo dabartinį slaptažodį, kad nustatytumėte naują.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Įveskite savo dabartinį slaptažodį, kad pakeistumėte el. pašto adresą.'
+    CURRENT_PASSWORD_TOO_MANY: 'Per daug neteisingų slaptažodžių. Bandykite dar kartą po %s minučių.'
+    CURRENT_PASSWORD_WRONG: 'Jūsų dabartinis slaptažodis yra neteisingas.'
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>El. pašto adresas pakeistas</h1><p>Sveiki, %1$s,</p><p>El. pašto adresas jūsų <b>%2$s</b> paskyroje dabar yra <b>%3$s</b>, todėl el. laiškai iš svetainės nuo šiol bus siunčiami šiuo adresu.</p><p>Jei atlikote šį pakeitimą, nieko daugiau daryti nereikia. Jei neatlikote, nedelsdami susisiekite su svetainės savininku.</p><p><br/>Pagarbiai,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'Jūsų el. pašto adresas svetainėje %s buvo pakeistas'
+    EMAIL_CHANGE_CANCEL: 'Atšaukti pakeitimą'
+    EMAIL_CHANGE_CANCELLED: 'El. pašto pakeitimas atšauktas. Jūsų paskyroje toliau naudojamas %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'El. pašto pakeitimas atšauktas ir jūsų paskyroje toliau naudojamas %s. Jei jūs to neprašėte, kas nors kitas gali prisijungti prie jūsų paskyros, todėl pakeiskite slaptažodį arba susisiekite su svetainės savininku.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Ši nuoroda daugiau neveikia. Pakeitimas galėjo būti atšauktas arba jau patvirtintas, arba pakeistas naujesniu.'
+    EMAIL_CHANGE_CONFIRMED: 'Jūsų el. pašto adresas dabar yra %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Patvirtinkite savo el. pašto adresą</h1><p>Sveiki, %1$s,</p><p>Jūs paprašėte pakeisti el. pašto adresą savo <b>%3$s</b> paskyroje į šį. Norėdami patvirtinti, paspauskite toliau esantį mygtuką. Iki tol jūsų paskyroje liks dabartinis adresas.</p><p><br/><a href="%2$s" class="btn-primary">Patvirtinti el. pašto adresą</a><br/><br/></p><p>Arba įklijuokite šią nuorodą į savo naršyklę:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Nuoroda galioja 24 valandas. Jei neprašėte šio pakeitimo, ignoruokite šį el. laišką ir niekas nepasikeis.</p><p><br/>Pagarbiai,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Patvirtinkite savo naują el. pašto adresą svetainėje %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Ši nuoroda nebegalioja. Prisijunkite ir iš savo profilio išsiųskite naują.'
+    EMAIL_CHANGE_LINK_INVALID: 'Ši nuoroda nebeveikia. Gali būti, kad ji jau buvo panaudota arba pakeista naujesne.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Nėra laukiančių el. pašto keitimo užklausų.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>Pateikta užklausa dėl el. pašto keitimo</h1><p>Sveiki, %1$s,</p><p>Kažkas paprašė pakeisti jūsų <b>%2$s</b> paskyros el. pašto adresą į <b>%3$s</b>. Nieko nebus pakeista, kol neatidarysite nuorodos, kurią išsiuntėme nurodytu adresu.</p><p>Jei tai buvote jūs, nieko daryti nereikia. Jei ne, nedelsdami atšaukite pakeitimą:</p><p><br/><a href="%4$s" class="btn-primary">Atšaukti pakeitimą</a><br/><br/></p><p>Arba įklijuokite šią nuorodą į savo naršyklę:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Tada pakeiskite slaptažodį arba susisiekite su svetainės savininku, nes kažkas kitas gali turėti galimybę prisijungti prie jūsų paskyros.</p><p><br/>Pagarbiai,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Kažkas paprašė pakeisti jūsų el. pašto adresą svetainėje %s'
+    EMAIL_CHANGE_RESEND: 'Siųsti nuorodą dar kartą'
+    EMAIL_CHANGE_SENT: 'Išsiuntėme patvirtinimo nuorodą adresu %s. Jūsų el. pašto adresas bus pakeistas, kai ją atidarysite.'
+    EMAIL_CHANGE_TOO_MANY: 'Per daug el. pašto keitimo užklausų. Bandykite dar kartą po %s minučių.'
+    EMAIL_CHANGE_WAITING: 'Jūsų pakeitimas į <strong>%1$s</strong> laukia patvirtinimo. Atidarykite nuorodą, kurią išsiuntėme tuo adresu, kad patvirtintumėte. Iki tol jūsų paskyroje ir toliau naudojamas <strong>%2$s</strong>.'
+    EMAIL_LINKS: 'El. pašto nuorodos'
+    FAILED_TO_SEND_EMAILS: 'Nepavyko išsiųsti el. laiškų adresu: %s'
+    FORGOT_PAGE_DESC: 'Įveskite savo el. pašto adresą, kad atkurtumėte slaptažodį'
+    FORGOT_PAGE_HEADING: 'Atkurti slaptažodį'
+    FORGOT_PAGE_TITLE: 'Pamiršau slaptažodį'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'Slaptažodžio atstatymas laikinai nepasiekiamas. Susisiekite su svetainės administratoriumi.'
+    FULL_NAME: 'Vardas ir pavardė'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">PASTABA: Jei ne jūs inicijavote šį el. laišką arba neatpažįstate svetainės: <strong>„%s“</strong>, prašome ignoruoti arba ištrinti šį laišką.</div>'
+    INVALID_FORM: '<strong>Klaida:</strong> Netinkama forma'
+    INVALID_INVITE_EMAILS: '<strong>Klaida:</strong> Pateiktas netinkamas el. pašto adresų sąrašas'
+    INVITATION_EMAIL_BODY: '<h1>Paskyros kvietimas</h1><p>Sveiki, </p><p>Jus pakvietė prisijungti prie <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Sukurkite paskyrą dabar</a><br/><br/></p><p>Arba nukopijuokite šį URL į savo naršyklės adreso juostą:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Pagarbiai,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Kviečiame užsiregistruoti paskyrai šioje svetainėje.'
+    INVITATION_EMAIL_SUBJECT: 'Jus pakvietė prisijungti prie %s'
+    LOCKOUT_COLUMN_LABEL: Blokavimas
+    LOCKOUT_COLUMN_VALUE: 'Užblokuota (%s bandymų)'
+    LOCKOUT_NOT_LOCKED: '„%s“ nebuvo užblokuotas'
+    LOCKOUT_UNLOCKED: 'Panaikintas „%s“ prisijungimo blokavimas'
+    LOCKOUT_UNLOCK_LABEL: 'Išvalyti prisijungimo blokavimą'
+    LOGIN_METHODS: 'Prisijungimo metodai'
+    LOGIN_PAGE_HEADING: 'Vartotojo prisijungimas'
+    LOGIN_PAGE_TITLE: Prisijungti
+    LOGIN_SECTION: Prisijungimas
+    LOGOUT_SECTION: Atsijungti
+    MAGIC_LINK: 'Magijos nuoroda'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Nepavyko išsiųsti prisijungimo nuorodos. Ši svetainė nėra sukonfigūruota siųsti el. laiškus.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Šiuo el. pašto adresu rasta keletas paskyrų. Prisijungimas naudojant nuorodą laikinai nepasiekiamas. Prašome susisiekti su administratoriumi.'
+    MAGIC_LINK_ENABLED: 'Įgalinti prisijungimą per magijos nuorodą'
+    MAGIC_LINK_ENABLED_HELP: 'Leisti vartotojams paprašyti vienkartinės prisijungimo nuorodos el. paštu'
+    MAGIC_LINK_EXPIRED: 'Prisijungimo nuorodos galiojimo laikas baigėsi, prašome paprašyti naujos'
+    MAGIC_LINK_INVALID: 'Panaudota neteisinga prisijungimo nuoroda, prašome bandyti dar kartą'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Maksimalus magijos nuorodų užklausų skaičius'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Magijos nuorodos apsaugos nuo užplūdimo nustatymas (0 – neribojama)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Maksimalus magijos nuorodų užklausų intervalas'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Laiko intervalas maksimaliam magijos nuorodų užklausų skaičiui'
+    MAGIC_LINK_RATE_LIMITED: 'Per daug užklausų. Prašome palaukti %s minutes prieš bandant dar kartą.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Maršrutas po magijos nuorodos užklausos'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Maršrutas nukreipimui po magijos prisijungimo nuorodos užklausos'
+    MAGIC_LINK_SENT: 'Jei paskyra egzistuoja, prisijungimo nuoroda buvo išsiųsta el. paštu'
+    MAGIC_LINK_TTL: 'Magijos nuorodos galiojimo laikas (TTL)'
+    MAGIC_LINK_TTL_HELP: 'Kiek minučių prisijungimo nuoroda išlieka galiojanti'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Prisijungimo nuoroda</h1><p>Sveiki,</p><p>Jūs paprašėte vienkartinės prisijungimo nuorodos <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Prisijungti</a><br/><br/></p><p>Arba nukopijuokite šį URL į savo naršyklės adreso juostą:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Pagarbiai,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Norėdami prisijungti, naudokite žemiau esančią vienkartinę nuorodą.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: '%s prisijungimo nuoroda'
+    MAGIC_PAGE_DESC: 'Įveskite savo el. pašto adresą, kad gautumėte vienkartinę prisijungimo nuorodą.'
+    MAGIC_PAGE_TITLE: 'Prisijungti naudojant el. pašto nuorodą'
+    MAX_2FA_COUNT: 'Maksimalus 2FA bandymų skaičius'
+    MAX_2FA_COUNT_HELP: 'Kiek klaidingų dviejų veiksnių autentifikavimo kodų galima pateikti vienai paskyrai, kol tolesni bandymai bus atmesti (0 – neribojama)'
+    MAX_2FA_INTERVAL: 'Maksimalaus 2FA bandymų intervalas'
+    MAX_2FA_INTERVAL_HELP: 'Laiko intervalas maksimaliam 2FA bandymų skaičiui'
+    MAX_REGISTRATIONS_COUNT: 'Maksimalus registracijos bandymų skaičius'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Kiek registracijos bandymų gali atlikti vienas adresas per žemiau nurodytą laikotarpį (0 – neribojama)'
+    MAX_REGISTRATIONS_INTERVAL: 'Maksimalus registracijos bandymų intervalas'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'Laiko intervalas maksimaliam registracijos bandymų skaičiui'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Maksimalus prieigos rakto bandymų skaičius'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Kiek nepavykusių slaptažodžio atstatymo ar paskyros aktyvavimo nuorodų galima pateikti vienai paskyrai, kol tolesni bandymai bus atmesti (0 – neribojama)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Maksimalus prieigos rakto bandymų intervalas'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'Laiko intervalas maksimaliam prieigos rakto bandymų skaičiui'
+    PAGE_ACCESS: 'Puslapio prieiga'
+    PASSKEYS: 'Prieigos raktai (Passkeys)'
+    PASSKEYS_ENABLED: 'Prieigos raktai'
+    PASSKEYS_ENABLED_HELP: 'Leidžia paskyroms pridėti prieigos raktus savo profilyje ir prisijungti su jais prie svetainės ir Admin panelės be slaptažodžio. Prieigos raktas taip pat veikia vietoj 2FA kodo. Reikalinga „Grav 2“ ir HTTPS'
+    PASSKEYS_HELP: 'Prieigos raktas leidžia prisijungti naudojant piršto atspaudą, veidą arba įrenginio PIN kodą, naudojant slaptažodžių tvarkyklę, pvz., „1Password“, „iCloud Keychain“, „Google Password Manager“, arba saugumo raktą. Jis veikia šioje svetainėje ir Admin panelėje.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Nepavykę prieigos rakto bandymai'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Nepavykę prieigos rakto atsakymai iš vieno adreso, kol teks palaukti'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Nepavykusių prieigos rakto bandymų langas'
+    PASSKEYS_ORIGIN: 'Prieigos rakto kilmė'
+    PASSKEYS_ORIGIN_HELP: 'Adresas, kurį naršyklės nurodo naudojant prieigos raktą, pvz., https://example.com. Palikite tuščią, kad būtų naudojamas system.custom_base_url, arba užklausos adresas. Nustatykite, kai svetainė yra už tarpinio serverio (proxy), kuris keičia schemą arba prievadą'
+    PASSKEYS_RP_ID: '„Passkey“ domenas'
+    PASSKEYS_RP_ID_HELP: 'Pagrindinis kompiuteris, kuriam priklauso „passkey“. Palikite tuščią, kad naudotumėte šios svetainės pagrindinį kompiuterį. Pagrindinis domenas (example.com, skirtas www.example.com) leidžia „passkey“ veikti visuose jo subdomenuose.'
+    PASSKEY_ADD: 'Pridėti „passkey“'
+    PASSKEY_ADDED: '„Passkey“ pridėtas (%s). Nuo šiol jis jus prisijungs automatiškai.'
+    PASSKEY_ADDED_ON: 'Pridėta %s'
+    PASSKEY_ALREADY_SAVED: 'Ši slaptažodžių tvarkyklė arba įrenginys jau turi „passkey“ šiai paskyrai.'
+    PASSKEY_CANCEL: Atšaukti
+    PASSKEY_CANCELLED: 'Nėra naudojamas joks „passkey“. Bandykite dar kartą, kai būsite pasiruošę, arba prisijunkite naudodami slaptažodį.'
+    PASSKEY_CONFIRM_CODE: 'Dabartinis 2FA kodas'
+    PASSKEY_CONFIRM_PASSWORD: 'Dabartinis slaptažodis'
+    PASSKEY_EXPIRED: 'Tai užtruko per ilgai. Prašome bandyti dar kartą.'
+    PASSKEY_FAILED: 'Įvyko klaida. Prašome bandyti dar kartą.'
+    PASSKEY_IN_USE: 'Tas „passkey“ jau naudojamas.'
+    PASSKEY_LAST_USED: 'paskutinį kartą naudotas %s'
+    PASSKEY_NEVER_USED: 'dar nenaudotas'
+    PASSKEY_NONE: 'Kol kas nėra jokių „passkey“.'
+    PASSKEY_NOT_CHECKED: 'Nepavyko patikrinti „passkey“. Bandykite dar kartą arba naudokite kitą slaptažodžių tvarkyklę ar įrenginį.'
+    PASSKEY_NOT_FOUND: 'Šis „passkey“ nepriklauso šiai paskyrai.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Šis „passkey“ nėra šios paskyros. Bandykite kitą arba įveskite savo kodą.'
+    PASSKEY_OR: arba
+    PASSKEY_PROOF_NONE: 'Pirmiausia paskyroje nustatykite slaptažodį arba dviejų veiksnių autentifikavimą (2FA). „Passkey“ negalima pridėti ar pašalinti tik iš prisijungusios naršyklės.'
+    PASSKEY_PROOF_PASSWORD: 'Įveskite dabartinį slaptažodį, kad pakeistumėte savo „passkey“.'
+    PASSKEY_PROOF_WAIT: 'Per daug neteisingų slaptažodžių. Prašome bandyti dar kartą po %s minučių.'
+    PASSKEY_REMOVE: Pašalinti
+    PASSKEY_REMOVED: '„Passkey“ pašalintas (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Pašalinti šį prieigos raktą? Jis daugiau nebeleis jums prisijungti.'
+    PASSKEY_RENAME: Pervardyti
+    PASSKEY_SAVE: Išsaugoti
+    PASSKEY_SIGN_IN_FAILED: 'Šis prieigos raktas neleido prisijungti. Jei pašalinote jį iš savo paskyros, prisijunkite naudodami slaptažodį.'
+    PASSKEY_SYNCED: sinchronizuota
+    PASSKEY_TOO_MANY: 'Tai maksimalus prieigos raktų skaičius, kurį gali turėti viena paskyra. Pirmiausia pašalinkite tą, kurio nebenaudojate.'
+    PASSKEY_TOO_MANY_TRIES: 'Per daug prieigos rakto bandymų. Palaukite kelias minutes ir bandykite dar kartą.'
+    PASSKEY_UNREADABLE: 'Naršyklė atsiuntė atsakymą, kurio nepavyko perskaityti. Prašome bandyti dar kartą.'
+    PASSKEY_UNSUPPORTED: 'Ši naršyklė čia negali naudoti prieigos raktų.'
+    PASSKEY_USE_INSTEAD: 'Vietoj to naudokite savo prieigos raktą'
+    PASSKEY_WAITING: 'Laukiama jūsų prieigos rakto…'
+    PASSWORD_CHANGED: 'Jūsų slaptažodis pakeistas. Visos kitos naršyklės, kuriose buvote prisijungę prie savo paskyros, buvo atjungtos.'
+    PASSWORD_RESET: 'Slaptažodžio atstatymas'
+    PLUGIN_LOGIN_DISABLED: 'Prisijungimo priedas (Login plugin) buvo išjungtas'
+    PROFILE_NOT_UPDATED: 'Nepavyko atnaujinti jūsų profilio'
+    PROFILE_PAGE_TITLE: Profilis
+    RATE_LIMITS: Ribojimai
+    REGISTER_PAGE_DESC: 'Sukurkite naują vartotojo paskyrą užpildydami visus žemiau nurodytus privalomus laukus:'
+    REGISTER_PAGE_HEADING: Registruotis
+    REGISTER_PAGE_TITLE: 'Registruoti vartotoją'
+    REGISTRATION_EMAILS: 'El. pašto adresai'
+    REGISTRATION_SECTION: Registracija
+    REMEMBER_ME_ALWAYS: 'Įsiminti kiekvieną prisijungimą'
+    REMEMBER_ME_ALWAYS_HELP: 'Palikite vartotojus prisijungusius po kiekvieno prisijungimo svetainėje slaptažodžiu, prieigos raktu, magiška nuoroda ar prisijungimo paslauga, neklausdami. Prisijungimo formos žymimasis langelis „Įsiminti mane“ yra paslėptas. Tai neturi įtakos administratoriaus prisijungimams.'
+    REQUIRE_TRUSTED_HOST: 'Reikalauti patikimo pagrindinio kompiuterio'
+    REQUIRE_TRUSTED_HOST_HELP: 'Kai įjungta, slaptažodžio atstatymo, aktyvavimo, „magic login“ ir pakvietimo el. laiškai nėra siunčiami, nebent sukonfigūruotas svetainės pagrindinis kompiuteris (arba pagrindinis „Custom Base URL“), užuot naudojus užklausos pagrindinį kompiuterį. Tai apsaugo nuo šių nuorodų nukreipimo į suklastotą pagrindinį kompiuterį.'
+    RESET_PAGE_HEADING: 'Slaptažodžio atstatymas'
+    RESET_PAGE_TITLE: 'Atstatyti slaptažodį'
+    ROUTE_CONFIRM_EMAIL: 'El. pašto keitimo patvirtinimo maršrutas'
+    ROUTE_MAGIC: '„Magic link“ užklausos maršrutas'
+    ROUTE_MAGIC_LOGIN: '„Magic link“ prisijungimo maršrutas'
+    SESSIONS: Sesijos
+    SHOW_PASSWORD_FORM: 'Rodyti slaptažodžio formą'
+    SHOW_PASSWORD_FORM_HELP: 'Rodyti naudotojo vardo ir slaptažodžio formą svetainės prisijungimo puslapyje; administratoriaus prisijungimo ekranai nėra paveikiami (Admin2 turi savo nustatymą API įskiepyje). Išjunkite tai, jei norite pasiūlyti tik kitus prisijungimo būdus, pavyzdžiui, vienkartinio prisijungimo (SSO) mygtukus arba prisijungimą per nuorodą; forma vis tiek rodoma, jei nėra jokių kitų būdų. Slėpimas neužblokuoja prisijungimo slaptažodžiu. Kiti įskiepiai gali perrašyti šį nustatymą.'
+    SIGNED_OUT: 'Jūs buvote atjungtas. Prašome prisijungti iš naujo.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'Jūsų paskyros slaptažodis buvo pakeistas, todėl buvote atjungtas. Prašome prisijungti iš naujo.'
+    SIGN_OUT_ALL_CLASSIC: 'Visų naudotojų atjungimas veikia Admin2 arba serveryje naudojant:'
+    SIGN_OUT_ALL_CONFIRM: 'Atjungti visas paskyras dabar, įskaitant jūsų? Visi turės prisijungti iš naujo, Admin2 taip pat paprašys jūsų prisijungti.'
+    SIGN_OUT_ALL_DONE: 'Visur atjungta %d paskyrų; jų API raktai veikia toliau.'
+    SIGN_OUT_ALL_DONE_NONE: 'Nė viena paskyra nebuvo visur atjungta.'
+    SIGN_OUT_ALL_DONE_ONE: 'Visur atjungta 1 paskyra; jos API raktai veikia toliau.'
+    SIGN_OUT_ALL_FAILED: 'Nepavyko atjungti: %s (žr. Grav žurnalą).'
+    SIGN_OUT_ALL_HELP: 'Užbaigia naršyklės sesijas, „prisiminti mane“ slapukus ir Admin2 prisijungimus visoms paskyroms, įskaitant jūsų, taip pat naudotojų be paskyros failo sesijas (pvz., neišsaugotus OAuth2 prisijungimus). Visi turi prisijungti iš naujo, jūs taip pat Admin2; tik jūsų pačių prisijungimas šioje naršyklėje išlieka. Paskyros, slaptažodžiai ir API raktai išlieka nepakitę. Vienai paskyrai: „Atjungti visur“ naudotojo puslapyje arba „Users“ sąraše Admin2. Serveryje, vienai paskyrai arba visiems: `bin/plugin login sign-out`.'
+    SIGN_OUT_ALL_LABEL: 'Atjungti visus naudotojus'
+    SIGN_OUT_ALL_SESSIONS: 'Kiekviena sesija, kuri prisijungė anksčiau, taip pat buvo užbaigta, įskaitant naudotojų be paskyros failo.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'Naudotojų be paskyros failo sesijų nepavyko užbaigti: nepavyko įrašyti user/data/login/sign-out-all.yaml (žr. Grav žurnalą).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Tik super administratoriai gali atjungti visus naudotojus.'
+    SIGN_OUT_CONFIRM: 'Atjungti šią paskyrą nuo visų naršyklių ir Admin2? Jos „prisiminti mane“ slapukai taip pat nustos veikti. Paskyra, jos slaptažodis ir API raktai išlieka nepakitę.'
+    SIGN_OUT_DONE: '„%s“ visur atjungtas.'
+    SIGN_OUT_LABEL: 'Atjungti visur'
+    SIGN_OUT_NO_ACCOUNT: 'Naudotojas „%s“ neegzistuoja.'
+    SIGN_OUT_RELOGIN: '„Admin2“ paprašys jūsų prisijungti iš naujo.'
+    SIGN_OUT_SUPER_ONLY: 'Tik pagrindiniai administratoriai (super admins) gali atsijungti nuo pagrindinių administratorių paskyrų.'
+    SITE_HOST: 'Svetainės pagrindinis kompiuteris (Site Host)'
+    SITE_HOST_HELP: 'Norėdami padidinti saugumą, nustatykite, kad ši URL būtų naudojama visuose slaptažodžio atstatymo, aktyvavimo, „magic login“ ir kvietimų el. laiškuose. Palikite tuščią, jei norite naudoti numatytąją svetainės URL.'
+    TITLE: Pavadinimas
+    TOO_MANY_2FA_ATTEMPTS: 'Per daug neteisingų dviejų veiksnių autentifikavimo kodų nustatytu laikotarpiu (%s min.)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Per daug nepavykusių prisijungimo bandymų. Prašome bandyti dar kartą po %s min.'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Per daug registracijos bandymų nustatytu laikotarpiu (%s min.)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Prisijungimo nustatymai'
+    TRUSTED_HOST_SAVED: 'El. pašto nuorodose dabar naudojama {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Naudoti {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Jūs neturite prieigos prie šio puslapio...'
+    UNAUTHORIZED_PAGE_TITLE: Neautorizuota
+    UNTRUSTED_HOST_NOTICE: 'El. pašto nuorodos dar nėra susietos su patikimu pagrindiniu kompiuteriu, todėl slaptažodžio atstatymo, aktyvavimo, „magic login“ ir kvietimų el. laiškai naudoja užklausos prieglobą. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Kaip tai ištaisyti</a>'
+    USER_ACCOUNTS: 'Naudotojų paskyros'
+    USER_INVITATION_INVALID: 'Šis kvietimas jau buvo panaudotas arba niekada neegzistavo.'
+    USER_PROFILE: 'Naudotojo profilis'
+    USER_REGISTRATION_DISABLED: 'Naudotojų registracija išjungta'
+    VERIFY_EMAIL_CHANGE: 'Patvirtinti el. pašto pakeitimus'
+    VERIFY_EMAIL_CHANGE_HELP: 'Kai naudotojas pakeičia savo el. pašto adresą profilyje, naujuoju adresu išsiunčiama nuoroda, o paskyra atnaujinama tik ją atidarius. Administratoriams, redaguojantiems paskyrą, tai įtakos neturi.'

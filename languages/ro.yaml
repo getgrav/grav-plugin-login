@@ -1,97 +1,381 @@
 PLUGIN_LOGIN:
-  USERNAME:  "Nume utilizator"
-  PASSWORD: "Parolă"
-  ACCESS_DENIED: "Acces refuzat..."
-  LOGIN_FAILED: "Logare eșuată..."
-  LOGIN_SUCCESSFUL: "Ați fost logat cu succes."
-  BTN_LOGIN: "Logare"
-  BTN_LOGOUT: "Ieșire din cont "
-  BTN_FORGOT: "Am uitat"
-  BTN_REGISTER: "Înregistrare"
-  BTN_RESET_PASSWORD: "Resetează parola"
-  BTN_RESET: "Reset"
-  BTN_SUBMIT: "Submit"
-  # as in "save profile"
-  BTN_SUBMIT_PROFILE: "Submit"
-  BTN_SEND_INSTRUCTIONS: "Trimite instrucțiuni pentru resetare"
-  RESET_LINK_EXPIRED: "Link-ul pentru resetarea parolei a expirat, vă rugăm încercați din nou "
-  RESET_PASSWORD_RESET: "Parola a fost modificată"
-  RESET_INVALID_LINK: "Link-ul pentru resetare este invalid, Invalid reset link used, vă rugăm încercați din nou "
-  FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "Instrucțiunile pentru resetarea parolei au fst trimise pe email"
-  FORGOT_FAILED_TO_EMAIL: "Instrucțiunile nu au putut fi trimise pe email, vă rugăm încercați mai târziu "
-  FORGOT_CANNOT_RESET_EMAIL_NO_EMAIL: "Parola nu poate fi resetată pentru %s, nu este setată nici o adresă de email"
-  FORGOT_USERNAME_DOES_NOT_EXIST: "Utilizatorul cu numele <b>%s</b> nu există"
-  FORGOT_EMAIL_NOT_CONFIGURED: "Parola nu poate fi resetată. Acest site nu este configurat pentru a trimite email-uri."
-  FORGOT_EMAIL_SUBJECT: "%s Cerere de resetare a parolei"
-  FORGOT_EMAIL_BODY: "<h1>Resetare parolă</h1><p> Dragă %1$s,</p><p>O cerere de resetare a parolei a fost făcută în data de <b>%4$s</b>.</p><p><br /><a href=\"%2$s\" class=\"btn-primary\">Apasă aici pentru a reseta parola</a><br /><br /></p><p>Alternativ, copiază URL de mai jos în bara de adrese a browser-ului favorit:</p> <p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p> <p><br />Cu respect,<br /><br />%3$s</p>"
-  SESSION: "&ldquo;Ține-mă minte&rdquo;-Sesiune"
-  REMEMBER_ME: "Ține-mă minte"
-  REMEMBER_ME_HELP: "Setează o cookie în browserul Dvs. ce permite menținerea datelor de logare între sesiuni."
-  REMEMBER_ME_STOLEN_COOKIE: "Altcineva a folosit darele Dvs de logare pentru a accesa această pagină! Toate sesiunile au fost deconectate. Vă rugăm să vă logați cu datele Dvs. și să verificați toate detaliile. "
-  BUILTIN_CSS: "Folosește CSS-ul din modul"
-  BUILTIN_CSS_HELP: "Include CSS-ul furnizat de către modulul Admin"
-  ROUTE: "Calea pentru logare"
-  ROUTE_HELP: "O rută personalizată către pagina de logare pe care o furnizează tema activă "
-  ROUTE_REGISTER: "Calea pentru înregistrare  "
-  ROUTE_REGISTER_HELP: "Ruta către pagina de înregistrare. Setați această rută dacă doriți folosirea paginei implicite pentru înregistrare. Lăsați gol dacă folosiți o pagină personalizată pentru înregistrare."
-  USERNAME_NOT_VALID: "Numele de utilizator trebuie să fie între 3-16 caractere, incluzând litere mici, numere, linii de subliniere și cratime. Literele de tipar, spațiile și caracterele speciale nu sunt permise. "
-  USERNAME_NOT_AVAILABLE: "Utilizatorul  %s există deja, vă rugăm alegeți un alt nume de utilizator "
-  PASSWORD_NOT_VALID: " Parola trebuie să conțină cel puțin 1 număr și o literă de tipar și o literă mică; și să aibă minim 8 caractere"
-  PASSWORDS_DO_NOT_MATCH: " Parolele nu sunt identice. Vă rugăm verificați că ași scris aceeiași parolă de două ori."
-  USER_NEEDS_EMAIL_FIELD: "Utilizatorul trebuie să aibă adresa de email completată"
-  EMAIL_SENDING_FAILURE: "A apărut o eroare la trimirea email-ului"
-  ACTIVATION_EMAIL_SUBJECT: "Activați-vă contrul pentru %s"
-  ACTIVATION_EMAIL_BODY: "Salut %s, apasă  <a href=\"%s\">aici</a> pentru a-ți activa contul de pe %s"
-  WELCOME_EMAIL_SUBJECT: "Bine ați venit pe %s"
-  WELCOME_EMAIL_BODY: "Salut %s, bine ai venit la %s!"
-  NOTIFICATION_EMAIL_SUBJECT: "Utilizator nou pe %s"
-  NOTIFICATION_EMAIL_BODY: "Salut, un nou utilizator s-a înregistrat pe  %s. Nume de utilizator: %s, adresă de email: %s"
-  ACTIVATION_LINK_EXPIRED: "Link-ul pentru activare este expirat"
-  USER_ACTIVATED_SUCCESSFULLY: "Utilizator activat cu succes"
-  INVALID_REQUEST: "Cerere invalidă "
-  USER_REGISTRATION: "Înregistrare utilizator "
-  USER_REGISTRATION_ENABLED_HELP: "Activați înregistrarea utilizatorilor"
-  VALIDATE_PASSWORD1_AND_PASSWORD2: "Validați parola introdusă de două ori"
-  VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: "Validați și comparați cele două câmpuri pentru parolă cu numele `password1` și `password2`. Activați această opțiune dacă există două câmpuri pentru parolă în formularul de înregistrare."
-  SET_USER_DISABLED: "Setați utilizatorul dezactivat"
-  SET_USER_DISABLED_HELP: "Cel mai bine să fie folosit împreună cu email-ul pentru activare. Adaugă utilizatorul în Grav dar îl setează ca dezactivat"
-  LOGIN_AFTER_REGISTRATION: "Loghează utilizatorul după înregistrare"
-  LOGIN_AFTER_REGISTRATION_HELP: "Imediat după înregistrare loghează utilizatorul în cont. Dacă este necesară activarea prin email, utilizatorul va fi logat imediat după activarea contului."
-  SEND_ACTIVATION_EMAIL:  "Trimite email-ul pentru activare"
-  SEND_ACTIVATION_EMAIL_HELP: "Trimite un email către utilizatorul nou înregistrat pentru activarea contului. Activați opțiunea `Setați utilizatorul dezactivat` când folosiți această opțiune pentru a seta utilizatorul dezactivat și pentru a trimite un email automat pentru activarea contului. "
-  SEND_NOTIFICATION_EMAIL: "Trimite email cu notificare"
-  SEND_NOTIFICATION_EMAIL_HELP: "Notifică adminstratorul site-ului când un utilizator nou s-a înregistrat. Email-ul va di trimis către adresa `Către` din configurarea modului de Email"
-  SEND_WELCOME_EMAIL: "Trimite email de bun venit"
-  SEND_WELCOME_EMAIL_HELP: "Trimite un email către utilizatorul nou înregistrat."
-  DEFAULT_VALUES: " Valori implicite"
-  DEFAULT_VALUES_HELP: "Listă de câmpuri și valorile asociate acestora ce vor fi adăugate profilului utilizatorului (în fișierul yaml) în mod implicit fără a putea fi configurabile de către utilizator. Separați valorile multiple cu virgulă, fără spații între valori."
-  ADDITIONAL_PARAM_KEY: "Parametru"
-  ADDITIONAL_PARAM_VALUE: "Valoare"
-  REGISTRATION_FIELDS: "Câmpuri pentru înregistrare"
-  REGISTRATION_FIELDS_HELP: "Adaugă câmpurile ce vor fi adăugate fișierului yaml al utilizatorului. Câmpurile care nu sunt listate aici nu vor fi adăugate chiar dacă sunt prezente în formularul de înregistrare."
-  REGISTRATION_FIELD_KEY: " Numele câmpului"
-  REDIRECT_AFTER_LOGIN: "Redirecționează după logare"
-  REDIRECT_AFTER_LOGIN_HELP: "Ruta personalizată pentru redirecționare după logare"
-  REDIRECT_AFTER_REGISTRATION: "Redirecționează după înregistrare"
-  REDIRECT_AFTER_REGISTRATION_HELP: "Ruta personalizată pentru redirecționare după înregistrare"
-  OPTIONS: "Opțiuni"
-  EMAIL_VALIDATION_MESSAGE: "Trebuie să fie o adresă de email validă"
-  PASSWORD_VALIDATION_MESSAGE: "Parola trebuie să conțină cel puțin un număr și o literă de tipar și să aibă cel puțin 8 caractere"
-  TIMEOUT_HELP: "Setează pauza pentru sesiune când este activat 'Ține-mă minte' de către utilizator. Minimul este de 604800 care înseamnă 1 săptămână."
-  GROUPS_HELP: "Lista grupurilor din care utilizatorii nou înregistrați vor face parte, dacă este necesar"
-  SITE_ACCESS_HELP: "Lista cu niveluri de acces la care utilizatorul nou înregistrat are acces. De eg: `login` -> `true` "
-  WELCOME: "Bine ați venit"
-  REDIRECT_AFTER_ACTIVATION: "Redirecționează după activarea utilizatorului"
-  REDIRECT_AFTER_ACTIVATION_HELP: "Folosită dacă utilizatorul trebuie să-și activeze contul prin email.  Odată activat contul va fi folosită această rută."
-  REGISTRATION_DISABLED: " Dezactivează înregistrarea "
-  USE_PARENT_ACL_LABEL: "Folosește regulile de acces ale părintelui"
-  USE_PARENT_ACL_HELP: "Verifică regulie de acces ale părintelui dacă nu sunt specificate alte reguli de acces"
-  PROTECT_PROTECTED_PAGE_MEDIA_LABEL: " Protejează media ce aparține paginii de logare "
-  PROTECT_PROTECTED_PAGE_MEDIA_HELP: "Dacă este activată, media ce aparține unei pagini de logare este protejată și nu poate fi accesată decât după logare."
-  PROFILE_UPDATED: "Your profile has been updated"
-  ENTER_EMAIL: "Enter your email"
-  ENTER_NEW_PASSWORD: "Enter new password"
-  ENTER_PASSWORD: "Enter a password"
-  ENTER_PASSWORD_AGAIN: "Enter the password again"
-  REGISTRATION_THANK_YOU: "Thank you for registering."
-  USER_ACCOUNT_DISABLED: "Your user account is disabled or it has not yet been activated."
+    USERNAME: 'Nume utilizator'
+    PASSWORD: Parolă
+    ACCESS_DENIED: 'Acces refuzat...'
+    LOGIN_FAILED: 'Logare eșuată...'
+    LOGIN_SUCCESSFUL: 'Ați fost logat cu succes.'
+    BTN_LOGIN: Logare
+    BTN_LOGOUT: 'Ieșire din cont '
+    BTN_FORGOT: 'Am uitat'
+    BTN_REGISTER: Înregistrare
+    BTN_RESET_PASSWORD: 'Resetează parola'
+    BTN_RESET: Reset
+    BTN_SUBMIT: Submit
+    BTN_SUBMIT_PROFILE: Submit
+    BTN_SEND_INSTRUCTIONS: 'Trimite instrucțiuni pentru resetare'
+    RESET_LINK_EXPIRED: 'Link-ul pentru resetarea parolei a expirat, vă rugăm încercați din nou '
+    RESET_PASSWORD_RESET: 'Parola a fost modificată'
+    RESET_INVALID_LINK: 'Link-ul pentru resetare este invalid, Invalid reset link used, vă rugăm încercați din nou '
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'Instrucțiunile pentru resetarea parolei au fst trimise pe email'
+    FORGOT_FAILED_TO_EMAIL: 'Instrucțiunile nu au putut fi trimise pe email, vă rugăm încercați mai târziu '
+    FORGOT_CANNOT_RESET_EMAIL_NO_EMAIL: 'Parola nu poate fi resetată pentru %s, nu este setată nici o adresă de email'
+    FORGOT_USERNAME_DOES_NOT_EXIST: 'Utilizatorul cu numele <b>%s</b> nu există'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'Parola nu poate fi resetată. Acest site nu este configurat pentru a trimite email-uri.'
+    FORGOT_EMAIL_SUBJECT: '%s Cerere de resetare a parolei'
+    FORGOT_EMAIL_BODY: '<h1>Resetare parolă</h1><p> Dragă %1$s,</p><p>O cerere de resetare a parolei a fost făcută în data de <b>%4$s</b>.</p><p><br /><a href="%2$s" class="btn-primary">Apasă aici pentru a reseta parola</a><br /><br /></p><p>Alternativ, copiază URL de mai jos în bara de adrese a browser-ului favorit:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Cu respect,<br /><br />%3$s</p>'
+    SESSION: '&ldquo;Ține-mă minte&rdquo;-Sesiune'
+    REMEMBER_ME: 'Ține-mă minte'
+    REMEMBER_ME_HELP: 'Setează o cookie în browserul Dvs. ce permite menținerea datelor de logare între sesiuni.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Altcineva a folosit darele Dvs de logare pentru a accesa această pagină! Toate sesiunile au fost deconectate. Vă rugăm să vă logați cu datele Dvs. și să verificați toate detaliile. '
+    BUILTIN_CSS: 'Folosește CSS-ul din modul'
+    BUILTIN_CSS_HELP: 'Include CSS-ul furnizat de către modulul Admin'
+    ROUTE: 'Calea pentru logare'
+    ROUTE_HELP: 'O rută personalizată către pagina de logare pe care o furnizează tema activă '
+    ROUTE_REGISTER: 'Calea pentru înregistrare  '
+    ROUTE_REGISTER_HELP: 'Ruta către pagina de înregistrare. Setați această rută dacă doriți folosirea paginei implicite pentru înregistrare. Lăsați gol dacă folosiți o pagină personalizată pentru înregistrare.'
+    USERNAME_NOT_VALID: 'Numele de utilizator trebuie să fie între 3-16 caractere, incluzând litere mici, numere, linii de subliniere și cratime. Literele de tipar, spațiile și caracterele speciale nu sunt permise. '
+    USERNAME_NOT_AVAILABLE: 'Utilizatorul  %s există deja, vă rugăm alegeți un alt nume de utilizator '
+    PASSWORD_NOT_VALID: ' Parola trebuie să conțină cel puțin 1 număr și o literă de tipar și o literă mică; și să aibă minim 8 caractere'
+    PASSWORDS_DO_NOT_MATCH: ' Parolele nu sunt identice. Vă rugăm verificați că ași scris aceeiași parolă de două ori.'
+    USER_NEEDS_EMAIL_FIELD: 'Utilizatorul trebuie să aibă adresa de email completată'
+    EMAIL_SENDING_FAILURE: 'A apărut o eroare la trimirea email-ului'
+    ACTIVATION_EMAIL_SUBJECT: 'Activați-vă contrul pentru %s'
+    ACTIVATION_EMAIL_BODY: 'Salut %s, apasă  <a href="%s">aici</a> pentru a-ți activa contul de pe %s'
+    WELCOME_EMAIL_SUBJECT: 'Bine ați venit pe %s'
+    WELCOME_EMAIL_BODY: 'Salut %s, bine ai venit la %s!'
+    NOTIFICATION_EMAIL_SUBJECT: 'Utilizator nou pe %s'
+    NOTIFICATION_EMAIL_BODY: 'Salut, un nou utilizator s-a înregistrat pe  %s. Nume de utilizator: %s, adresă de email: %s'
+    ACTIVATION_LINK_EXPIRED: 'Link-ul pentru activare este expirat'
+    USER_ACTIVATED_SUCCESSFULLY: 'Utilizator activat cu succes'
+    INVALID_REQUEST: 'Cerere invalidă '
+    USER_REGISTRATION: 'Înregistrare utilizator '
+    USER_REGISTRATION_ENABLED_HELP: 'Activați înregistrarea utilizatorilor'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Validați parola introdusă de două ori'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Validați și comparați cele două câmpuri pentru parolă cu numele `password1` și `password2`. Activați această opțiune dacă există două câmpuri pentru parolă în formularul de înregistrare.'
+    SET_USER_DISABLED: 'Setați utilizatorul dezactivat'
+    SET_USER_DISABLED_HELP: 'Cel mai bine să fie folosit împreună cu email-ul pentru activare. Adaugă utilizatorul în Grav dar îl setează ca dezactivat'
+    LOGIN_AFTER_REGISTRATION: 'Loghează utilizatorul după înregistrare'
+    LOGIN_AFTER_REGISTRATION_HELP: 'Imediat după înregistrare loghează utilizatorul în cont. Dacă este necesară activarea prin email, utilizatorul va fi logat imediat după activarea contului.'
+    SEND_ACTIVATION_EMAIL: 'Trimite email-ul pentru activare'
+    SEND_ACTIVATION_EMAIL_HELP: 'Trimite un email către utilizatorul nou înregistrat pentru activarea contului. Activați opțiunea `Setați utilizatorul dezactivat` când folosiți această opțiune pentru a seta utilizatorul dezactivat și pentru a trimite un email automat pentru activarea contului. '
+    SEND_NOTIFICATION_EMAIL: 'Trimite email cu notificare'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Notifică adminstratorul site-ului când un utilizator nou s-a înregistrat. Email-ul va di trimis către adresa `Către` din configurarea modului de Email'
+    SEND_WELCOME_EMAIL: 'Trimite email de bun venit'
+    SEND_WELCOME_EMAIL_HELP: 'Trimite un email către utilizatorul nou înregistrat.'
+    DEFAULT_VALUES: ' Valori implicite'
+    DEFAULT_VALUES_HELP: 'Listă de câmpuri și valorile asociate acestora ce vor fi adăugate profilului utilizatorului (în fișierul yaml) în mod implicit fără a putea fi configurabile de către utilizator. Separați valorile multiple cu virgulă, fără spații între valori.'
+    ADDITIONAL_PARAM_KEY: Parametru
+    ADDITIONAL_PARAM_VALUE: Valoare
+    REGISTRATION_FIELDS: 'Câmpuri pentru înregistrare'
+    REGISTRATION_FIELDS_HELP: 'Adaugă câmpurile ce vor fi adăugate fișierului yaml al utilizatorului. Câmpurile care nu sunt listate aici nu vor fi adăugate chiar dacă sunt prezente în formularul de înregistrare.'
+    REGISTRATION_FIELD_KEY: ' Numele câmpului'
+    REDIRECT_AFTER_LOGIN: 'Redirecționează după logare'
+    REDIRECT_AFTER_LOGIN_HELP: 'Ruta personalizată pentru redirecționare după logare'
+    REDIRECT_AFTER_REGISTRATION: 'Redirecționează după înregistrare'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Ruta personalizată pentru redirecționare după înregistrare'
+    OPTIONS: Opțiuni
+    EMAIL_VALIDATION_MESSAGE: 'Trebuie să fie o adresă de email validă'
+    PASSWORD_VALIDATION_MESSAGE: 'Parola trebuie să conțină cel puțin un număr și o literă de tipar și să aibă cel puțin 8 caractere'
+    TIMEOUT_HELP: "Setează pauza pentru sesiune când este activat 'Ține-mă minte' de către utilizator. Minimul este de 604800 care înseamnă 1 săptămână."
+    GROUPS_HELP: 'Lista grupurilor din care utilizatorii nou înregistrați vor face parte, dacă este necesar'
+    SITE_ACCESS_HELP: 'Lista cu niveluri de acces la care utilizatorul nou înregistrat are acces. De eg: `login` -> `true` '
+    WELCOME: 'Bine ați venit'
+    REDIRECT_AFTER_ACTIVATION: 'Redirecționează după activarea utilizatorului'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Folosită dacă utilizatorul trebuie să-și activeze contul prin email.  Odată activat contul va fi folosită această rută.'
+    REGISTRATION_DISABLED: ' Dezactivează înregistrarea '
+    USE_PARENT_ACL_LABEL: 'Folosește regulile de acces ale părintelui'
+    USE_PARENT_ACL_HELP: 'Verifică regulie de acces ale părintelui dacă nu sunt specificate alte reguli de acces'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: ' Protejează media ce aparține paginii de logare '
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Dacă este activată, media ce aparține unei pagini de logare este protejată și nu poate fi accesată decât după logare.'
+    PROFILE_UPDATED: 'Your profile has been updated'
+    ENTER_EMAIL: 'Enter your email'
+    ENTER_NEW_PASSWORD: 'Enter new password'
+    ENTER_PASSWORD: 'Enter a password'
+    ENTER_PASSWORD_AGAIN: 'Enter the password again'
+    REGISTRATION_THANK_YOU: 'Thank you for registering.'
+    USER_ACCOUNT_DISABLED: 'Your user account is disabled or it has not yet been activated.'
+    2FA_CANCEL: Anulare
+    2FA_CODE_INPUT: '000000'
+    2FA_CODE_REQUIRED: 'Introduceți codul din aplicația de autentificare pentru a dezactiva autentificarea în doi pași (2FA) sau pentru a regenera secretul.'
+    2FA_CODE_TOO_MANY: 'Prea multe coduri greșite. Vă rugăm să încercați din nou în %s minute.'
+    2FA_CODE_WRONG: 'Codul de autentificare în doi pași nu este corect.'
+    2FA_CONFIRM_DISABLE: 'Confirmă dezactivarea'
+    2FA_CURRENT_CODE: 'Cod 2FA curent'
+    2FA_CURRENT_CODE_HELP: 'Necesar doar pentru a dezactiva autentificarea în doi pași sau a regenera secretul: introduceți codul pe care îl afișează acum aplicația de autentificare.'
+    2FA_DISABLE: Dezactivează
+    2FA_DISABLE_PROMPT: 'Introduceți codul pe care îl afișează acum aplicația de autentificare pentru a dezactiva autentificarea în doi pași.'
+    2FA_ENABLE: 'Activează 2FA'
+    2FA_ENABLED: '2FA activat'
+    2FA_ENABLED_HELP: 'Oferă configurarea autentificării în doi pași pe pagina de profil. Un cont care a configurat autentificarea în doi pași va fi întotdeauna rugat să introducă codul, indiferent de această setare'
+    2FA_ENTER_CODE: 'Introduceți codul din 6 cifre din aplicația de autentificare.'
+    2FA_FAILED: 'Cod de autentificare în doi pași invalid, vă rugăm să încercați din nou...'
+    2FA_FINISH_TEXT: 'Scanați codul QR cu aplicația de autentificare, apoi introduceți codul din 6 cifre pe care îl afișează. 2FA rămâne dezactivat până când codul este verificat.'
+    2FA_FINISH_TITLE: 'Finalizează activarea 2FA'
+    2FA_INSTRUCTIONS: |-
+        ##### Autentificare în doi pași
+        Aveți **2FA** activat pentru acest cont. Vă rugăm să utilizați aplicația **2FA** pentru a introduce **codul din 6 cifre** curent pentru a finaliza procesul de autentificare.
+    2FA_OFF_TEXT: 'Adăugați un al doilea pas la autentificare: un cod din 6 cifre dintr-o aplicație de autentificare de pe telefon.'
+    2FA_OFF_TITLE: 'Autentificarea în doi pași este oprită'
+    2FA_ON_TEXT: 'Autentificarea cu parola va solicita codul din aplicația de autentificare.'
+    2FA_ON_TITLE: 'Autentificarea în doi pași este pornită'
+    2FA_QR_ALT: 'Cod QR pentru aplicația de autentificare'
+    2FA_REGENERATE: Regenerează
+    2FA_REGENERATE_PROMPT: 'Introduceți codul pe care îl afișează acum aplicația de autentificare pentru a înlocui secretul. 2FA este dezactivat până când verificați un cod din noul cod QR.'
+    2FA_REGEN_HINT: 'Regenerarea secretului va necesita actualizarea aplicației dvs. de autentificare'
+    2FA_REQUEST_FAILED: 'Acea acțiune nu a reușit. Reîncărcați pagina și încercați din nou.'
+    2FA_SECRET: 'Secret 2FA'
+    2FA_SECRET_HELP: 'Scanați acest cod QR în [aplicația dvs. de autentificare](https://learn.getgrav.org/admin-panel/2fa#apps). De asemenea, este recomandat să faceți backup secretului într-o locație sigură, în cazul în care trebuie să reinstalați aplicația. Consultați [documentația Grav](https://learn.getgrav.org/admin-panel/2fa) pentru mai multe informații'
+    2FA_SECRET_MANUAL: 'Secret (pentru introducere manuală)'
+    2FA_SECRET_NOT_SAVED: 'Nu există niciun cod QR cu care să verificați acel cod. Apăsați „Activare 2FA” pentru a obține unul.'
+    2FA_SETUP_CODE_REQUIRED: 'Introduceți codul pe care aplicația dvs. de autentificare îl afișează pentru codul QR pentru a activa autentificarea în doi pași.'
+    2FA_SETUP_CODE_WRONG: 'Codul nu se potrivește cu codul QR de pe această pagină. Scanați-l din nou în aplicația dvs. de autentificare și introduceți codul afișat.'
+    2FA_TITLE: 'Autentificare în doi pași'
+    2FA_TURNED_OFF: 'Autentificarea în doi pași este acum dezactivată. Autentificarea nu va mai solicita un cod.'
+    2FA_TURNED_ON: 'Autentificarea în doi pași este acum activată. De fiecare dată când vă autentificați cu parola, vi se va cere codul din aplicația dvs. de autentificare.'
+    2FA_VERIFICATION_CODE: 'Cod de verificare'
+    2FA_VERIFY_ENABLE: 'Verifică și activează'
+    ACCOUNT_ACTIVATION: 'Activare cont'
+    ACCOUNT_MENU_BUTTON: 'Buton Meniu Cont'
+    ACCOUNT_MENU_BUTTON_HELP: 'Ce afișează meniul contului autentificat în antetul site-ului. Cu pictograma, numele contului se mută în partea de sus a meniului'
+    ACCOUNT_MENU_BUTTON_ICON: 'Pictogramă utilizator'
+    ACCOUNT_MENU_BUTTON_NAME: 'Nume cont'
+    ACTIVATION_NOTICE_MSG: 'Bună %s, contul tău a fost creat, te rugăm să verifici emailul pentru a-l activa complet'
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Încercare de înregistrare</h1><p>Bună ziua,</p><p>Cineva tocmai a încercat să înregistreze un cont nou pe <b>%1$s</b> folosind această adresă de email. Aveți deja un cont aici, deci nimic nu s-a schimbat.</p><p>Dacă ați fost dumneavoastră și nu vă amintiți parola, o puteți reseta:</p><p><br/><a href="%2$s" class="btn-primary">Resetează parola</a><br/><br/></p><p>Alternativ, copiați următorul URL în bara de adrese a browserului dumneavoastră:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Dacă nu ați fost dumneavoastră, puteți ignora acest mesaj.</p><p><br/>Cu stimă,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: 'Încercare de înregistrare %s'
+    APPEARANCE: Aspect
+    ATTEMPTS: încercări
+    BTN_CANCEL: Anulează
+    BTN_MAGIC_LINK: 'Autentificare prin link'
+    BTN_MAGIC_SEND_LINK: 'Trimite link de autentificare'
+    BTN_PASSKEY: 'Autentifică-te cu o cheie de acces'
+    CONFIRM_NEW_PASSWORD: 'Confirmă parola nouă'
+    CURRENT_PASSWORD: 'Parola curentă'
+    CURRENT_PASSWORD_REQUIRED: 'Introduceți parola curentă pentru a seta una nouă.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Introduceți parola curentă pentru a vă schimba adresa de e-mail.'
+    CURRENT_PASSWORD_TOO_MANY: 'Prea multe parole introduse greșit. Vă rugăm să încercați din nou în %s minute.'
+    CURRENT_PASSWORD_WRONG: 'Parola curentă nu este corectă.'
+    DYNAMIC_VISIBILITY: 'Vizibilitate dinamică a paginii'
+    DYNAMIC_VISIBILITY_HELP: 'Permite procesarea dinamică a vizibilității paginii pe baza regulilor de acces dacă login.visibility_requires_access este setat pe true pe o pagină'
+    EMAIL: E-mail
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>Adresa de e-mail a fost schimbată</h1><p>Bună ziua %1$s,</p><p>Adresa de e-mail pentru contul dumneavoastră <b>%2$s</b> este acum <b>%3$s</b>, așa că e-mailurile de la site vor fi trimise acolo de acum înainte.</p><p>Dacă dumneavoastră ați făcut această modificare, nu mai este nimic de făcut. Dacă nu, contactați imediat proprietarul site-ului.</p><p><br/>Toate cele bune,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'Adresa dumneavoastră de e-mail de pe %s a fost schimbată'
+    EMAIL_CHANGE_CANCEL: 'Anulează modificarea'
+    EMAIL_CHANGE_CANCELLED: 'Modificarea adresei de e-mail a fost anulată. Contul dumneavoastră continuă să folosească %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'Modificarea adresei de e-mail este anulată și contul dumneavoastră continuă să folosească %s. Dacă nu ați solicitat acest lucru, altcineva ar putea să se conecteze la contul dumneavoastră, așa că schimbați parola sau contactați proprietarul site-ului.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Acest link nu mai este funcțional. Modificarea poate a fost deja anulată sau confirmată, ori înlocuită cu una mai recentă.'
+    EMAIL_CHANGE_CONFIRMED: 'Adresa dumneavoastră de e-mail este acum %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Confirmați adresa de e-mail</h1><p>Bună ziua %1$s,</p><p>Ați solicitat schimbarea adresei de e-mail a contului dumneavoastră <b>%3$s</b> cu aceasta. Faceți clic pe butonul de mai jos pentru a o confirma. Contul dumneavoastră păstrează adresa curentă până când faceți acest lucru.</p><p><br/><a href="%2$s" class="btn-primary">Confirmați adresa de e-mail</a><br/><br/></p><p>Sau inserați acest link în browser:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Link-ul este valabil timp de 24 de ore. Dacă nu ați solicitat această schimbare, ignorați acest e-mail și nimic nu se va modifica.</p><p><br/>Toate cele bune,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Confirmați noua adresă de e-mail de pe %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Acest link a expirat. Conectați-vă și trimiteți unul nou din profilul dumneavoastră.'
+    EMAIL_CHANGE_LINK_INVALID: 'Acest link nu mai este funcțional. Este posibil să fi fost deja utilizat sau înlocuit cu unul mai recent.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Nu există nicio modificare de e-mail în așteptare.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>Modificare de e-mail solicitată</h1><p>Bună ziua %1$s,</p><p>Cineva a solicitat schimbarea adresei de e-mail a contului dumneavoastră <b>%2$s</b> cu <b>%3$s</b>. Nu se va schimba nimic până când nu este accesat link-ul pe care l-am trimis la acea adresă.</p><p>Dacă dumneavoastră ați făcut acest lucru, nu este nimic de făcut. Dacă nu, anulați modificarea acum:</p><p><br/><a href="%4$s" class="btn-primary">Anulați modificarea</a><br/><br/></p><p>Sau inserați acest link în browser:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Apoi schimbați-vă parola sau contactați proprietarul site-ului, deoarece altcineva ar putea avea acces la contul dumneavoastră.</p><p><br/>Toate cele bune,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Cineva a solicitat schimbarea adresei dumneavoastră de e-mail de pe %s'
+    EMAIL_CHANGE_RESEND: 'Trimiteți link-ul din nou'
+    EMAIL_CHANGE_SENT: 'Am trimis un link de confirmare către %s. Adresa dumneavoastră de e-mail se va schimba odată ce accesați link-ul.'
+    EMAIL_CHANGE_TOO_MANY: 'Prea multe solicitări de schimbare a e-mailului. Vă rugăm să încercați din nou în %s minute.'
+    EMAIL_CHANGE_WAITING: 'Modificarea dumneavoastră pentru <strong>%1$s</strong> este în așteptare. Accesați link-ul trimis la acea adresă pentru a o confirma. Până atunci, contul dumneavoastră continuă să folosească <strong>%2$s</strong>.'
+    EMAIL_FOOTER: GetGrav.org
+    EMAIL_LINKS: 'Linkuri e-mail'
+    EMAIL_NOT_AVAILABLE: 'Adresa de e-mail %s există deja, vă rugăm să alegeți o altă adresă de e-mail'
+    FAILED_TO_SEND_EMAILS: 'Trimiterea e-mailurilor către: %s a eșuat'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Nu se poate reseta parola pentru %s, funcționalitatea de resetare a parolei este temporar blocată, vă rugăm să încercați mai târziu (maximum %s minute)'
+    FORGOT_PAGE_DESC: 'Introduceți e-mailul pentru a vă recupera parola'
+    FORGOT_PAGE_HEADING: 'Recuperați parola'
+    FORGOT_PAGE_TITLE: 'Ați uitat parola'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'Resetarea parolei este temporar indisponibilă. Vă rugăm să contactați administratorul site-ului.'
+    FULL_NAME: 'Nume complet'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">NOTĂ: Dacă nu ați inițiat acest e-mail sau nu recunoașteți site-ul de origine: <strong>„%s”</strong>, vă rugăm să ignorați sau să ștergeți acest mesaj.</div>'
+    INVALID_FORM: '<strong>Eroare:</strong> Formular invalid'
+    INVALID_INVITE_EMAILS: '<strong>Eroare:</strong> A fost furnizată o listă invalidă de adrese de e-mail'
+    INVITATION_EMAIL_BODY: '<h1>Invitație cont</h1><p>Bună ziua,</p><p>Ați fost invitat să vă alăturați <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Creați contul acum</a><br/><br/></p><p>Alternativ, copiați următoarea adresă URL în bara de adrese a browserului dumneavoastră:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Toate cele bune,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Vă invităm să înregistrați un cont pe site.'
+    INVITATION_EMAIL_SUBJECT: 'Ați fost invitat să vă alăturați %s'
+    IPV6_SUBNET_SIZE: 'Dimensiunea subrețelei IPv6'
+    IPV6_SUBNET_SIZE_HELP: 'Numărul de adrese IPv6 alocate de obicei unei mașini'
+    LOCKOUT_COLUMN_LABEL: Blocare
+    LOCKOUT_COLUMN_VALUE: 'Blocat (%s încercări)'
+    LOCKOUT_NOT_LOCKED: '„%s” nu a fost blocat'
+    LOCKOUT_UNLOCKED: 'Blocarea autentificării pentru „%s” a fost ștearsă'
+    LOCKOUT_UNLOCK_LABEL: 'Șterge blocarea autentificării'
+    LOGGED_OUT: 'Ați fost deconectat cu succes...'
+    LOGIN_METHODS: 'Metode de autentificare'
+    LOGIN_PAGE_HEADING: 'Autentificare utilizator'
+    LOGIN_PAGE_TITLE: Autentificare
+    LOGIN_SECTION: Autentificare
+    LOGOUT_SECTION: Deconectare
+    MAGIC_LINK: 'Link magic'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Nu se poate trimite link-ul de autentificare. Acest site nu este configurat pentru a trimite e-mailuri.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Au fost găsite mai multe conturi pentru această adresă de e-mail. Autentificarea prin link este temporar indisponibilă. Vă rugăm să contactați administratorul.'
+    MAGIC_LINK_ENABLED: 'Activare autentificare prin link magic'
+    MAGIC_LINK_ENABLED_HELP: 'Permite utilizatorilor să solicite un link de autentificare de unică folosință prin e-mail'
+    MAGIC_LINK_EXPIRED: 'Link-ul de autentificare a expirat, vă rugăm să solicitați unul nou'
+    MAGIC_LINK_INVALID: 'Link-ul de autentificare utilizat este invalid, vă rugăm să încercați din nou'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Numărul maxim de cereri de link magic'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Setare de protecție împotriva abuzului de link-uri magice (0 - nelimitat)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Interval maxim pentru cererile de link magic'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Intervalul de timp pentru numărul maxim de cereri de link magic'
+    MAGIC_LINK_RATE_LIMITED: 'Prea multe cereri. Vă rugăm să așteptați %s minute înainte de a încerca din nou.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Rută după cererea de link magic'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Ruta către care să se redirecționeze după solicitarea unui link magic de autentificare'
+    MAGIC_LINK_SENT: 'Dacă un cont există, un link de autentificare a fost trimis prin e-mail'
+    MAGIC_LINK_TTL: 'TTL pentru link-ul magic'
+    MAGIC_LINK_TTL_HELP: 'Cât timp rămâne valid link-ul de autentificare, în minute'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Link de autentificare</h1><p>Bună ziua,</p><p>Ați solicitat un link de autentificare de unică folosință pentru <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Autentificare</a><br/><br/></p><p>Alternativ, copiați următoarea adresă URL în bara de adrese a browserului dumneavoastră:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Toate cele bune,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Utilizați link-ul de unică folosință de mai jos pentru a vă autentifica.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: 'Link de autentificare %s'
+    MAGIC_PAGE_DESC: 'Introduceți adresa de e-mail pentru a primi un link de autentificare de unică folosință.'
+    MAGIC_PAGE_TITLE: 'Autentificare prin link de e-mail'
+    MANUALLY_ENABLE: 'Activare manuală'
+    MANUALLY_ENABLE_HELP: 'Când utilizați „e-mail de activare” și „e-mail de notificare”, puteți asigura auto-activarea utilizatorului, dar necesită activarea manuală a utilizatorului pentru a se autentifica'
+    MAX_2FA_COUNT: 'Numărul maxim de încercări 2FA'
+    MAX_2FA_COUNT_HELP: 'Câte coduri de autentificare în doi pași greșite pot fi introduse pentru un cont înainte ca încercările ulterioare să fie refuzate (0 - nelimitat)'
+    MAX_2FA_INTERVAL: 'Intervalul maxim pentru încercări 2FA'
+    MAX_2FA_INTERVAL_HELP: 'Intervalul de timp pentru valoarea numărului maxim de încercări 2FA'
+    MAX_LOGINS_COUNT: 'Numărul maxim de autentificări'
+    MAX_LOGINS_COUNT_HELP: 'Setare de protecție împotriva atacurilor de tip flood (0 - nelimitat)'
+    MAX_LOGINS_INTERVAL: 'Intervalul maxim pentru autentificări'
+    MAX_LOGINS_INTERVAL_HELP: 'Intervalul de timp pentru valoarea numărului de autentificări'
+    MAX_REGISTRATIONS_COUNT: 'Numărul maxim de încercări de înregistrare'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Câte încercări de înregistrare poate face o adresă în intervalul de timp de mai jos (0 - nelimitat)'
+    MAX_REGISTRATIONS_INTERVAL: 'Intervalul maxim pentru încercări de înregistrare'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'Intervalul de timp pentru valoarea numărului maxim de încercări de înregistrare'
+    MAX_RESETS_COUNT: 'Numărul maxim de resetări ale parolei'
+    MAX_RESETS_COUNT_HELP: 'Setare de protecție împotriva atacurilor de tip flood la resetarea parolei (0 - nelimitat)'
+    MAX_RESETS_INTERVAL: 'Intervalul maxim pentru resetări ale parolei'
+    MAX_RESETS_INTERVAL_HELP: 'Intervalul de timp pentru valoarea numărului maxim de resetări ale parolei'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Numărul maxim de încercări cu jeton (token)'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Câte linkuri eșuate de resetare a parolei sau de activare a contului pot fi trimise pentru un cont înainte ca încercările ulterioare să fie refuzate (0 - nelimitat)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Intervalul maxim pentru încercări cu jeton (token)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'Intervalul de timp pentru valoarea numărului maxim de încercări cu jeton (token)'
+    MINUTES: minute
+    PAGE_ACCESS: 'Acces pagină'
+    PAGE_RESTRICTED: 'Acces restricționat, vă rugăm să vă autentificați...'
+    PASSKEYS: 'Chei de acces'
+    PASSKEYS_ENABLED: 'Chei de acces'
+    PASSKEYS_ENABLED_HELP: 'Permite conturilor să adauge chei de acces în profilul lor și să se autentifice pe site și în Admin fără parolă. O cheie de acces funcționează și în locul codului de autentificare în doi pași (2FA). Necesită Grav 2 și HTTPS.'
+    PASSKEYS_HELP: 'O cheie de acces te autentifică folosind amprenta, fața sau codul PIN al dispozitivului, dintr-un manager de parole precum 1Password, iCloud Keychain sau Google Password Manager, ori o cheie de securitate. Funcționează pe acest site și în Admin.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Încercări eșuate cu cheia de acces'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Numărul de răspunsuri eșuate ale cheii de acces de la o adresă înainte de a fi necesară o așteptare'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Fereastra de timp pentru încercări eșuate cu cheia de acces'
+    PASSKEYS_ORIGIN: 'Originea cheii de acces'
+    PASSKEYS_ORIGIN_HELP: 'Adresa pe care browserele o raportează când utilizează o cheie de acces, cum ar fi https://example.com. Lasă gol pentru a utiliza system.custom_base_url, sau adresa cererii. Seteaz-o atunci când site-ul se află în spatele unui proxy care schimbă schema sau portul'
+    PASSKEYS_RP_ID: 'Domeniul cheii de acces'
+    PASSKEYS_RP_ID_HELP: 'Gazda căreia îi aparțin cheile de acces. Lasă gol pentru a utiliza gazda acestui site. Un domeniu părinte (example.com pentru www.example.com) permite funcționarea cheilor de acces pe subdomeniile sale'
+    PASSKEY_ADD: 'Adaugă o cheie de acces'
+    PASSKEY_ADDED: 'Cheia de acces a fost adăugată (%s). De acum înainte te va autentifica automat.'
+    PASSKEY_ADDED_ON: 'Adăugat %s'
+    PASSKEY_ALREADY_SAVED: 'Acel manager de parole sau dispozitiv deține deja o cheie de acces pentru acest cont.'
+    PASSKEY_CANCEL: Anulează
+    PASSKEY_CANCELLED: 'Nu a fost utilizată nicio cheie de acces. Încearcă din nou când ești pregătit, sau autentifică-te cu parola.'
+    PASSKEY_CONFIRM_CODE: 'Cod 2FA curent'
+    PASSKEY_CONFIRM_PASSWORD: 'Parola curentă'
+    PASSKEY_EXPIRED: 'A durat prea mult. Te rugăm să încerci din nou.'
+    PASSKEY_FAILED: 'Ceva nu a funcționat corect. Te rugăm să încerci din nou.'
+    PASSKEY_IN_USE: 'Acea cheie de acces este deja în uz.'
+    PASSKEY_LAST_USED: 'ultima utilizare %s'
+    PASSKEY_NEVER_USED: 'neutilizată încă'
+    PASSKEY_NONE: 'Încă nu există chei de acces.'
+    PASSKEY_NOT_CHECKED: 'Acea cheie de acces nu a putut fi verificată. Încearcă din nou sau folosește un alt manager de parole ori alt dispozitiv.'
+    PASSKEY_NOT_FOUND: 'Acea cheie de acces nu aparține acestui cont.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Acea cheie de acces nu aparține acestui cont. Încearcă alta sau introdu codul tău.'
+    PASSKEY_OR: sau
+    PASSKEY_PROOF_NONE: 'Configurează mai întâi o parolă sau autentificarea cu doi factori pentru contul tău. Cheile de acces nu pot fi adăugate sau eliminate doar dintr-un browser conectat.'
+    PASSKEY_PROOF_PASSWORD: 'Introdu parola actuală pentru a modifica cheile de acces.'
+    PASSKEY_PROOF_WAIT: 'Prea multe parole greșite. Te rugăm să încerci din nou în %s minute.'
+    PASSKEY_REMOVE: Elimină
+    PASSKEY_REMOVED: 'Cheie de acces eliminată (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Elimini această cheie de acces? Nu te va mai putea autentifica.'
+    PASSKEY_RENAME: Redenumește
+    PASSKEY_SAVE: Salvează
+    PASSKEY_SIGN_IN_FAILED: 'Acea cheie de acces nu te-a autentificat. Dacă ai eliminat-o din contul tău, autentifică-te folosind parola.'
+    PASSKEY_SYNCED: sincronizat
+    PASSKEY_TOO_MANY: 'Acesta este numărul maxim de chei de acces pe care îl poate deține un cont. Elimină mai întâi una pe care nu o mai folosești.'
+    PASSKEY_TOO_MANY_TRIES: 'Prea multe încercări cu cheia de acces. Te rugăm să aștepți câteva minute și să încerci din nou.'
+    PASSKEY_UNREADABLE: 'Browserul a trimis un răspuns care nu a putut fi citit. Te rugăm să încerci din nou.'
+    PASSKEY_UNSUPPORTED: 'Acest browser nu poate folosi chei de acces aici.'
+    PASSKEY_USE_INSTEAD: 'Folosește cheia de acces în schimb'
+    PASSKEY_WAITING: 'Se așteaptă cheia de acces…'
+    PASSWORD_CHANGED: 'Parola ta a fost schimbată. Orice alt browser conectat la contul tău a fost deconectat.'
+    PASSWORD_RESET: 'Resetare parolă'
+    PLUGIN_LOGIN_DISABLED: 'Modulul de autentificare (Login plugin) a fost dezactivat'
+    PROFILE_NOT_UPDATED: 'Profilul tău nu a putut fi actualizat'
+    PROFILE_PAGE_TITLE: Profil
+    RATE_LIMITS: 'Limite de rată'
+    REDIRECT_AFTER_LOGOUT: 'Redirecționare după delogare'
+    REDIRECT_AFTER_LOGOUT_HELP: 'Utilizatorul ar trebui să fie redirecționat către o rută specifică după delogare?'
+    REDIRECT_TO_LOGIN: 'Redirecționare către autentificare'
+    REDIRECT_TO_LOGIN_HELP: 'Utilizatorul ar trebui redirecționat către o pagină de autentificare sau ar trebui să afișeze autentificarea pe ruta curentă?'
+    REGISTER_PAGE_DESC: 'Creați un cont de utilizator nou completând toate câmpurile obligatorii de mai jos:'
+    REGISTER_PAGE_HEADING: Înregistrare
+    REGISTER_PAGE_TITLE: 'Înregistrare utilizator'
+    REGISTRATION_EMAILS: Email-uri
+    REGISTRATION_SECTION: Înregistrare
+    REMEMBER_ME_ALWAYS: 'Reține fiecare autentificare'
+    REMEMBER_ME_ALWAYS_HELP: 'Menține utilizatorii autentificați după fiecare autentificare pe site, prin parolă, cheie de acces, link magic sau serviciu de autentificare, fără a întreba. Caseta de selectare „Reține-mă” din formularul de autentificare este ascunsă. Autentificările de administrator nu sunt afectate.'
+    REQUIRE_TRUSTED_HOST: 'Necesită gazdă de încredere (Trusted Host)'
+    REQUIRE_TRUSTED_HOST_HELP: 'Când este activat, email-urile de resetare a parolei, activare, autentificare magică și invitație nu sunt trimise decât dacă este configurată o Gazdă Site (sau URL-ul de bază personalizat din nucleu), în loc să se revină la gazda solicitării. Previne indicarea acestor link-uri către o gazdă falsificată.'
+    RESETS: resetări
+    RESET_PAGE_HEADING: 'Resetare parolă'
+    RESET_PAGE_TITLE: 'Resetează parola'
+    ROUTES: Rute
+    ROUTE_ACTIVATE: 'Rută activare utilizator'
+    ROUTE_AFTER_LOGIN: 'Rută după autentificare'
+    ROUTE_AFTER_LOGIN_HELP: 'Rută personalizată pentru redirecționare după autentificare'
+    ROUTE_AFTER_LOGOUT: 'Rută după delogare'
+    ROUTE_AFTER_LOGOUT_HELP: 'Rută personalizată pentru redirecționare după delogare'
+    ROUTE_CONFIRM_EMAIL: 'Rută confirmare schimbare email'
+    ROUTE_FORGOT: 'Rută parolă uitată'
+    ROUTE_MAGIC: 'Rută pentru cererea de link magic'
+    ROUTE_MAGIC_LOGIN: 'Rută pentru autentificarea cu link magic'
+    ROUTE_PROFILE: 'Rută pentru profilul utilizatorului'
+    ROUTE_RESET: 'Rută pentru resetarea parolei'
+    SECONDS: secunde
+    SECURITY_TAB: Securitate
+    SESSIONS: Sesiuni
+    SESSION_USER_SYNC: 'Sincronizare utilizator în sesiune'
+    SESSION_USER_SYNC_HELP: 'Dacă este activat, utilizatorul din sesiune este menținut sincronizat cu fișierul utilizatorului stocat. AVERTISMENT: Această funcție poate afecta unele module existente care actualizează obiectul utilizatorului în sesiune fără a-l salva în sistemul de fișiere utilizând metoda `$user->save()`.'
+    SHOW_PASSWORD_FORM: 'Afișare formular parolă'
+    SHOW_PASSWORD_FORM_HELP: 'Afișează formularul de nume de utilizator și parolă pe pagina de autentificare a site-ului; ecranele de autentificare admin nu sunt afectate (Admin2 are propria setare în modulul API). Dezactivați pentru a oferi doar alte opțiuni de autentificare, cum ar fi butoane de sign-on unic sau autentificare prin link; formularul va apărea în continuare dacă nu există alte opțiuni. Ascunderea acestuia nu blochează autentificările cu parolă. Alte module pot suprascrie această setare.'
+    SIGNED_OUT: 'Ați fost deconectat. Vă rugăm să vă autentificați din nou.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'Parola contului dvs. a fost modificată, așa că ați fost deconectat. Vă rugăm să vă autentificați din nou.'
+    SIGN_OUT_ALL_CLASSIC: 'Deconectarea tuturor utilizatorilor funcționează în Admin2 sau pe server cu:'
+    SIGN_OUT_ALL_CONFIRM: 'Deconectați toate conturile acum, inclusiv pe al dvs.? Toată lumea trebuie să se autentifice din nou, iar Admin2 vă va solicita și pe dvs. să faceți asta.'
+    SIGN_OUT_ALL_DONE: '%d conturi au fost deconectate de pretutindeni; cheile lor API continuă să funcționeze.'
+    SIGN_OUT_ALL_DONE_NONE: 'Niciun cont nu a fost deconectat de pretutindeni.'
+    SIGN_OUT_ALL_DONE_ONE: '1 cont a fost deconectat de pretutindeni; cheia sa API continuă să funcționeze.'
+    SIGN_OUT_ALL_FAILED: 'Nu s-a putut efectua deconectarea: %s (vezi jurnalul Grav).'
+    SIGN_OUT_ALL_HELP: 'Încheie sesiunile de browser, modulele cookie „reține-mă” și autentificările Admin2 ale fiecărui cont, inclusiv pe al dvs., precum și sesiunile utilizatorilor fără fișier de cont (de exemplu, autentificări OAuth2 nesalvate). Toată lumea trebuie să se autentifice din nou, inclusiv dvs. în Admin2; doar propria dvs. autentificare front-end în acest browser rămâne activă. Conturile, parolele și cheile API rămân neschimbate. Pentru un singur cont: „Deconectare de pretutindeni” din pagina utilizatorului sau din lista de utilizatori din Admin2. Pe server, pentru un singur cont sau pentru toată lumea: `bin/plugin login sign-out`.'
+    SIGN_OUT_ALL_LABEL: 'Deconectare toți utilizatorii'
+    SIGN_OUT_ALL_SESSIONS: 'Fiecare sesiune care a fost autentificată înainte de acum a fost de asemenea încheiată, inclusiv cele ale utilizatorilor fără fișier de cont.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'Sesiunile utilizatorilor fără fișier de cont nu au putut fi încheiate: user/data/login/sign-out-all.yaml nu a putut fi scris (vezi jurnalul Grav).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Doar super administratorii pot deconecta toți utilizatorii.'
+    SIGN_OUT_CONFIRM: 'Deconectați acest cont din fiecare browser și din Admin2? Modulele sale cookie „reține-mă” nu vor mai funcționa. Contul, parola și cheile sale API rămân neschimbate.'
+    SIGN_OUT_DONE: 'Utilizatorul „%s” a fost deconectat de peste tot.'
+    SIGN_OUT_LABEL: 'Deconectare de peste tot'
+    SIGN_OUT_NO_ACCOUNT: 'Utilizatorul „%s” nu există.'
+    SIGN_OUT_RELOGIN: 'Admin2 vă va cere să vă autentificați din nou.'
+    SIGN_OUT_SUPER_ONLY: 'Doar super administratorii pot deconecta conturile de super administrator.'
+    SITE_HOST: 'Gazdă site'
+    SITE_HOST_HELP: 'Pentru securitate sporită, forțați utilizarea acestui URL în toate e-mailurile de resetare a parolei, activare, autentificare magică și invitație. Lăsați gol pentru a utiliza URL-ul implicit al site-ului'
+    TITLE: Titlu
+    TOO_MANY_2FA_ATTEMPTS: 'Prea multe coduri de autentificare în doi pași incorecte în intervalul configurat (%s minute)'
+    TOO_MANY_LOGIN_ATTEMPTS: 'Prea multe încercări eșuate de autentificare în intervalul configurat (%s minute)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'Prea multe încercări eșuate de autentificare. Vă rugăm să încercați din nou în %s minute'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'Prea multe încercări de înregistrare în intervalul configurat (%s minute)'
+    TRUSTED_HOST_OPEN_SETTINGS: 'Setări autentificare'
+    TRUSTED_HOST_SAVED: 'Linkurile din e-mail folosesc acum {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Folosește {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Nu aveți acces la această pagină...'
+    UNAUTHORIZED_PAGE_TITLE: Neautorizat
+    UNTRUSTED_HOST_NOTICE: 'Linkurile din e-mail nu sunt încă fixate la o gazdă de încredere, așa că e-mailurile de resetare a parolei, activare, autentificare magică și invitație revin la gazda solicitării. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Cum să remediați acest lucru</a>'
+    USERNAME_EMAIL: 'Nume utilizator/E-mail'
+    USER_ACCOUNTS: 'Conturi utilizator'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Contul de utilizator a fost activat, dar este în curs de revizuire'
+    USER_INVITATION_INVALID: 'Această invitație a fost deja utilizată sau nu a existat niciodată.'
+    USER_IS_REMOTE_ONLY: 'Acest utilizator s-a autentificat printr-un serviciu extern, așa că profilul nu poate fi salvat'
+    USER_PROFILE: 'Profil utilizator'
+    USER_REGISTRATION_DISABLED: 'Înregistrarea utilizatorilor a fost dezactivată'
+    VERIFY_EMAIL_CHANGE: 'Confirmare modificări e-mail'
+    VERIFY_EMAIL_CHANGE_HELP: 'Când cineva își modifică adresa de e-mail în profil, un link este trimis la noua adresă, iar contul va fi actualizat doar după accesarea acestuia. Administratorii care editează un cont nu sunt afectați.'
+    WELCOME_NOTICE_MSG: 'Salut %s, contul tău a fost creat cu succes'

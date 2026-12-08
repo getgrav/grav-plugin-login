@@ -1,71 +1,379 @@
 PLUGIN_LOGIN:
-  USERNAME: "Brukernavn"
-  EMAIL: "E-post"
-  USERNAME_EMAIL: "Brukernavn/E-post"
-  PASSWORD: "Passord"
-  ACCESS_DENIED: "Adgang forbudt..."
-  LOGIN_FAILED: "Innlogging feilet..."
-  LOGIN_SUCCESSFUL: "Du har logget inn."
-  BTN_LOGIN: "Logg inn"
-  BTN_LOGOUT: "Logg ut"
-  BTN_FORGOT: "Glemt passord"
-  BTN_REGISTER: "Registrer"
-  BTN_RESET_PASSWORD: "Tilbakestill Passord"
-  BTN_RESET: "Reset"
-  BTN_SUBMIT: "Submit"
-  # as in "save profile"
-  BTN_SUBMIT_PROFILE: "Submit"
-  BTN_SEND_INSTRUCTIONS: "Send instruksjoner for tilbakestilling"
-  RESET_LINK_EXPIRED: "Tilbakestillingslenke har utløpt, vennligst prøv igjen"
-  RESET_PASSWORD_RESET: "Passord har blitt nullstilt"
-  RESET_INVALID_LINK: "Ugyldig ilbakestillingslenke, vennligst prøv igjen"
-  FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: "Instruksjoner for å tilbakestille passordet ditt er sendt via e-post"
-  FORGOT_FAILED_TO_EMAIL: "Kunne ikke sende instruksjoner, prøv igjen senere"
-  FORGOT_EMAIL_NOT_CONFIGURED: "Kan ikke tilbakestille passord. Dette nettstedet er ikke konfigurert til å sende e-post"
-  FORGOT_EMAIL_SUBJECT: "Forespørsel om tilbakestilling av passord for %s"
-  FORGOT_EMAIL_BODY: "<h1>Tilbekestilling av passord</h1><p>%1$s,</p><p>En forespørsel om tilbakestilling av passord ble gjort på <b>%4$s</b>.</p><p><br /><a href=\"%2$s\" class=\"btn-primary\">Klikk her for å tilbakestille passordet ditt</a><br /><br /></p><p>Du kan også kopiere følgende nettadresse til nettleserens adressefelt:</p> <p class=\"word-break\"><a href=\"%2$s\">%2$s</a></p> <p><br />Vennlig hilsen,<br /><br />%3$s</p>"
-  SESSION: "&ldquo;Husk meg&rdquo;-Sesjon"
-  REMEMBER_ME: "Husk meg"
-  REMEMBER_ME_HELP: "Setter en informasjonskapsel i nettleseren din for å tillate persistent innlogging."
-  REMEMBER_ME_STOLEN_COOKIE: "Din innloggingsinformasjon har blitt benyttet et annet sted. Alle sesjoner har blitt logget ut. Vennligst logg inn med brukernavn og passord, og sjekk din brukerinformasjon."
-  BUILTIN_CSS: "Bruk innebygget stil"
-  BUILTIN_CSS_HELP: "Bruk stil fra admin-plugin"
-  ROUTE: "Adresse til innlogging"
-  ROUTE_HELP: "Adresse til innlogging"
-  USERNAME_NOT_VALID: "Brukernavn skal være fra 3 til 16 tegn, og kan bestå av små bokstaver, tall, understrek, and bindestrek. Store bokstaver, mellomrom og spesialtegn er ikke tillatt"
-  USERNAME_NOT_AVAILABLE: "Brukernavnet %s er allerede i bruk, vennligst velg et annet brukernavn"
-  EMAIL_NOT_AVAILABLE: "E-postadressen %s er i bruk, vennligst velg en annen e-postadresse"
-  PASSWORD_NOT_VALID: "Passord må inneholde minst ett tall, en listen og en stor bokstav, og må være minst 8 tegn"
-  PASSWORDS_DO_NOT_MATCH: "Passwordene er ikke like. Sjekk at du skrev inn samme passord to ganger"
-  USER_NEEDS_EMAIL_FIELD: "Brukeren trenger felt for e-post"
-  WELCOME_EMAIL_SUBJECT: "Velkommen til %s"
-  ADDITIONAL_PARAM_VALUE: "Verdi"
-  REGISTRATION_FIELD_KEY: "Feltnavn"
-  REDIRECT_AFTER_LOGIN: "Gå til side etter innlogging"
-  REDIRECT_AFTER_LOGIN_HELP: "Gå til side etter innlogging"
-  OPTIONS: "Valg"
-  EMAIL_VALIDATION_MESSAGE: "Må være en gyldig e-postadresse"
-  PASSWORD_VALIDATION_MESSAGE: "Passordet må bestå av minst ett tall, både store og små bokstaver, og minst 8 tegn"
-  WELCOME: "Velkommen"
-  SECURITY_TAB: "Sikkerhet"
-  MAX_RESETS_COUNT: "Maksimum antall tilbakestilling av passord"
-  MAX_RESETS_INTERVAL: "Minimum tid mellom tilbakestilling av passord"
-  MAX_RESETS_INTERVAL_HELP: "Minimum tid mellom hvert forsøk på tilbakestilling av passord"
-  MAX_LOGINS_COUNT: "Maksimum antall innlogginger"
-  MAX_LOGINS_INTERVAL: "Maksimum innloggingsinterval"
-  MAX_LOGINS_INTERVAL_HELP: "Tidsintervall for telling av innlogginsforsøk"
-  TOO_MANY_LOGIN_ATTEMPTS: "For mange innloggingsforsøk i løpet av %s minutter"
-  SECONDS: "sekunder"
-  RESETS: "nullstillinger"
-  ATTEMPTS: "forsøk"
-  ROUTE_FORGOT: "Adresse for &rdquo;Glemt passord&rdquo;"
-  ROUTE_RESET: "Adresse for tilbakestilling av passord"
-  ROUTE_PROFILE: "Adresse til brukerprofil"
-  PAGE_RESTRICTED: "Begrenset tilgang, vennligst logg inn..."
-  PROFILE_UPDATED: "Your profile has been updated"
-  ENTER_EMAIL: "Enter your email"
-  ENTER_NEW_PASSWORD: "Enter new password"
-  ENTER_PASSWORD: "Enter a password"
-  ENTER_PASSWORD_AGAIN: "Enter the password again"
-  REGISTRATION_THANK_YOU: "Thank you for registering."
-  USER_ACCOUNT_DISABLED: "Your user account is disabled or it has not yet been activated."
+    USERNAME: Brukernavn
+    EMAIL: E-post
+    USERNAME_EMAIL: Brukernavn/E-post
+    PASSWORD: Passord
+    ACCESS_DENIED: 'Adgang forbudt...'
+    LOGIN_FAILED: 'Innlogging feilet...'
+    LOGIN_SUCCESSFUL: 'Du har logget inn.'
+    BTN_LOGIN: 'Logg inn'
+    BTN_LOGOUT: 'Logg ut'
+    BTN_FORGOT: 'Glemt passord'
+    BTN_REGISTER: Registrer
+    BTN_RESET_PASSWORD: 'Tilbakestill Passord'
+    BTN_RESET: Reset
+    BTN_SUBMIT: Submit
+    BTN_SUBMIT_PROFILE: Submit
+    BTN_SEND_INSTRUCTIONS: 'Send instruksjoner for tilbakestilling'
+    RESET_LINK_EXPIRED: 'Tilbakestillingslenke har utløpt, vennligst prøv igjen'
+    RESET_PASSWORD_RESET: 'Passord har blitt nullstilt'
+    RESET_INVALID_LINK: 'Ugyldig ilbakestillingslenke, vennligst prøv igjen'
+    FORGOT_INSTRUCTIONS_SENT_VIA_EMAIL: 'Instruksjoner for å tilbakestille passordet ditt er sendt via e-post'
+    FORGOT_FAILED_TO_EMAIL: 'Kunne ikke sende instruksjoner, prøv igjen senere'
+    FORGOT_EMAIL_NOT_CONFIGURED: 'Kan ikke tilbakestille passord. Dette nettstedet er ikke konfigurert til å sende e-post'
+    FORGOT_EMAIL_SUBJECT: 'Forespørsel om tilbakestilling av passord for %s'
+    FORGOT_EMAIL_BODY: '<h1>Tilbekestilling av passord</h1><p>%1$s,</p><p>En forespørsel om tilbakestilling av passord ble gjort på <b>%4$s</b>.</p><p><br /><a href="%2$s" class="btn-primary">Klikk her for å tilbakestille passordet ditt</a><br /><br /></p><p>Du kan også kopiere følgende nettadresse til nettleserens adressefelt:</p> <p class="word-break"><a href="%2$s">%2$s</a></p> <p><br />Vennlig hilsen,<br /><br />%3$s</p>'
+    SESSION: '&ldquo;Husk meg&rdquo;-Sesjon'
+    REMEMBER_ME: 'Husk meg'
+    REMEMBER_ME_HELP: 'Setter en informasjonskapsel i nettleseren din for å tillate persistent innlogging.'
+    REMEMBER_ME_STOLEN_COOKIE: 'Din innloggingsinformasjon har blitt benyttet et annet sted. Alle sesjoner har blitt logget ut. Vennligst logg inn med brukernavn og passord, og sjekk din brukerinformasjon.'
+    BUILTIN_CSS: 'Bruk innebygget stil'
+    BUILTIN_CSS_HELP: 'Bruk stil fra admin-plugin'
+    ROUTE: 'Adresse til innlogging'
+    ROUTE_HELP: 'Adresse til innlogging'
+    USERNAME_NOT_VALID: 'Brukernavn skal være fra 3 til 16 tegn, og kan bestå av små bokstaver, tall, understrek, and bindestrek. Store bokstaver, mellomrom og spesialtegn er ikke tillatt'
+    USERNAME_NOT_AVAILABLE: 'Brukernavnet %s er allerede i bruk, vennligst velg et annet brukernavn'
+    EMAIL_NOT_AVAILABLE: 'E-postadressen %s er i bruk, vennligst velg en annen e-postadresse'
+    PASSWORD_NOT_VALID: 'Passord må inneholde minst ett tall, en listen og en stor bokstav, og må være minst 8 tegn'
+    PASSWORDS_DO_NOT_MATCH: 'Passwordene er ikke like. Sjekk at du skrev inn samme passord to ganger'
+    USER_NEEDS_EMAIL_FIELD: 'Brukeren trenger felt for e-post'
+    WELCOME_EMAIL_SUBJECT: 'Velkommen til %s'
+    ADDITIONAL_PARAM_VALUE: Verdi
+    REGISTRATION_FIELD_KEY: Feltnavn
+    REDIRECT_AFTER_LOGIN: 'Gå til side etter innlogging'
+    REDIRECT_AFTER_LOGIN_HELP: 'Gå til side etter innlogging'
+    OPTIONS: Valg
+    EMAIL_VALIDATION_MESSAGE: 'Må være en gyldig e-postadresse'
+    PASSWORD_VALIDATION_MESSAGE: 'Passordet må bestå av minst ett tall, både store og små bokstaver, og minst 8 tegn'
+    WELCOME: Velkommen
+    SECURITY_TAB: Sikkerhet
+    MAX_RESETS_COUNT: 'Maksimum antall tilbakestilling av passord'
+    MAX_RESETS_INTERVAL: 'Minimum tid mellom tilbakestilling av passord'
+    MAX_RESETS_INTERVAL_HELP: 'Minimum tid mellom hvert forsøk på tilbakestilling av passord'
+    MAX_LOGINS_COUNT: 'Maksimum antall innlogginger'
+    MAX_LOGINS_INTERVAL: 'Maksimum innloggingsinterval'
+    MAX_LOGINS_INTERVAL_HELP: 'Tidsintervall for telling av innlogginsforsøk'
+    TOO_MANY_LOGIN_ATTEMPTS: 'For mange innloggingsforsøk i løpet av %s minutter'
+    SECONDS: sekunder
+    RESETS: nullstillinger
+    ATTEMPTS: forsøk
+    ROUTE_FORGOT: 'Adresse for &rdquo;Glemt passord&rdquo;'
+    ROUTE_RESET: 'Adresse for tilbakestilling av passord'
+    ROUTE_PROFILE: 'Adresse til brukerprofil'
+    PAGE_RESTRICTED: 'Begrenset tilgang, vennligst logg inn...'
+    PROFILE_UPDATED: 'Your profile has been updated'
+    ENTER_EMAIL: 'Enter your email'
+    ENTER_NEW_PASSWORD: 'Enter new password'
+    ENTER_PASSWORD: 'Enter a password'
+    ENTER_PASSWORD_AGAIN: 'Enter the password again'
+    REGISTRATION_THANK_YOU: 'Thank you for registering.'
+    USER_ACCOUNT_DISABLED: 'Your user account is disabled or it has not yet been activated.'
+    2FA_CANCEL: Avbryt
+    2FA_CODE_INPUT: '000000'
+    2FA_CODE_REQUIRED: 'Angi koden fra din autentiseringsapp for å slå av 2-faktorautentisering eller regenerere hemmeligheten.'
+    2FA_CODE_TOO_MANY: 'For mange feil koder. Vennligst prøv igjen om %s minutter.'
+    2FA_CODE_WRONG: 'Denne koden for 2-faktorautentisering er ikke korrekt.'
+    2FA_CONFIRM_DISABLE: 'Bekreft deaktivering'
+    2FA_CURRENT_CODE: 'Gjeldende 2FA-kode'
+    2FA_CURRENT_CODE_HELP: 'Trengs kun for å slå av 2-faktorautentisering eller regenerere hemmeligheten: skriv inn koden autentiseringsappen din viser nå.'
+    2FA_DISABLE: Deaktiver
+    2FA_DISABLE_PROMPT: 'Skriv inn koden autentiseringsappen din viser nå for å slå av 2-faktorautentisering.'
+    2FA_ENABLE: 'Aktiver 2FA'
+    2FA_ENABLED: '2FA aktivert'
+    2FA_ENABLED_HELP: 'Tilbyr oppsett av 2-faktorautentisering på profil-siden. En konto som har satt opp 2-faktorautentisering blir alltid bedt om kode, uavhengig av denne innstillingen'
+    2FA_ENTER_CODE: 'Skriv inn den 6-sifrede koden fra autentiseringsappen din.'
+    2FA_FAILED: 'Ugyldig 2-faktorautentiseringskode, vennligst prøv igjen...'
+    2FA_FINISH_TEXT: 'Skann QR-koden med autentiseringsappen din, og skriv deretter inn den 6-sifrede koden den viser. 2FA forblir av til koden er verifisert.'
+    2FA_FINISH_TITLE: 'Fullfør aktivering av 2FA'
+    2FA_INSTRUCTIONS: |-
+        ##### 2-faktorautentisering
+        Du har **2FA** aktivert på denne kontoen. Vennligst bruk **2FA**-appen din for å skrive inn den gjeldende **6-sifrede koden** for å fullføre innloggingen.
+    2FA_OFF_TEXT: 'Legg til et ekstra trinn ved innlogging: en 6-sifret kode fra en autentiseringsapp på telefonen din.'
+    2FA_OFF_TITLE: '2-faktorautentisering er av'
+    2FA_ON_TEXT: 'Innlogging med passord krever koden fra autentiseringsappen din.'
+    2FA_ON_TITLE: '2-faktorautentisering er på'
+    2FA_QR_ALT: 'QR-kode for autentiseringsappen din'
+    2FA_REGENERATE: Regenerer
+    2FA_REGENERATE_PROMPT: 'Skriv inn koden autentiseringsappen din viser nå for å erstatte hemmeligheten. 2FA er av helt til du verifiserer en kode fra den nye QR-koden.'
+    2FA_REGEN_HINT: 'Generering av hemmelighet vil kreve at du oppdaterer autentiseringsappen din'
+    2FA_REQUEST_FAILED: 'Det gikk ikke gjennom. Last inn siden på nytt og prøv igjen.'
+    2FA_SECRET: 2FA-hemmelighet
+    2FA_SECRET_HELP: 'Skann denne QR-koden inn i din [Autentiseringsapp](https://learn.getgrav.org/admin-panel/2fa#apps). Det er også lurt å ta en sikkerhetskopi av hemmeligheten på et trygt sted i tilfelle du må installere appen på nytt. Sjekk [Grav-dokumentasjonen](https://learn.getgrav.org/admin-panel/2fa) for mer informasjon'
+    2FA_SECRET_MANUAL: 'Hemmelighet (for manuell inntasting)'
+    2FA_SECRET_NOT_SAVED: 'Det finnes ingen QR-kode å sjekke koden mot. Trykk på Aktiver 2FA for å få en.'
+    2FA_SETUP_CODE_REQUIRED: 'Skriv inn koden autentiseringsappen din viser for QR-koden for å slå på tofaktorautentisering.'
+    2FA_SETUP_CODE_WRONG: 'Den koden samsvarer ikke med QR-koden på denne siden. Skann den inn i autentiseringsappen din på nytt og skriv inn koden den viser.'
+    2FA_TITLE: Tofaktorautentisering
+    2FA_TURNED_OFF: 'Tofaktorautentisering er nå av. Du blir ikke lenger bedt om kode ved innlogging.'
+    2FA_TURNED_ON: 'Tofaktorautentisering er nå på. Hver gang du logger inn med passordet ditt, blir du bedt om koden fra autentiseringsappen din.'
+    2FA_VERIFICATION_CODE: Verifiseringskode
+    2FA_VERIFY_ENABLE: 'Verifiser og aktiver'
+    ACCOUNT_ACTIVATION: Kontoaktivering
+    ACCOUNT_MENU_BUTTON: 'Knapp for kontomeny'
+    ACCOUNT_MENU_BUTTON_HELP: 'Hva kontomenyen for den påloggede brukeren viser i sidehodet. Med ikonet flyttes kontonavnet til toppen av menyen'
+    ACCOUNT_MENU_BUTTON_ICON: Brukerikon
+    ACCOUNT_MENU_BUTTON_NAME: Kontonavn
+    ACTIVATION_EMAIL_BODY: '<h1>Kontoaktivering</h1><p>Hei %1$s, </p><p>Kontoen din har blitt opprettet på <b>%3$s</b>, men du kan ikke logge inn før den er aktivert.</p><p><br/><a href="%2$s" class="btn-primary">Aktiver kontoen din nå</a><br/><br/></p><p>Alternativt kan du kopiere følgende URL inn i nettleserens adressefelt:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    ACTIVATION_EMAIL_SUBJECT: 'Aktiver kontoen din på %s'
+    ACTIVATION_LINK_EXPIRED: 'Aktiveringslenken er utløpt'
+    ACTIVATION_NOTICE_MSG: 'Hei %s, kontoen din er opprettet, vennligst sjekk e-posten din for å fullføre aktiveringen'
+    ADDITIONAL_PARAM_KEY: Parameter
+    ALREADY_REGISTERED_EMAIL_BODY: '<h1>Registreringsforsøk</h1><p>Hei,</p><p>Noen prøvde akkurat å registrere en ny konto på <b>%1$s</b> ved bruk av denne e-postadressen. Du har allerede en konto her, så ingenting er endret.</p><p>Hvis dette var deg, og du ikke husker passordet ditt, kan du nullstille det:</p><p><br/><a href="%2$s" class="btn-primary">Nullstill passordet ditt</a><br/><br/></p><p>Alternativt kan du kopiere følgende URL inn i nettleserens adressefelt:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Hvis det ikke var deg, kan du trygt ignorere denne meldingen.</p><p><br/>Med vennlig hilsen,<br/><br/>%3$s</p>'
+    ALREADY_REGISTERED_EMAIL_SUBJECT: 'Registreringsforsøk for %s'
+    APPEARANCE: Utseende
+    BTN_CANCEL: Avbryt
+    BTN_MAGIC_LINK: 'Logg inn med lenke'
+    BTN_MAGIC_SEND_LINK: 'Send innloggingslenke'
+    BTN_PASSKEY: 'Logg inn med en passnøkkel'
+    CONFIRM_NEW_PASSWORD: 'Bekreft nytt passord'
+    CURRENT_PASSWORD: 'Nåværende passord'
+    CURRENT_PASSWORD_REQUIRED: 'Skriv inn ditt nåværende passord for å sette et nytt.'
+    CURRENT_PASSWORD_REQUIRED_EMAIL: 'Skriv inn ditt nåværende passord for å endre e-postadressen din.'
+    CURRENT_PASSWORD_TOO_MANY: 'For mange feil passord. Vennligst prøv igjen om %s minutter.'
+    CURRENT_PASSWORD_WRONG: 'Ditt nåværende passord er ikke riktig.'
+    DEFAULT_VALUES: Standardverdier
+    DEFAULT_VALUES_HELP: 'Liste over feltnavn og verdier som vil bli lagt til i brukerprofilen (yaml-fil) som standard, uten at brukeren kan konfigurere dem. Skill flere verdier med komma, uten mellomrom mellom verdiene.'
+    DYNAMIC_VISIBILITY: 'Dynamisk synlighet for sider'
+    DYNAMIC_VISIBILITY_HELP: 'Tillater dynamisk behandling av siders synlighet basert på tilgangsregler hvis login.visibility_requires_access er satt til true på en side.'
+    EMAIL_CHANGED_EMAIL_BODY: '<h1>E-postadresse endret</h1><p>Hei %1$s,</p><p>E-postadressen på din <b>%2$s</b>-konto er nå <b>%3$s</b>, så e-poster fra nettstedet vil bli sendt dit fra nå av.</p><p>Hvis det var du som gjorde denne endringen, er det ingenting mer du trenger å gjøre. Hvis det ikke var deg, kontakt nettstedets eier umiddelbart.</p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    EMAIL_CHANGED_EMAIL_SUBJECT: 'E-postadressen din på %s er endret'
+    EMAIL_CHANGE_CANCEL: 'Avbryt endringen'
+    EMAIL_CHANGE_CANCELLED: 'E-postendring avbrutt. Kontoen din fortsetter å bruke %s.'
+    EMAIL_CHANGE_CANCELLED_BY_LINK: 'E-postendringen er avbrutt og kontoen din fortsetter å bruke %s. Hvis du ikke ba om dette, kan noen andre ha tilgang til kontoen din, så bytt passord eller kontakt nettstedets eier.'
+    EMAIL_CHANGE_CANCEL_LINK_INVALID: 'Denne lenken fungerer ikke lenger. Endringen kan ha blitt avbrutt eller bekreftet allerede, eller erstattet av en nyere.'
+    EMAIL_CHANGE_CONFIRMED: 'Din e-postadresse er nå %s.'
+    EMAIL_CHANGE_EMAIL_BODY: '<h1>Bekreft e-postadressen din</h1><p>Hei %1$s,</p><p>Du ba om å endre e-postadressen på din <b>%3$s</b>-konto til denne. Klikk på knappen nedenfor for å bekrefte den. Kontoen din beholder sin nåværende adresse helt til du gjør det.</p><p><br/><a href="%2$s" class="btn-primary">Bekreft e-postadressen din</a><br/><br/></p><p>Eller lim inn denne lenken i nettleseren din:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p>Lenken fungerer i 24 timer. Hvis du ikke ba om denne endringen, ignorer denne e-posten, så vil ingenting endres.</p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    EMAIL_CHANGE_EMAIL_SUBJECT: 'Bekreft din nye e-postadresse på %s'
+    EMAIL_CHANGE_LINK_EXPIRED: 'Denne lenken har utløpt. Logg inn og send en ny fra profilen din.'
+    EMAIL_CHANGE_LINK_INVALID: 'Denne lenken fungerer ikke lenger. Den kan allerede ha blitt brukt eller erstattet av en nyere.'
+    EMAIL_CHANGE_NOTHING_WAITING: 'Det er ingen e-postendring som venter.'
+    EMAIL_CHANGE_REQUESTED_EMAIL_BODY: '<h1>E-postendring forespurt</h1><p>Hei %1$s,</p><p>Noen ba om å endre e-postadressen på din <b>%2$s</b>-konto til <b>%3$s</b>. Ingenting endres før lenken vi sendte til den adressen blir åpnet.</p><p>Hvis det var deg, er det ingenting du trenger å gjøre. Hvis det ikke var deg, avbryt endringen nå:</p><p><br/><a href="%4$s" class="btn-primary">Avbryt endringen</a><br/><br/></p><p>Eller lim inn denne lenken i nettleseren din:</p><p class="word-break"><a href="%4$s">%4$s</a></p><p>Bytt deretter passord, eller kontakt nettstedets eier, siden noen andre kan ha tilgang til kontoen din.</p><p><br/>Med vennlig hilsen,<br/><br/>%5$s</p>'
+    EMAIL_CHANGE_REQUESTED_EMAIL_SUBJECT: 'Noen ba om å endre e-postadressen din på %s'
+    EMAIL_CHANGE_RESEND: 'Send lenken på nytt'
+    EMAIL_CHANGE_SENT: 'Vi har sendt en bekreftelseslenke til %s. E-postadressen din endres når du åpner den.'
+    EMAIL_CHANGE_TOO_MANY: 'For mange forespørsler om e-postendring. Vennligst prøv igjen om %s minutter.'
+    EMAIL_CHANGE_WAITING: 'Endringen din til <strong>%1$s</strong> venter. Åpne lenken vi sendte til den adressen for å bekrefte den. Inntil da fortsetter kontoen din å bruke <strong>%2$s</strong>.'
+    EMAIL_FOOTER: GetGrav.org
+    EMAIL_LINKS: E-postlenker
+    EMAIL_SENDING_FAILURE: 'Det oppstod en feil under sending av e-posten'
+    FAILED_TO_SEND_EMAILS: 'Kunne ikke sende e-post til: %s'
+    FORGOT_CANNOT_RESET_IT_IS_BLOCKED: 'Kan ikke tilbakestille passord for %s, funksjonalitet for tilbakestilling av passord er midlertidig blokkert, vennligst prøv senere (maksimum %s minutter)'
+    FORGOT_PAGE_DESC: 'Skriv inn e-postadressen din for å gjenopprette passordet'
+    FORGOT_PAGE_HEADING: 'Gjenopprett passordet ditt'
+    FORGOT_PAGE_TITLE: 'Glemt passord'
+    FORGOT_TEMPORARILY_UNAVAILABLE: 'Tilbakestilling av passord er midlertidig utilgjengelig. Vennligst kontakt nettstedsadministratoren.'
+    FULL_NAME: 'Fullt navn'
+    GROUPS_HELP: 'Liste over grupper den nye registrerte brukeren vil være en del av, hvis noen'
+    HOST_WARNING: '<div style="background-color: #FFEDAD; color: #725F1C; border: 1px solid #FFD74E; padding: 10px; margin: 10px 0; border-radius: 5px;">MERK: Hvis du ikke initierte denne e-posten eller ikke gjenkjenner det opprinnelige nettstedet: <strong>«%s»</strong>, vennligst ignorer eller slett denne e-posten.</div>'
+    INVALID_FORM: '<strong>Feil:</strong> Ugyldig skjema'
+    INVALID_INVITE_EMAILS: '<strong>Feil:</strong> En ugyldig liste over e-poster ble oppgitt'
+    INVALID_REQUEST: 'Ugyldig forespørsel'
+    INVITATION_EMAIL_BODY: '<h1>Kontoinvitasjon</h1><p>Hei, </p><p>Du har blitt invitert til å bli med i <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Opprett kontoen din nå</a><br/><br/></p><p>Alternativt kan du kopiere følgende URL inn i nettleserens adressefelt:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    INVITATION_EMAIL_MESSAGE: 'Vi ønsker deg velkommen til å registrere en konto på nettstedet.'
+    INVITATION_EMAIL_SUBJECT: 'Du har blitt invitert til å bli med i %s'
+    IPV6_SUBNET_SIZE: IPv6-subnettstørrelse
+    IPV6_SUBNET_SIZE_HELP: 'Antallet IPv6-adresser som vanligvis tildeles en maskin'
+    LOCKOUT_COLUMN_LABEL: Sperring
+    LOCKOUT_COLUMN_VALUE: 'Sperret (%s forsøk)'
+    LOCKOUT_NOT_LOCKED: '«%s» var ikke låst ute'
+    LOCKOUT_UNLOCKED: 'Fjernet innloggingssperre for «%s»'
+    LOCKOUT_UNLOCK_LABEL: 'Fjern innloggingssperre'
+    LOGGED_OUT: 'Du har blitt logget ut...'
+    LOGIN_AFTER_REGISTRATION: 'Logg inn brukeren etter registrering'
+    LOGIN_AFTER_REGISTRATION_HELP: 'Logg inn brukeren umiddelbart etter registrering. Hvis e-postaktivering kreves, vil brukeren logges inn umiddelbart etter at kontoen er aktivert'
+    LOGIN_METHODS: Innloggingsmetoder
+    LOGIN_PAGE_HEADING: Brukerinnlogging
+    LOGIN_PAGE_TITLE: 'Logg inn'
+    LOGIN_SECTION: Innlogging
+    LOGOUT_SECTION: 'Logg ut'
+    MAGIC_LINK: 'Magisk lenke'
+    MAGIC_LINK_EMAIL_NOT_CONFIGURED: 'Kan ikke sende innloggingslenke. Dette nettstedet er ikke konfigurert for å sende e-post.'
+    MAGIC_LINK_EMAIL_NOT_UNIQUE: 'Det ble funnet flere kontoer for denne e-postadressen. Pålogging via lenke er midlertidig utilgjengelig. Vennligst kontakt administratoren.'
+    MAGIC_LINK_ENABLED: 'Aktiver pålogging med magisk lenke'
+    MAGIC_LINK_ENABLED_HELP: 'Tillat brukere å be om en engangs innloggingslenke via e-post'
+    MAGIC_LINK_EXPIRED: 'Innloggingslenken har utløpt, vennligst be om en ny'
+    MAGIC_LINK_INVALID: 'Ugyldig innloggingslenke brukt, vennligst prøv igjen'
+    MAGIC_LINK_MAX_REQUESTS_COUNT: 'Maks antall forespørsler for magisk lenke'
+    MAGIC_LINK_MAX_REQUESTS_COUNT_HELP: 'Beskyttelse mot flom for magiske lenker (0 - ikke begrenset)'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL: 'Intervall for maks antall forespørsler for magisk lenke'
+    MAGIC_LINK_MAX_REQUESTS_INTERVAL_HELP: 'Tidsintervall for maks antall forespørsler for magisk lenke'
+    MAGIC_LINK_RATE_LIMITED: 'For mange forespørsler. Vennligst vent %s minutter før du prøver igjen.'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST: 'Rute etter forespørsel om magisk lenke'
+    MAGIC_LINK_REDIRECT_AFTER_REQUEST_HELP: 'Rute for omdirigering etter forespørsel om en magisk innloggingslenke'
+    MAGIC_LINK_SENT: 'Hvis en konto eksisterer, er en innloggingslenke sendt via e-post'
+    MAGIC_LINK_TTL: 'Magic-link TTL'
+    MAGIC_LINK_TTL_HELP: 'Hvor lenge innloggingslenken er gyldig, i minutter'
+    MAGIC_LOGIN_EMAIL_BODY: '<h1>Innloggingslenke</h1><p>Hei,</p><p>Du har forespurt en engangs innloggingslenke for <b>%1$s</b>.</p><p>%2$s</p><p><br/><a href="%3$s" class="btn-primary">Logg inn</a><br/><br/></p><p>Alternativt, kopier følgende URL inn i nettleserens adressefelt:</p><p class="word-break"><a href="%3$s">%3$s</a></p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    MAGIC_LOGIN_EMAIL_MESSAGE: 'Bruk engangslenken nedenfor for å logge inn.'
+    MAGIC_LOGIN_EMAIL_SUBJECT: '%s Innloggingslenke'
+    MAGIC_PAGE_DESC: 'Skriv inn e-postadressen din for å motta en engangs innloggingslenke.'
+    MAGIC_PAGE_TITLE: 'Logg inn med e-postlenke'
+    MANUALLY_ENABLE: 'Aktiver manuelt'
+    MANUALLY_ENABLE_HELP: 'Når du bruker «aktiverings-e-post» og «varslings-e-post», kan du sørge for at brukeren kan aktivere seg selv, men det krever at brukeren aktiveres manuelt for å kunne logge inn'
+    MAX_2FA_COUNT: 'Maks antall 2FA-forsøk'
+    MAX_2FA_COUNT_HELP: 'Hvor mange feilaktige to-faktor-koder som kan sendes inn for én konto før videre forsøk nektes (0 - ikke begrenset)'
+    MAX_2FA_INTERVAL: 'Maks intervall for 2FA-forsøk'
+    MAX_2FA_INTERVAL_HELP: 'Tidsintervallet for maks antall 2FA-forsøk'
+    MAX_LOGINS_COUNT_HELP: 'Innstillinger for flombeskyttelse (0 - ikke begrenset)'
+    MAX_REGISTRATIONS_COUNT: 'Maks antall registreringsforsøk'
+    MAX_REGISTRATIONS_COUNT_HELP: 'Hvor mange registreringsforsøk én adresse kan gjøre i tidsrammen nedenfor (0 - ikke begrenset)'
+    MAX_REGISTRATIONS_INTERVAL: 'Maks intervall for registreringsforsøk'
+    MAX_REGISTRATIONS_INTERVAL_HELP: 'Tidsintervallet for maks antall registreringsforsøk'
+    MAX_RESETS_COUNT_HELP: 'Innstillinger for flombeskyttelse ved tilbakestilling av passord (0 - ikke begrenset)'
+    MAX_TOKEN_ATTEMPTS_COUNT: 'Maks antall token-forsøk'
+    MAX_TOKEN_ATTEMPTS_COUNT_HELP: 'Hvor mange mislykkede lenker for tilbakestilling av passord eller kontoaktivering som kan sendes inn for én konto før videre forsøk nektes (0 - ikke begrenset)'
+    MAX_TOKEN_ATTEMPTS_INTERVAL: 'Maks intervall for token-forsøk'
+    MAX_TOKEN_ATTEMPTS_INTERVAL_HELP: 'Tidsintervallet for maks antall token-forsøk'
+    MINUTES: minutter
+    NOTIFICATION_EMAIL_BODY: '<h1>Ny bruker</h1><p>Hei, en ny bruker har registrert seg på %1$s.</p><p><ul><li>Brukernavn: <b>%2$s</b></li><li>E-post: <b>%3$s</b></ul><p><p><br/><a href="%4$s" class="btn-primary">Besøk %1$s</a><br/><br/></p>'
+    NOTIFICATION_EMAIL_SUBJECT: 'Ny bruker på %s'
+    PAGE_ACCESS: 'Tilgang til side'
+    PASSKEYS: Passnøkler
+    PASSKEYS_ENABLED: Passnøkler
+    PASSKEYS_ENABLED_HELP: 'Lar kontoer legge til passnøkler på profilen sin og logge inn med dem, på nettstedet og i Admin, uten passord. En passnøkkel fungerer også som erstatning for to-faktor-autentiseringskoden. Krever Grav 2 og HTTPS.'
+    PASSKEYS_HELP: 'En passnøkkel logger deg inn med fingeravtrykk, ansikt eller enhets-PIN, fra en passordbehandler som 1Password, iCloud-nøkkelring eller Google Passordbehandler, eller en sikkerhetsnøkkel. Den fungerer på dette nettstedet og i Admin.'
+    PASSKEYS_MAX_ATTEMPTS_COUNT: 'Mislykkede passnøkkel-forsøk'
+    PASSKEYS_MAX_ATTEMPTS_COUNT_HELP: 'Passnøkkelsvar som feiler fra en adresse før den må vente'
+    PASSKEYS_MAX_ATTEMPTS_INTERVAL: 'Vindu for mislykkede passnøkkel-forsøk'
+    PASSKEYS_ORIGIN: Passnøkkel-opprinnelse
+    PASSKEYS_ORIGIN_HELP: 'Adressen nettlesere rapporterer når en passnøkkel brukes, som f.eks. https://example.com. La stå tom for å bruke system.custom_base_url, eller adressen til forespørselen. Sett denne hvis nettstedet ligger bak en proxy som endrer skjema eller port'
+    PASSKEYS_RP_ID: Passnøkkel-domene
+    PASSKEYS_RP_ID_HELP: 'Verten passnøkler tilhører. La stå tom for å bruke dette nettstedets vert. Et overordnet domene (example.com for www.example.com) lar passnøkler fungere på tvers av underdomener'
+    PASSKEY_ADD: 'Legg til en passnøkkel'
+    PASSKEY_ADDED: 'Passnøkkel lagt til (%s). Den logger deg inn automatisk fra nå av.'
+    PASSKEY_ADDED_ON: 'Lagt til %s'
+    PASSKEY_ALREADY_SAVED: 'Denne passordbehandleren eller enheten har allerede en passnøkkel for denne kontoen.'
+    PASSKEY_CANCEL: Avbryt
+    PASSKEY_CANCELLED: 'Ingen passnøkkel ble brukt. Prøv igjen når du er klar, eller logg inn med passordet ditt.'
+    PASSKEY_CONFIRM_CODE: 'Nåværende 2FA-kode'
+    PASSKEY_CONFIRM_PASSWORD: 'Nåværende passord'
+    PASSKEY_EXPIRED: 'Det tok for lang tid. Vennligst prøv igjen.'
+    PASSKEY_FAILED: 'Noe gikk galt. Vennligst prøv igjen.'
+    PASSKEY_IN_USE: 'Denne passnøkkelen er allerede i bruk.'
+    PASSKEY_LAST_USED: 'sist brukt %s'
+    PASSKEY_NEVER_USED: 'ikke brukt ennå'
+    PASSKEY_NONE: 'Ingen passnøkler ennå.'
+    PASSKEY_NOT_CHECKED: 'Den passnøkkelen kunne ikke kontrolleres. Prøv igjen, eller bruk en annen passordbehandler eller enhet.'
+    PASSKEY_NOT_FOUND: 'Den passnøkkelen er ikke tilknyttet denne kontoen.'
+    PASSKEY_NOT_THIS_ACCOUNT: 'Den passnøkkelen tilhører ikke denne kontoen. Prøv en annen, eller skriv inn koden din.'
+    PASSKEY_OR: eller
+    PASSKEY_PROOF_NONE: 'Sett opp et passord eller tofaktorautentisering på kontoen din først. Passnøkler kan ikke legges til eller fjernes fra en nettleser som allerede er logget inn.'
+    PASSKEY_PROOF_PASSWORD: 'Skriv inn ditt nåværende passord for å endre passnøklene dine.'
+    PASSKEY_PROOF_WAIT: 'For mange feil passord. Vennligst prøv igjen om %s minutter.'
+    PASSKEY_REMOVE: Fjern
+    PASSKEY_REMOVED: 'Passnøkkel fjernet (%s).'
+    PASSKEY_REMOVE_CONFIRM: 'Fjerne denne passnøkkelen? Den vil ikke lenger logge deg inn.'
+    PASSKEY_RENAME: 'Gi nytt navn'
+    PASSKEY_SAVE: Lagre
+    PASSKEY_SIGN_IN_FAILED: 'Den passnøkkelen logget deg ikke inn. Hvis du fjernet den fra kontoen din, logg inn med passordet ditt.'
+    PASSKEY_SYNCED: synkronisert
+    PASSKEY_TOO_MANY: 'Det er så mange passnøkler som én konto kan ha. Fjern en du ikke lenger bruker først.'
+    PASSKEY_TOO_MANY_TRIES: 'For mange forsøk med passnøkkel. Vennligst vent noen minutter og prøv igjen.'
+    PASSKEY_UNREADABLE: 'Nettleseren sendte et svar som ikke kunne leses. Vennligst prøv igjen.'
+    PASSKEY_UNSUPPORTED: 'Denne nettleseren kan ikke bruke passnøkler her.'
+    PASSKEY_USE_INSTEAD: 'Bruk passnøkkelen din i stedet'
+    PASSKEY_WAITING: 'Venter på passnøkkelen din…'
+    PASSWORD_CHANGED: 'Passordet ditt er endret. Alle andre nettlesere som er logget inn på kontoen din, er logget ut.'
+    PASSWORD_RESET: 'Tilbakestilling av passord'
+    PLUGIN_LOGIN_DISABLED: 'Innloggings-pluginen har blitt deaktivert'
+    PROFILE_NOT_UPDATED: 'Din profil kunne ikke oppdateres'
+    PROFILE_PAGE_TITLE: Profil
+    PROTECT_PROTECTED_PAGE_MEDIA_HELP: 'Bruker sidens <code>access</code>-regler på media forespurt gjennom sideruten, som for eksempel <code>/my-page/report.pdf</code>. Den kan ikke beskytte en forespørsel som gjøres direkte til filens egen sti under <code>user/pages/</code>, fordi webserveren din svarer på disse uten å kjøre Grav. Filer som aldri skal kunne leses av en anonym besøkende, bør ikke lagres som sidemedia.'
+    PROTECT_PROTECTED_PAGE_MEDIA_LABEL: 'Beskytt innloggingsbeskyttet sidemedia'
+    RATE_LIMITS: Hastighetsbegrensninger
+    REDIRECT_AFTER_ACTIVATION: 'Rute etter brukeraktivering'
+    REDIRECT_AFTER_ACTIVATION_HELP: 'Brukes hvis brukeren må aktivere kontoen via e-post. Når den er aktivert, vil denne ruten vises'
+    REDIRECT_AFTER_LOGOUT: 'Omdirigering etter utlogging'
+    REDIRECT_AFTER_LOGOUT_HELP: 'Skal brukeren omdirigeres til en spesifikk rute etter utlogging?'
+    REDIRECT_AFTER_REGISTRATION: 'Rute etter registrering'
+    REDIRECT_AFTER_REGISTRATION_HELP: 'Egendefinert rute for omdirigering etter registrering'
+    REDIRECT_TO_LOGIN: 'Omdiriger til innlogging'
+    REDIRECT_TO_LOGIN_HELP: 'Skal brukeren omdirigeres til en innloggingsside, eller vises innloggingen på gjeldende rute?'
+    REGISTER_PAGE_DESC: 'Opprett en ny brukerkonto ved å fylle ut alle de obligatoriske feltene nedenfor:'
+    REGISTER_PAGE_HEADING: Registrer
+    REGISTER_PAGE_TITLE: 'Registrer bruker'
+    REGISTRATION_DISABLED: 'Registrering deaktivert'
+    REGISTRATION_EMAILS: E-poster
+    REGISTRATION_FIELDS: Registreringsfelt
+    REGISTRATION_FIELDS_HELP: 'Legg til feltene som skal legges til i brukerens Yaml-fil. Felt som ikke er oppført her vil ikke bli lagt til, selv om de er til stede i registreringsskjemaet'
+    REGISTRATION_SECTION: Registrering
+    REMEMBER_ME_ALWAYS: 'Husk hver innlogging'
+    REMEMBER_ME_ALWAYS_HELP: 'Hold brukere pålogget etter hver innlogging på nettstedet, via passord, passnøkkel, magisk lenke eller en innloggingstjeneste, uten å spørre. "Husk meg"-avkrysningsboksen i innloggingsskjemaet er skjult. Administrator-innlogginger påvirkes ikke'
+    REQUIRE_TRUSTED_HOST: 'Krev betrodd vert'
+    REQUIRE_TRUSTED_HOST_HELP: 'Når aktivert, blir ikke e-poster for tilbakestilling av passord, aktivering, magisk innlogging og invitasjoner sendt med mindre en «Site Host» (eller «Custom Base URL» i kjernen) er konfigurert, i stedet for å falle tilbake på forespørselsverten. Hindrer at disse lenkene peker mot en forfalsket vert.'
+    RESET_PAGE_HEADING: 'Tilbakestilling av passord'
+    RESET_PAGE_TITLE: 'Tilbakestill passord'
+    ROUTES: Ruter
+    ROUTE_ACTIVATE: 'Rute for brukeraktivering'
+    ROUTE_AFTER_LOGIN: 'Rute etter innlogging'
+    ROUTE_AFTER_LOGIN_HELP: 'Egendefinert rute for omdirigering etter innlogging'
+    ROUTE_AFTER_LOGOUT: 'Rute etter utlogging'
+    ROUTE_AFTER_LOGOUT_HELP: 'Egendefinert rute for omdirigering etter utlogging'
+    ROUTE_CONFIRM_EMAIL: 'Rute for bekreftelse av e-postendring'
+    ROUTE_MAGIC: 'Rute for forespørsel om magisk lenke'
+    ROUTE_MAGIC_LOGIN: 'Rute for innlogging med magisk lenke'
+    ROUTE_REGISTER: Registreringsrute
+    ROUTE_REGISTER_HELP: 'Rute til registreringssiden. Sett denne hvis du vil bruke den innebygde registreringssiden. La den stå tom hvis du har ditt eget registreringsskjema.'
+    SEND_ACTIVATION_EMAIL: 'Send aktiverings-e-post'
+    SEND_ACTIVATION_EMAIL_HELP: 'Sender en e-post til brukeren for å aktivere kontoen. Aktiver valget «Set the user as disabled» når du bruker denne funksjonen, slik at brukeren blir satt som deaktivert og en e-post sendes for å aktivere kontoen.'
+    SEND_NOTIFICATION_EMAIL: 'Send varslings-e-post'
+    SEND_NOTIFICATION_EMAIL_HELP: 'Varsler nettstedsadministratoren om at en ny bruker har registrert seg. E-posten sendes til feltet «To» i konfigurasjonen for e-post-plugin-modulen.'
+    SEND_WELCOME_EMAIL: 'Send velkomst-e-post'
+    SEND_WELCOME_EMAIL_HELP: 'Sender en e-post til den nyregistrerte brukeren.'
+    SESSIONS: Sesjoner
+    SESSION_USER_SYNC: 'Synkroniser bruker i sesjon'
+    SESSION_USER_SYNC_HELP: 'Hvis aktivert, holdes brukeren i sesjonen synkronisert med den lagrede brukerfilen. ADVARSEL: Denne funksjonen kan ødelegge enkelte eksisterende utvidelser som oppdaterer brukerobjektet i sesjonen uten å lagre det til filsystemet ved bruk av metoden `$user->save()`.'
+    SET_USER_DISABLED: 'Sett brukeren som deaktivert'
+    SET_USER_DISABLED_HELP: 'Brukes best sammen med «Send aktiverings-e-post». Legger brukeren til i Grav, men setter brukeren som deaktivert.'
+    SHOW_PASSWORD_FORM: 'Vis passord-skjema'
+    SHOW_PASSWORD_FORM_HELP: 'Vis brukernavn- og passordskjemaet på nettstedets innloggingsside; admin-innloggingsskjermene påvirkes ikke (Admin2 har sin egen innstilling i API-pluginen). Slå den av for å kun tilby andre innloggingsalternativer, som knapper for enkel pålogging eller innlogging via lenke; skjemaet vises fortsatt hvis det ikke finnes noen andre alternativer. Å skjule det blokkerer ikke passord-innlogging. Andre plugins kan overstyre denne innstillingen.'
+    SIGNED_OUT: 'Du har blitt logget ut. Vennligst logg inn igjen.'
+    SIGNED_OUT_PASSWORD_CHANGED: 'Passordet for kontoen din ble endret, så du har blitt logget ut. Vennligst logg inn igjen.'
+    SIGN_OUT_ALL_CLASSIC: 'Utlogging av alle brukere fungerer i Admin2, eller på serveren med:'
+    SIGN_OUT_ALL_CONFIRM: 'Logg ut alle kontoer nå, inkludert din egen? Alle må logge inn igjen, og Admin2 vil også be deg om det.'
+    SIGN_OUT_ALL_DONE: 'Logget ut %d kontoer overalt; deres API-nøkler fungerer fremdeles.'
+    SIGN_OUT_ALL_DONE_NONE: 'Ingen konto ble logget ut overalt.'
+    SIGN_OUT_ALL_DONE_ONE: 'Logget ut 1 konto overalt; dens API-nøkler fungerer fremdeles.'
+    SIGN_OUT_ALL_FAILED: 'Kunne ikke logge ut: %s (se Grav-loggen).'
+    SIGN_OUT_ALL_HELP: 'Avslutter nettleserøkter, «husk meg»-informasjonskapsler og Admin2-innlogginger for alle kontoer, inkludert din egen, samt øktene til brukere uten en kontofil (f.eks. ikke-lagrede OAuth2-innlogginger). Alle må logge inn igjen, også du i Admin2; kun din egen front-end-innlogging i denne nettleseren forblir aktiv. Kontoer, passord og API-nøkler forblir uendret. For én konto: «Logg ut overalt» på brukerens side eller i brukerlisten i Admin2. På serveren, for én konto eller alle: `bin/plugin login sign-out`.'
+    SIGN_OUT_ALL_LABEL: 'Logg ut alle brukere'
+    SIGN_OUT_ALL_SESSIONS: 'Alle økter som var logget inn før nå er også avsluttet, inkludert øktene til brukere uten en kontofil.'
+    SIGN_OUT_ALL_SESSIONS_FAILED: 'Øktene til brukere uten en kontofil kunne ikke avsluttes: user/data/login/sign-out-all.yaml kunne ikke skrives (se Grav-loggen).'
+    SIGN_OUT_ALL_SUPER_ONLY: 'Kun superadministratorer kan logge ut alle brukere.'
+    SIGN_OUT_CONFIRM: 'Logg denne kontoen ut av alle nettlesere og Admin2? Dens «husk meg»-informasjonskapsler slutter også å fungere. Kontoen, passordet og API-nøklene forblir uendret.'
+    SIGN_OUT_DONE: 'Logget «%s» ut overalt.'
+    SIGN_OUT_LABEL: 'Logg ut overalt'
+    SIGN_OUT_NO_ACCOUNT: 'Brukeren «%s» eksisterer ikke.'
+    SIGN_OUT_RELOGIN: 'Admin2 vil be deg om å logge inn igjen.'
+    SIGN_OUT_SUPER_ONLY: 'Kun superadministratorer kan logge ut superadministratorkontoer.'
+    SITE_ACCESS_HELP: 'Liste over tilgangsnivåer på nettstedet som den nye registrerte brukeren vil ha. Eksempel: `login` -> `true` '
+    SITE_HOST: Nettstedsvert
+    SITE_HOST_HELP: 'For ekstra sikkerhet, tving denne URL-en til å bli brukt i alle e-poster for passordtilbakestilling, aktivering, magisk pålogging og invitasjoner. La stå tom for å bruke standard nettsteds-URL.'
+    TIMEOUT_HELP: 'Angir sesjonens tidsavbrudd i sekunder når «Husk meg» er aktivert og valgt av brukeren. Minimum er 604800, som tilsvarer 1 uke.'
+    TITLE: Tittel
+    TOO_MANY_2FA_ATTEMPTS: 'For mange feilaktige tofaktor-koder i den konfigurerte tiden (%s minutter)'
+    TOO_MANY_LOGIN_ATTEMPTS_RETRY: 'For mange mislykkede innloggingsforsøk. Vennligst prøv igjen om %s minutter'
+    TOO_MANY_REGISTRATION_ATTEMPTS: 'For mange registreringsforsøk i den konfigurerte tiden (%s minutter)'
+    TRUSTED_HOST_OPEN_SETTINGS: Innloggingsinnstillinger
+    TRUSTED_HOST_SAVED: 'E-postlenker bruker nå {site_url}'
+    TRUSTED_HOST_USE_SITE_URL: 'Bruk {site_url}'
+    UNAUTHORIZED_PAGE_HEADING: 'Du har ikke tilgang til denne siden...'
+    UNAUTHORIZED_PAGE_TITLE: Uautorisert
+    UNTRUSTED_HOST_NOTICE: 'E-postlenker er ennå ikke låst til en betrodd vert, så passordtilbakestilling, aktivering, magisk pålogging og invitasjons-e-poster faller tilbake på forespørselsverten. <a href="https://learn.getgrav.org/security/trusted-host" target="_blank" rel="noopener">Hvordan fikse dette</a>'
+    USER_ACCOUNTS: Brukerkontoer
+    USER_ACTIVATED_SUCCESSFULLY: 'Brukerkonto aktivert'
+    USER_ACTIVATED_SUCCESSFULLY_NOT_ENABLED: 'Brukerkonto aktivert, men kontoen er til vurdering'
+    USER_INVITATION_INVALID: 'Denne invitasjonen har allerede blitt brukt eller har aldri eksistert.'
+    USER_IS_REMOTE_ONLY: 'Denne brukeren ble autentisert med en ekstern tjeneste, så profilen kan ikke lagres'
+    USER_PROFILE: Brukerprofil
+    USER_REGISTRATION: Brukerregistrering
+    USER_REGISTRATION_DISABLED: 'Brukerregistrering har blitt deaktivert'
+    USER_REGISTRATION_ENABLED_HELP: 'Aktiver brukerregistrering'
+    USE_PARENT_ACL_HELP: 'Sjekk for overordnede tilgangsregler hvis ingen regler er definert'
+    USE_PARENT_ACL_LABEL: 'Bruk overordnede tilgangsregler'
+    VALIDATE_PASSWORD1_AND_PASSWORD2: 'Valider passord inntastet to ganger'
+    VALIDATE_PASSWORD1_AND_PASSWORD2_HELP: 'Valider og sammenlign to forskjellige felt for passordene, kalt `password1` og `password2`. Aktiver dette hvis du har to passordfelt i registreringsskjemaet'
+    VERIFY_EMAIL_CHANGE: 'Bekreft e-postendringer'
+    VERIFY_EMAIL_CHANGE_HELP: 'Når noen endrer e-postadressen sin på profilen sin, sendes en lenke til den nye adressen, og kontoen bytter først når den er åpnet. Administratorer som redigerer en konto påvirkes ikke.'
+    WELCOME_EMAIL_BODY: '<h1>Konto opprettet</h1><p>Hei %1$s, </p><p>Kontoen din har blitt opprettet på <b>%3$s</b>.</p><p><br/><a href="%2$s" class="btn-primary">Logg inn nå</a><br/><br/></p><p>Alternativt kan du kopiere følgende URL inn i nettleserens adressefelt:</p><p class="word-break"><a href="%2$s">%2$s</a></p><p><br/>Med vennlig hilsen,<br/><br/>%4$s</p>'
+    WELCOME_NOTICE_MSG: 'Hei %s, kontoen din har blitt opprettet'
