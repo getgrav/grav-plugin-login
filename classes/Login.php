@@ -26,6 +26,7 @@ use Grav\Common\User\Interfaces\UserCollectionInterface;
 use Grav\Common\User\Interfaces\UserInterface;
 use Grav\Common\Uri;
 use Grav\Common\Utils;
+use Grav\Framework\Flex\Interfaces\FlexObjectInterface;
 use Grav\Plugin\Login\Events\PageAuthorizeEvent;
 use Grav\Plugin\Login\Events\UserLoginEvent;
 use Grav\Plugin\Login\Invitations\Invitation;
@@ -74,6 +75,9 @@ class Login
 
     /** @var array  */
     protected $provider_login_templates = [];
+
+    /** @var bool True while saveTwoFactor() saves, so keepStoredTwoFactor() lets it through */
+    private $savingTwoFactor = false;
 
     /**
      * Login constructor.
@@ -642,6 +646,119 @@ class Login
     public function storedTwoFactorSecret(UserInterface $user): ?string
     {
         return static::cleanTwoFactorSecret($this->loadStoredAccount($user)->get('twofa_secret'));
+    }
+
+    /**
+     * Save $user's 2-Factor Authentication state, for the profile page's 2FA
+     * panel tasks. Written to the account as stored and copied onto $user:
+     * $user is usually the session's copy, read at sign-in, and saving that
+     * would put back whatever was changed on the account since (in Admin, an
+     * edit of your own account doesn't reach the session's copy).
+     *
+     * @param UserInterface $user
+     * @param bool $enabled
+     * @param string $secret
+     * @return void
+     */
+    public function saveTwoFactor(UserInterface $user, bool $enabled, string $secret): void
+    {
+        $account = $this->loadAccount((string)$user->get('username'), true);
+        if (!$account->exists()) {
+            $account = $user;
+        }
+
+        foreach ([$account, $user] as $target) {
+            $target->set('twofa_enabled', $enabled);
+            $target->set('twofa_secret', $secret);
+        }
+
+        $this->savingTwoFactor = true;
+        try {
+            $account->save();
+        } finally {
+            $this->savingTwoFactor = false;
+        }
+    }
+
+    /**
+     * [onAdminSave] Keep an account's 2-Factor Authentication as stored when
+     * Admin saves it. The account form still carries the core blueprint's
+     * "2FA Enabled" toggle, but 2FA goes on only through the 2FA panel, once a
+     * code from the app checks out; saved from the toggle, an account read as
+     * protected without a secret to check codes against, and a form drawn
+     * before the panel turned 2FA on would turn it off again.
+     *
+     * An administrator may still switch someone else's 2FA off (a lost phone),
+     * which drops the secret, as Admin Next does. On with no secret is saved
+     * as off: it never asked for a code.
+     *
+     * @param UserInterface $user The account being saved, with the form's changes.
+     * @param UserInterface $editor Who is saving it.
+     * @return void
+     */
+    public function keepStoredTwoFactor(UserInterface $user, UserInterface $editor): void
+    {
+        if ($this->savingTwoFactor) {
+            return;
+        }
+        // A new account has no stored 2FA, and its form no secret.
+        if (!$user->exists()) {
+            if (static::cleanTwoFactorSecret($user->get('twofa_secret')) === null) {
+                $user->set('twofa_enabled', false);
+            }
+
+            return;
+        }
+
+        $stored = $this->storedAccountData($user);
+        $enabled = !empty($stored['twofa_enabled']);
+        $secret = (string)($stored['twofa_secret'] ?? '');
+
+        // The toggle switched to No; a form without the toggle (Admin's own
+        // 2FA setting off) leaves it out, which is not a No.
+        $posted = $user->get('twofa_enabled');
+        $own = mb_strtolower((string)$user->get('username')) === mb_strtolower((string)$editor->get('username'));
+        if (!$own && $enabled && $posted !== null && !$posted) {
+            $enabled = false;
+            $secret = '';
+        }
+        if (static::cleanTwoFactorSecret($secret) === null) {
+            $enabled = false;
+        }
+
+        $user->set('twofa_enabled', $enabled);
+        if ($secret !== '' || array_key_exists('twofa_secret', $stored)) {
+            $user->set('twofa_secret', $secret);
+        } else {
+            unset($user->twofa_secret);
+        }
+    }
+
+    /**
+     * What is stored for $user right now, read from storage rather than from
+     * $user, which may hold changes not saved yet.
+     *
+     * @param UserInterface $user
+     * @return array
+     */
+    private function storedAccountData(UserInterface $user): array
+    {
+        if ($user instanceof FlexObjectInterface) {
+            $key = $user->getStorageKey();
+            $row = $key !== '' ? ($user->getFlexDirectory()->getStorage()->readRows([$key => null])[$key] ?? null) : null;
+
+            return is_array($row) ? $row : [];
+        }
+
+        $file = is_callable([$user, 'file']) ? $user->file() : null;
+        if ($file && $file->exists()) {
+            clearstatcache();
+            $file->free();
+
+            return (array)$file->content();
+        }
+
+        return [];
     }
 
     /**

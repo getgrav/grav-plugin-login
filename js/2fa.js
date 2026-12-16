@@ -23,13 +23,20 @@
     var t = {};
     try { t = JSON.parse(panel.getAttribute('data-strings') || '{}'); } catch (e) {}
 
-    // A profile form from before the panel may still carry the old Yes/No
-    // toggle; the panel replaces it, and the server ignores what it posts.
+    // A profile form from before the panel, and Admin's account form, still
+    // carry the old Yes/No toggle; the panel replaces it, and the server
+    // ignores what it posts. Hidden with an inline style, since Admin's
+    // .form-field display rule outranks the hidden attribute, and disabled so
+    // it doesn't post at all.
     var form = panel.closest('form');
     if (form) {
         form.querySelectorAll('.twofa-toggle').forEach(function (el) {
             var field = el.closest('.form-field');
-            if (field) field.hidden = true;
+            if (field) {
+                field.hidden = true;
+                field.style.display = 'none';
+            }
+            el.querySelectorAll('input').forEach(function (input) { input.disabled = true; });
         });
     }
 

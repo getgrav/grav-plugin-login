@@ -111,6 +111,7 @@ class LoginPlugin extends Plugin
             'onTwigTemplatePaths'       => ['onTwigTemplatePaths', 0],
             'onTwigSiteVariables'       => ['onTwigSiteVariables', -100000],
             'onAdminTwigTemplatePaths'  => [['onAdminTwigTemplatePaths', 0], ['onAdminUntrustedHostNotice', 0]],
+            'onAdminSave'               => ['onAdminSave', 0],
             'onApiDashboardNotifications' => ['onApiDashboardNotifications', 0],
             'onApiUserListColumns'      => ['onApiUserListColumns', 0],
             'onApiUserListColumnData'   => ['onApiUserListColumnData', 0],
@@ -1502,6 +1503,7 @@ class LoginPlugin extends Plugin
         // add CSS for frontend if required
         if (!$this->isAdmin() && $this->config->get('plugins.login.built_in_css')) {
             $this->grav['assets']->add('plugin://login/css/login.css');
+            $this->grav['assets']->add('plugin://login/css/2fa.css');
         }
 
         // Handle invitation during the registration.
@@ -2503,6 +2505,25 @@ class LoginPlugin extends Plugin
         $paths = $event['paths'] ?? [];
         $paths[] = __DIR__ . '/templates/admin';
         $event['paths'] = $paths;
+    }
+
+    /**
+     * [onAdminSave] An account saved in the classic Admin keeps its 2-Factor
+     * Authentication as stored: it changes only through the 2FA panel
+     * (Login::keepStoredTwoFactor()). Only the classic Admin: during an API
+     * request `admin` is the API plugin's AdminProxy, and Admin Next's 2FA
+     * endpoints save through this same event.
+     *
+     * @param Event $event
+     * @return void
+     */
+    public function onAdminSave(Event $event): void
+    {
+        $object = $event['object'] ?? null;
+        $admin = $this->grav['admin'] ?? null;
+        if ($object instanceof UserInterface && $this->login && $admin instanceof \Grav\Plugin\Admin\Admin) {
+            $this->login->keepStoredTwoFactor($object, $this->grav['user']);
+        }
     }
 
     /**
