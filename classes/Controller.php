@@ -776,9 +776,7 @@ class Controller
             $twoFa = $this->login->twoFactorAuth();
             $secret = $twoFa->createSecret();
 
-            $user->set('twofa_secret', $secret);
-            $user->set('twofa_enabled', false);
-            $user->save();
+            $this->login->saveTwoFactor($user, false, $secret);
 
             return [
                 'status' => 'success',
@@ -813,9 +811,7 @@ class Controller
                 return ['status' => 'error', 'message' => $error];
             }
 
-            $user->set('twofa_secret', $secret);
-            $user->set('twofa_enabled', true);
-            $user->save();
+            $this->login->saveTwoFactor($user, true, $secret);
 
             return ['status' => 'success', 'message' => $language->translate('PLUGIN_LOGIN.2FA_TURNED_ON')];
         });
@@ -839,9 +835,7 @@ class Controller
                 }
             }
 
-            $user->set('twofa_enabled', false);
-            $user->set('twofa_secret', '');
-            $user->save();
+            $this->login->saveTwoFactor($user, false, '');
 
             return ['status' => 'success', 'message' => $this->grav['language']->translate('PLUGIN_LOGIN.2FA_TURNED_OFF')];
         });

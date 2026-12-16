@@ -1,3 +1,11 @@
+# v3.13.13
+## 12/16/2026
+
+1. [](#bugfix)
+    * 2FA on your own account in the classic Admin works again. The 2FA panel is styled there and replaces the old "2FA Enabled" toggle, and saving an account in Admin keeps its 2FA as stored, so the form can no longer save 2FA as on without a secret (which never asked for a code) or turn it off without one. An account already saved as on without a secret is saved as off, and administrators can still turn someone else's 2FA off [#361](https://github.com/getgrav/grav-plugin-login/issues/361)
+    * With regular (non-Flex) accounts, editing another user in the classic Admin no longer shows your own 2FA panel in place of their 2FA setting [#361](https://github.com/getgrav/grav-plugin-login/issues/361)
+    * The 2FA panel's Enable, Verify & Enable, Regenerate and Disable save to the account as stored rather than your sign-in's copy of it, so they no longer undo changes made to your account in Admin since you signed in
+
 # v3.13.12
 ## 12/07/2026
 
