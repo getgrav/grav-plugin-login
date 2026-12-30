@@ -522,10 +522,10 @@ class Email
 
         $config = static::getConfig();
 
-        $site_host = $config->get('plugins.login.site_host');
-        if (empty($site_host)) {
-            $site_host = Grav::instance()['uri']->host();
-        }
+        // The site the mail says it comes from: the configured address, and the request's host only without one.
+        $site_host = $config->get('plugins.login.site_host')
+            ?: static::absoluteHttpUrl((string)$config->get('system.custom_base_url'))
+            ?? Grav::instance()['uri']->host();
 
         // Twig context.
         $context += [

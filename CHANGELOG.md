@@ -1,3 +1,10 @@
+# v3.13.14
+## 12/30/2026
+
+1. [](#bugfix)
+    * Resetting a password on the site follows `system.pwd_regex`, like registration, the profile page and the API. A refused password returns to the reset form and the link stays valid. Thanks [@pecpec52-creator](https://github.com/pecpec52-creator)
+    * The note about the originating site in Login's mails names `system.custom_base_url` when Site Host is empty
+
 # v3.13.13
 ## 12/16/2026
 

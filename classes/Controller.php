@@ -714,6 +714,20 @@ class Controller
                         return true;
                     }
 
+                    // The same rule every other new password follows. Checked once the link has
+                    // proven good, and the link stays valid for another try.
+                    try {
+                        $this->login->validateField('password1', $password);
+                    } catch (\RuntimeException $e) {
+                        $messages->add($language->translate('PLUGIN_LOGIN.PASSWORD_VALIDATION_MESSAGE'), 'error');
+
+                        $param_sep = $this->grav['config']->get('system.param_sep', ':');
+                        $this->setRedirect(rtrim($this->login->getRoute('reset') ?? '', '/')
+                            . "/task{$param_sep}login.reset/token{$param_sep}{$good_token}/user{$param_sep}{$user->username}");
+
+                        return true;
+                    }
+
                     unset($user->hashed_password, $user->reset);
                     $user->password = $password;
                     // Whoever knew the old password is signed out everywhere.
